@@ -268,7 +268,7 @@ export const ARTICLES: FaqArticleMeta[] = [
         'The science behind DIY carb mixes, and how they compare to commercial isotonic powders.',
     },
     pl: {
-      title: 'Miód albo cukier zamiast gotowego proszku — czy to działa tak samo dobrze?',
+      title: 'Miód albo cukier zamiast gotowego proszku: czy to działa tak samo dobrze?',
       description:
         'Nauka stojąca za domowymi miksami węglowodanowymi i porównanie z gotowymi proszkami izotonicznymi.',
     },
