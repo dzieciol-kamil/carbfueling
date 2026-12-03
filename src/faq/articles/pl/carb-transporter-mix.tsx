@@ -47,7 +47,7 @@ export default function CarbTransporterMixPl() {
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}
-        alt="Panel miksu pokazujący presety proporcji glukoza:fruktoza i wynikowy sufit wchłaniania w Carb Fueling."
+        alt="Panel miksu pokazujący presety proporcji glukoza:fruktoza i wynikowy limit wchłaniania w Carb Fueling."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

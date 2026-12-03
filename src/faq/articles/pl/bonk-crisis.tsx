@@ -17,7 +17,7 @@ export default function BonkCrisisPl() {
       </p>
       <p style={articleTextStyle}>
         Mięśnie spalają węglowodany w tempie zależnym od wysiłku: mocniejsze tempo, szybsze
-        spalanie. Jelito dostarcza węglowodany we własnym tempie — ograniczonym sufitem wchłaniania
+        spalanie. Jelito dostarcza węglowodany we własnym tempie — ograniczonym limitem wchłaniania
         (zobacz{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego nie wchłoniesz więcej niż ok. 90 g/h

@@ -19,7 +19,7 @@ export default function BonkCrisisEs() {
       <p style={articleTextStyle}>
         Tus músculos queman carbohidratos a un ritmo que marca el esfuerzo: cuanto más fuerte vas,
         más rápido los gastas. Tu intestino solo puede aportar carbohidratos a su propio ritmo,
-        limitado por el techo de absorción (consulta{' '}
+        limitado por el límite de absorción (consulta{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué no puedes absorber más de ~90 g/h
         </a>

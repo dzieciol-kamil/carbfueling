@@ -70,10 +70,10 @@ export default function GutTrainingCarbTolerancePl() {
       </p>
       <p style={articleTextStyle}>
         Kiedy znasz już swój aktualny, wytrenowany limit, planuj wokół niego zamiast zgadywać. Carb
-        Fueling pokazuje Twój sufit wchłaniania na bieżąco, gdy ustawiasz proporcję miksu w bidonie
+        Fueling pokazuje Twój limit wchłaniania na bieżąco, gdy ustawiasz proporcję miksu w bidonie
         i żelu — dopasuj ją do tego, co faktycznie przećwiczyło Twoje jelito, a potem zbuduj
         harmonogram, który mieści się w tym limicie, zamiast przesadzać w dniu startu. Jedno
-        zastrzeżenie: niezależnie od ustawionej proporcji, sufit wchłaniania w Carb Fueling nie
+        zastrzeżenie: niezależnie od ustawionej proporcji, limit wchłaniania w Carb Fueling nie
         przekroczy ok. 92 g/h. To świadomy, bezpieczny domyślny próg, a nie twardy fizjologiczny
         sufit — nieliczne, bardzo dobrze wytrenowane jelita mogą go przekroczyć — ale dla
         zdecydowanej większości rowerzystów jest to rozsądna granica.
@@ -92,7 +92,7 @@ export default function GutTrainingCarbTolerancePl() {
       </p>
       <p>
         <a href={appHref('pl')} style={articleLinkStyle}>
-          Sprawdź swój sufit wchłaniania →
+          Sprawdź swój limit wchłaniania →
         </a>
       </p>
     </FaqLayout>

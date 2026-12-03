@@ -22,7 +22,7 @@ export default function PacePowerAbsorptionPl() {
       <p style={articleTextStyle}>
         Ustawienie intensywności w Carb Fueling (niska, średnia, wysoka) zmienia właśnie stronę
         zapotrzebowania — szacuje, ile węglowodanów na godzinę spalasz na danej trasie przy danym
-        tempie. To jednak tylko połowa obrazu. Druga połowa to sufit wchłaniania Twojego jelita —
+        tempie. To jednak tylko połowa obrazu. Druga połowa to limit wchłaniania Twojego jelita —
         osobny limit, wyznaczany przez transportery cukru w ścianie jelita, opisany w artykule o
         tym,{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
@@ -32,7 +32,7 @@ export default function PacePowerAbsorptionPl() {
       </p>
       <p style={articleTextStyle}>
         I tu zaskoczenie: w praktyce, dla większości zakresu intensywności, w jakim faktycznie
-        jeździsz, ten sufit wchłaniania pozostaje mniej więcej stały. Niezależnie od tego, czy
+        jeździsz, ten limit wchłaniania pozostaje mniej więcej stały. Niezależnie od tego, czy
         jedziesz spokojnie, czy solidnym tempem, jelito nadal przepuszcza ok. 60 g/h z jednego
         źródła węglowodanów albo do ok. 90 g/h przy dobrej mieszance glukozowo-fruktozowej.
         Mocniejsza jazda zwiększa Twoje zapotrzebowanie. Nie zwiększa automatycznie tego, ile jesteś
@@ -50,7 +50,7 @@ export default function PacePowerAbsorptionPl() {
       <p style={articleTextStyle}>
         Większość jazd wytrzymałościowych — spokojnych, umiarkowanie-do-mocno intensywnych,
         wielogodzinnych — nigdy nie sięga tej skrajnej strefy. Dlatego przy nich możesz spokojnie
-        zakładać, że Twój wytrenowany sufit wchłaniania utrzyma się przez całą trasę. Prawdziwe
+        zakładać, że Twój wytrenowany limit wchłaniania utrzyma się przez całą trasę. Prawdziwe
         trudności zaczynają się przy wyścigu na bardzo wysokiej, długo utrzymywanej intensywności —
         i nie chodzi tylko o wyższe zapotrzebowanie. Twoja zdolność do wchłaniania węglowodanów może
         się wtedy skurczyć w najgorszym możliwym momencie.

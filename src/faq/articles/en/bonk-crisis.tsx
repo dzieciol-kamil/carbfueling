@@ -17,7 +17,7 @@ export default function BonkCrisisEn() {
       </p>
       <p style={articleTextStyle}>
         Your muscles burn carbs at a rate set by your effort: harder pace, faster burn. Your gut can
-        only deliver carbs at its own rate, capped by the absorption ceiling (see{' '}
+        only deliver carbs at its own rate, capped by the absorption limit (see{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           why you can't absorb more than ~90g/h
         </a>

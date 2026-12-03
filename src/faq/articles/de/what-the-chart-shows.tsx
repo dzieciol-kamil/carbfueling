@@ -49,7 +49,7 @@ export default function WhatTheChartShowsDe() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/absorption-cap.jpg')}
-        alt="Die flache, gestrichelte Linie der Aufnahmegrenze über den ansteigenden Linien für Bedarf und Aufgenommenes."
+        alt="Die flache, gestrichelte Linie der Aufnahmeobergrenze über den ansteigenden Linien für Bedarf und Aufgenommenes."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

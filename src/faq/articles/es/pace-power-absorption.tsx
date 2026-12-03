@@ -22,9 +22,9 @@ export default function PacePowerAbsorptionEs() {
       <p style={articleTextStyle}>
         El ajuste de intensidad de Carb Fueling (baja, media, alta) cambia el lado de la demanda de
         la ecuación: estima cuántos carbohidratos quema una ruta por hora según lo fuerte que vayas.
-        Pero esa cifra es solo la mitad de la historia. La otra mitad es el techo de absorción de tu
-        intestino — un límite en gran parte independiente, fijado por las proteínas transportadoras
-        de la pared intestinal, que explicamos en{' '}
+        Pero esa cifra es solo la mitad de la historia. La otra mitad es el límite de absorción de
+        tu intestino — un límite en gran parte independiente, fijado por las proteínas
+        transportadoras de la pared intestinal, que explicamos en{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué no puedes absorber más de unos 90 g de carbohidratos por hora
         </a>
@@ -32,10 +32,11 @@ export default function PacePowerAbsorptionEs() {
       </p>
       <p style={articleTextStyle}>
         Esta es la parte que sorprende: en casi todo el rango de intensidades al que vas a rodar de
-        verdad, ese techo de absorción se mantiene más o menos constante. Tanto si vas de paseo como
-        si mantienes un buen ritmo de tempo, tu intestino sigue pudiendo mover unos 60 g/h de una
-        sola fuente de carbohidratos, o hasta unos 90 g/h de una buena mezcla de glucosa y fructosa.
-        Ir más fuerte aumenta lo que necesitas. No aumenta automáticamente lo que puedes asimilar.
+        verdad, ese límite de absorción se mantiene más o menos constante. Tanto si vas de paseo
+        como si mantienes un buen ritmo de tempo, tu intestino sigue pudiendo mover unos 60 g/h de
+        una sola fuente de carbohidratos, o hasta unos 90 g/h de una buena mezcla de glucosa y
+        fructosa. Ir más fuerte aumenta lo que necesitas. No aumenta automáticamente lo que puedes
+        asimilar.
       </p>
       <p style={articleTextStyle}>
         Eso cambia en el extremo de la escala de esfuerzo. Por encima de aproximadamente el 80-90 %
@@ -49,7 +50,7 @@ export default function PacePowerAbsorptionEs() {
       <p style={articleTextStyle}>
         En la mayor parte del ciclismo de resistencia — esfuerzos constantes, de moderados a duros,
         de varias horas — nunca llegas a esa zona extrema. Así que puedes suponer razonablemente que
-        tu techo de absorción entrenado se mantiene durante toda la salida. Competir a una
+        tu límite de absorción entrenado se mantiene durante toda la salida. Competir a una
         intensidad sostenida muy alta es donde alimentarse se complica de verdad, y no solo porque
         necesites más carbohidratos. Tu capacidad para asimilarlos puede reducirse justo en el peor
         momento.
