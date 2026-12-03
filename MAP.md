@@ -90,8 +90,10 @@ moved, trust the filesystem over this file and update it.
   `extract.ts` (visible text, numbers, links, images, sources lines from a TSX content file),
   `policy.ts` (per-language quote/dash/form-of-address rules), `glossary.ts` (canonical UI terms from
   `strings.ts` and their banned variants), `checks.ts` (runs every check, one case per file),
-  `knownIssues.ts` (failures that predate the checks, skipped with a #152 reference), `content.test.ts`
-  (the tests over FAQ, registry, landing and footer); unit tests in `extract.test.ts`, `policy.test.ts`.
+  `numberEquivalents.ts` (numbers an article writes as a word in some language, left out of the
+  numbers check for that article), `knownIssues.ts` (failures that predate the checks, skipped with a
+  #152 reference), `content.test.ts` (the tests over FAQ, registry, landing and footer); unit tests in
+  `extract.test.ts`, `policy.test.ts`, `checks.test.ts`.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
 - `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
