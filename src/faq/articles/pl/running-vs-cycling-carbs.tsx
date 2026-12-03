@@ -24,7 +24,7 @@ export default function RunningVsCyclingCarbsPl() {
         Zacznijmy od tego, co się nie zmienia. Badania porównujące bezpośrednio utlenianie
         węglowodanów egzogennych podczas biegania i jazdy na rowerze przy podobnej intensywności nie
         wykazały istotnej różnicy w tym, ile węglowodanów na godzinę organizm faktycznie przetwarza.
-        Sufit wchłaniania jelita — wyznaczany przez transportery cukru w ścianie jelita, opisany w
+        Limit wchłaniania jelita — wyznaczany przez transportery cukru w ścianie jelita, opisany w
         artykule o tym,{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego nie wchłoniesz więcej niż ok. 90 g węglowodanów na godzinę

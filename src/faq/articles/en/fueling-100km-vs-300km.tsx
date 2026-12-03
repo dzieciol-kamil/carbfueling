@@ -16,7 +16,7 @@ export default function Fueling100kmVs300kmEn() {
         On a shorter ride — say 2 to 4 hours, roughly what a 100 km ride takes at a moderate pace —
         the main limit is your gut's{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
-          absorption ceiling
+          absorption limit
         </a>
         . Your intestine can only take in a certain number of grams of carbohydrate per hour, no
         matter how much you eat. The good news is that over a few hours, gut fatigue has not built
@@ -29,10 +29,10 @@ export default function Fueling100kmVs300kmEn() {
         changes the picture. Total energy burned over the day is huge, but your average intensity
         naturally drops the longer you are out there. Lower intensity means your body actually needs
         somewhat less carbohydrate per hour than it did earlier, which eases the pure
-        absorption-ceiling problem a bit. The bigger challenges become different: hours of
-        continuous eating and drinking wear down your gut, and the same gel or drink mix that tasted
-        fine at hour two can become hard to stomach by hour eight. This is sometimes called flavor
-        fatigue. Real food and savory options —{' '}
+        absorption-limit problem a bit. The bigger challenges become different: hours of continuous
+        eating and drinking wear down your gut, and the same gel or drink mix that tasted fine at
+        hour two can become hard to stomach by hour eight. This is sometimes called flavor fatigue.
+        Real food and savory options —{' '}
         <a href={faqHref('en', 'rice-cake-bars')} style={articleLinkStyle}>
           rice cakes
         </a>

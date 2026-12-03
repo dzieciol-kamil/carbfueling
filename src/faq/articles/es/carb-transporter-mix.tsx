@@ -48,7 +48,7 @@ export default function CarbTransporterMixEs() {
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}
-        alt="Panel de mezcla de Carb Fueling con los ajustes predefinidos de proporción glucosa:fructosa y el techo de absorción resultante."
+        alt="Panel de mezcla de Carb Fueling con los ajustes predefinidos de proporción glucosa:fructosa y el límite de absorción resultante."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
