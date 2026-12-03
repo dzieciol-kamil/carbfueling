@@ -40,7 +40,7 @@ export default function CarbTransporterMixDe() {
         Doppelisotopen-Tracer-Tests und verfolgen, wie schnell aufgenommener Zucker tatsächlich zu
         Brennstoff wird (exogene Kohlenhydratoxidation). Studien zur kombinierten Gabe von Glukose
         und Fruktose (Jeukendrup, 2010) zeigten, dass die Kombination von Kohlenhydratquellen, die
-        unterschiedliche Transporter nutzen — von ihm als „multiple transportable carbohydrates"
+        unterschiedliche Transporter nutzen — von ihm als „multiple transportable carbohydrates“
         bezeichnet — es erlaubt, Zucker etwa 50 % schneller zu oxidieren als reine Glukose — genau
         der oben beschriebene Unterschied zwischen ca. 60 g/h und ca. 90 g/h (in Laborstudien wurden
         sogar bis zu ca. 105 g/h gemessen).
@@ -54,7 +54,7 @@ export default function CarbTransporterMixDe() {
         Das Verhältnis spielt eine Rolle. Zu viel Fruktose, und du verschenkst Kapazität am
         Glukose-Tor; zu wenig, und du verschenkst Kapazität am Fruktose-Tor. Ein Verhältnis von 2:1
         (Glukose zu Fruktose nach Gewicht) ist für die meisten Radfahrer ein guter Ausgangspunkt —
-        das ist der Standard-„Izo"-Mix in Carb Fueling.
+        das ist der Standard-„Izo“-Mix in Carb Fueling.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling berechnet deine persönliche Aufnahmeobergrenze anhand des eingestellten

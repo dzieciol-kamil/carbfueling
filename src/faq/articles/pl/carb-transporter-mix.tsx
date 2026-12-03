@@ -40,8 +40,8 @@ export default function CarbTransporterMixPl() {
         testach z podwójnym znacznikiem izotopowym, śledząc, jak szybko spożyty cukier faktycznie
         trafia do spalania (utlenianie węglowodanów egzogennych). Badania nad łączonym podawaniem
         glukozy i fruktozy (Jeukendrup, 2010) pokazały, że łączenie źródeł węglowodanów
-        korzystających z różnych transporterów — określane przez niego jako "wielokrotnie
-        transportowalne węglowodany" — pozwala utleniać cukry o około połowę szybciej niż sama
+        korzystających z różnych transporterów — określane przez niego jako „wielokrotnie
+        transportowalne węglowodany” — pozwala utleniać cukry o około połowę szybciej niż sama
         glukoza — dokładnie tak, jak różnica między ok. 60 g/h a ok. 90 g/h opisana wyżej (w
         badaniach laboratoryjnych mierzono nawet ok. 105 g/h).
       </p>
@@ -53,7 +53,7 @@ export default function CarbTransporterMixPl() {
       <p style={articleTextStyle}>
         Proporcja ma znaczenie. Za dużo fruktozy i marnujesz zapas kanału od glukozy; za mało i
         marnujesz zapas kanału od fruktozy. Proporcja 2:1 (glukoza do fruktozy wagowo) to dobry
-        punkt startowy dla większości rowerzystów — to domyślny miks "Izo" w Carb Fueling.
+        punkt startowy dla większości rowerzystów — to domyślny miks „Izo” w Carb Fueling.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling liczy Twój indywidualny sufit na podstawie ustawionej proporcji i pokazuje go

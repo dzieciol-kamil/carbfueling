@@ -49,12 +49,12 @@ export default function WhatTheChartShowsPl() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Przerywana linia "zapotrzebowania" to strona popytu. Pokazuje, ile węglowodanów wymaga od
+        Przerywana linia „zapotrzebowania” to strona popytu. Pokazuje, ile węglowodanów wymaga od
         Ciebie trasa w danej godzinie, zależnie od intensywności wysiłku — wjedź na stromy podjazd,
         a linia rośnie, zjedź z drugiej strony, a spada.
       </p>
       <p style={articleTextStyle}>
-        Naprzeciw niej stoi "wchłonięte": ile węglowodanów organizm faktycznie przyjął i może
+        Naprzeciw niej stoi „wchłonięte”: ile węglowodanów organizm faktycznie przyjął i może
         wykorzystać, ograniczone jednocześnie dwiema rzeczami — tym, ile zjadłeś, i sufitem
         wchłaniania. Nawet dobrze odżywiony rowerzysta nie przesunie linii obrazującej ilość
         wchłoniętych węglowodanów ponad sufit. Obserwowanie obu linii (zapotrzebowania i
@@ -90,7 +90,7 @@ export default function WhatTheChartShowsPl() {
       />
       <p style={articleTextStyle}>
         Pokazanie tego całego procesu wprost, zamiast jednej liczby, to właściwy sens tego wykresu.
-        Zamienia pytanie "Czy dziś zjadłem wystarczająco?", na które odpowiadasz dopiero po jeździe,
+        Zamienia pytanie „Czy dziś zjadłem wystarczająco?”, na które odpowiadasz dopiero po jeździe,
         w coś, co widzisz z wyprzedzeniem — godziny naprzód — i możesz jeszcze naprawić.
       </p>
       <p>

@@ -6,7 +6,7 @@ export default function Fueling100kmVs300kmPl() {
     <FaqLayout lang="pl" slug="fueling-100km-vs-300km">
       <h1 style={articleH1Style}>Fueling na 100 km vs. 300 km: co się zmienia w strategii</h1>
       <p style={articleTextStyle}>
-        Trasa 300 km to nie jest po prostu "100 km razy trzy". Wraz z liczbą godzin na siodełku
+        Trasa 300 km to nie jest po prostu „100 km razy trzy”. Wraz z liczbą godzin na siodełku
         zmienia się to, co faktycznie ogranicza Twoje tempo — a plan fuelingu dobry na jeden dystans
         potrafi zupełnie zawieść na drugim. Zobaczmy, co konkretnie się zmienia.
       </p>

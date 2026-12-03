@@ -14,14 +14,14 @@ export default function HoneySugarDiyMixDe() {
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           warum du nicht mehr als ca. 90 g Kohlenhydrate pro Stunde aufnehmen kannst
         </a>{' '}
-        erklären: dein Darm hat zwei getrennte "Türen" für Zucker, und beide gleichzeitig zu nutzen
+        erklären: dein Darm hat zwei getrennte „Türen“ für Zucker, und beide gleichzeitig zu nutzen
         hebt deine Aufnahmeobergrenze an.
       </p>
       <p style={articleTextStyle}>
         Haushaltszucker ist ein Molekül namens Saccharose, zusammengesetzt aus einer Glukose- und
         einer Fruktoseeinheit, die miteinander verbunden sind. Ein Enzym im Darm namens Saccharase
         spaltet diese Bindung fast sofort auf und setzt freie Glukose und freie Fruktose im
-        Verhältnis von etwa 1:1 frei. Auch wenn Saccharose auf dem Etikett wie "einfach nur Zucker"
+        Verhältnis von etwa 1:1 frei. Auch wenn Saccharose auf dem Etikett wie „einfach nur Zucker“
         aussieht, macht dein Körper daraus also dieselbe Glukose-Fruktose-Kombination, aus der ein
         Sportgetränk aufgebaut ist.
       </p>
@@ -54,7 +54,7 @@ export default function HoneySugarDiyMixDe() {
         Nichts davon macht einen selbstgemachten Mix zu einer schlechteren Wahl. Für viele Radfahrer
         ist er eine echte, deutlich günstigere Alternative — eine andere Ausgangsbasis, kein
         schwächeres Ergebnis. Deshalb findest du im Mix-Tool von Carb Fueling auch fertige Presets
-        für "Zucker" und "Honig" neben dem Standard-Glukose-Fruktose-Verhältnis, sodass du mit
+        für „Zucker“ und „Honig“ neben dem Standard-Glukose-Fruktose-Verhältnis, sodass du mit
         derselben Aufnahme-Mathematik um beide Optionen herum planen kannst.
       </p>
       <p>

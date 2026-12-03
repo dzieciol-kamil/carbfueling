@@ -36,7 +36,7 @@ export default function BottleVsGelPl() {
         dłuższych, spokojniejszych odcinkach. Żucie i wolniejsze trawienie nie przeszkadzają, gdy
         intensywność jest odpowiednio niska — a prawdziwe jedzenie daje smak i teksturę, których nie
         zapewnią same słodkie żele i napój izotoniczny. Na bardzo długich dystansach ta różnorodność
-        jest bardzo ważna, bo "resetuje" słodki posmak w ustach i pozwala dostarczać kolejne porcje
+        jest bardzo ważna, bo „resetuje” słodki posmak w ustach i pozwala dostarczać kolejne porcje
         węglowodanów, nawet gdy nie mamy już ochoty na słodycze. Problemem może być intensywność i
         teren — trudno żuć i przełykać, jadąc mocno, a na technicznym, wyboistym terenie, gdzie obie
         ręce potrzebne są na kierownicy, jedzenie czegokolwiek robi się niewygodne.
