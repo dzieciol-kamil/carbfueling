@@ -16,7 +16,7 @@ export default function MaltoFructoseBlendPl() {
       <p style={articleTextStyle}>
         Maltodekstryna brzmi jak coś wyjątkowego, ale to po prostu łańcuch cząsteczek glukozy
         połączonych ze sobą. Jelito rozkłada ten łańcuch niemal od razu, więc do ściany jelita
-        dociera już zwykła glukoza. Określenie "węglowodan złożony" jest jak najbardziej trafne, ale
+        dociera już zwykła glukoza. Określenie „węglowodan złożony” jest jak najbardziej trafne, ale
         nie zmienia to, którym transporterem ta glukoza wchodzi do krwi.
       </p>
       <p style={articleTextStyle}>
@@ -38,7 +38,7 @@ export default function MaltoFructoseBlendPl() {
       </p>
       <p style={articleTextStyle}>
         Proporcja między nimi ma znaczenie. Dobry punkt wyjścia to ok. 2 części węglowodanu
-        glukozowego na 1 część fruktozy wagowo — ten sam domyślny miks "Izo", który znajdziesz w tej
+        glukozowego na 1 część fruktozy wagowo — ten sam domyślny miks „Izo”, który znajdziesz w tej
         aplikacji. Taka proporcja wykorzystuje niemal całą przepustowość SGLT1, a jednocześnie
         dodaje na tyle dużo fruktozy, żeby w pełni zapracował też GLUT5.
       </p>
@@ -50,7 +50,7 @@ export default function MaltoFructoseBlendPl() {
       </p>
       <p style={articleTextStyle}>
         Dlatego warto zaglądać do składu żelu czy proszku, a nie tylko na hasła na opakowaniu.
-        Napisy "węglowodany złożone" albo "energia o powolnym uwalnianiu" na opakowaniu nie mówią o
+        Napisy „węglowodany złożone” albo „energia o powolnym uwalnianiu” na opakowaniu nie mówią o
         tym, czy w środku jest sama maltodekstryna, czy mieszanka maltodekstryny z fruktozą — a to
         właśnie ta różnica decyduje, ile faktycznie wchłoniesz w ciągu godziny.
       </p>

@@ -18,7 +18,7 @@ export default function GutTrainingCarbToleranceDe() {
         — man kann sie trainieren, ähnlich wie einen Muskel. Regelmäßige Kohlenhydratzufuhr im
         Training bringt deinem Darm bei, Zucker schneller zu transportieren, bei weniger Blähungen
         und geringerem Krampfrisiko. Diese Anpassung braucht allerdings Wochen systematischer Arbeit
-        — man kann sie nicht am Morgen vor dem Start einfach „einschalten", indem man mehr trinkt.
+        — man kann sie nicht am Morgen vor dem Start einfach „einschalten“, indem man mehr trinkt.
       </p>
       <p style={articleTextStyle}>
         Am sichersten baust du Toleranz schrittweise auf. Starte deutlich unter deinem Zieltempo —

@@ -43,7 +43,7 @@ export default function DiyFlavorAdditivesDe() {
       <p style={articleTextStyle}>
         Unterschätze auch das Salz selbst nicht. Eine Prise Salz liefert nicht nur Natrium — sie
         wirkt auch als Geschmacksverstärker, genau wie in der Küche, wo eine Prise Salz ein fades
-        Gericht „belebt". Wenn dein Iso-Getränk oder Gel fad und eindimensional schmeckt, reicht oft
+        Gericht „belebt“. Wenn dein Iso-Getränk oder Gel fad und eindimensional schmeckt, reicht oft
         etwas zusätzliches Salz, unabhängig davon, wie viel Natrium du für deine Strecke eigentlich
         brauchst (siehe{' '}
         <a href={faqHref('de', 'sodium-electrolytes-cycling')} style={articleLinkStyle}>

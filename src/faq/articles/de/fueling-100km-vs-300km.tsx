@@ -8,7 +8,7 @@ export default function Fueling100kmVs300kmDe() {
         Fueling bei 100 km vs. 300 km: was sich an der Strategie ändert
       </h1>
       <p style={articleTextStyle}>
-        Eine 300-km-Strecke ist nicht einfach "100 km mal drei". Mit der Anzahl der Stunden im
+        Eine 300-km-Strecke ist nicht einfach „100 km mal drei“. Mit der Anzahl der Stunden im
         Sattel ändert sich, was dein Tempo tatsächlich limitiert — und ein Fueling-Plan, der für
         eine Distanz gut funktioniert, kann bei der anderen komplett versagen. Schauen wir, was sich
         konkret ändert.

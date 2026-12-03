@@ -20,7 +20,7 @@ export default function SodiumElectrolytesCyclingPl() {
         organizmu, a nie z poziomu wytrenowania.
       </p>
       <p style={articleTextStyle}>
-        Osoby z górnej granicy tej skali bywają nazywane "słonymi pocącymi się" (ang. salty
+        Osoby z górnej granicy tej skali bywają nazywane „słonymi pocącymi się” (ang. salty
         sweaters). Zwykle łatwo to zauważyć samemu: jeśli po treningu na skórze albo ubraniu zostaje
         widoczny biały nalot czy zaschnięte kryształki, to zaschnięty sód, który został po
         odparowaniu potu. To prosty i wiarygodny sygnał, że tracisz go więcej niż przeciętny
@@ -34,7 +34,7 @@ export default function SodiumElectrolytesCyclingPl() {
       </p>
       <p style={articleTextStyle}>
         Zaczyna to mieć znaczenie w kilku konkretnych sytuacjach: przy długich wysiłkach w upale, u
-        osób, które wiedzą, że mocno lub "słono" się pocą, oraz przy wielogodzinnych czy
+        osób, które wiedzą, że mocno lub „słono” się pocą, oraz przy wielogodzinnych czy
         wielodniowych imprezach. Wtedy straty sodu kumulują się w czasie. W skrajnych przypadkach
         grozi to poważnym stanem zwanym hiponatremią wysiłkową — niebezpiecznie niskim poziomem sodu
         we krwi, do którego dochodzi, gdy przez wiele godzin rozcieńcza się go zbyt dużą ilością
@@ -51,15 +51,15 @@ export default function SodiumElectrolytesCyclingPl() {
         (ważenie się przed i po godzinie jazdy w stałym tempie).
       </p>
       <p style={articleTextStyle}>
-        Wniosek nie brzmi "zawsze dokładaj dodatkowy sód", tylko "poznaj swój profil pocenia i
-        dostosuj go do warunków". Większość rekreacyjnych rowerzystów na umiarkowanych wyjazdach
+        Wniosek nie brzmi „zawsze dokładaj dodatkowy sód”, tylko „poznaj swój profil pocenia i
+        dostosuj go do warunków”. Większość rekreacyjnych rowerzystów na umiarkowanych wyjazdach
         może o tym w ogóle nie myśleć. Najwięcej zyskują ci, którzy jeżdżą długo, w upale albo
-        wielodniowo — zwłaszcza jeśli podejrzewają u siebie "słone" pocenie.
+        wielodniowo — zwłaszcza jeśli podejrzewają u siebie „słone” pocenie.
       </p>
       <p style={articleTextStyle}>
         Jeśli znasz stężenie sodu we własnym pocie — z badania laboratoryjnego albo z oszacowania na
-        podstawie opisanych wyżej oznak "słonego pocenia" — możesz przełożyć to wprost na panel Mix
-        w Carb Fueling. Pole "sól" oznacza tam gramy zwykłej soli kuchennej (NaCl) na 100 ml, a nie
+        podstawie opisanych wyżej oznak „słonego pocenia” — możesz przełożyć to wprost na panel Mix
+        w Carb Fueling. Pole „sól” oznacza tam gramy zwykłej soli kuchennej (NaCl) na 100 ml, a nie
         czysty sód — używamy soli, bo to właśnie ją realnie dosypujesz do bidonu; czysty sód jako
         pierwiastek to silnie reaktywny metal, którego nie kupisz w sklepie ani nie dodasz do
         napoju. W przybliżeniu każde 0,1 g soli na 100 ml napoju dostarcza ok. 390 mg sodu na litr.
