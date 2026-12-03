@@ -12,7 +12,7 @@ export default function HydrationWaterPerHourDe() {
     <FaqLayout lang="de" slug="hydration-water-per-hour">
       <h1 style={articleH1Style}>Wie viel Wasser pro Stunde? Flüssigkeit, Hitze und Schweißrate</h1>
       <p style={articleTextStyle}>
-        Es gibt keine einzige "trink X ml pro Stunde"-Zahl, die für jeden Radfahrer passt. Die
+        Es gibt keine einzige „trink X ml pro Stunde“-Zahl, die für jeden Radfahrer passt. Die
         Schweißrate unterscheidet sich zwischen Menschen enorm — grob 0,5 bis 2,5 Liter pro Stunde,
         manchmal mehr. Sie hängt von deiner Körpergröße, deiner Fitness und Hitzeakklimatisierung,
         von Lufttemperatur und Luftfeuchtigkeit sowie davon ab, wie hart du fährst. Zwei Fahrer auf
@@ -80,7 +80,7 @@ export default function HydrationWaterPerHourDe() {
         </a>{' '}
         und führt zu belastungsbedingter Hyponatriämie — dem einen akuten Notfall in diesem ganzen
         Themenfeld mit dokumentiertem Weg ins Krankenhaus, der typischerweise langsamere Finisher
-        bei langen Events erwischt, die an jedem Verpflegungspunkt "auf Nummer sicher" trinken.
+        bei langen Events erwischt, die an jedem Verpflegungspunkt „auf Nummer sicher“ trinken.
         Deshalb wird der Hydrations-Balken auch bei Überschuss dunkelrot: für mehr trinken, als du
         verlierst, gibt es keine Belohnung.
       </p>

@@ -49,17 +49,17 @@ export default function WhatTheChartShowsDe() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/absorption-cap.jpg')}
-        alt="Die flache, gestrichelte Linie der Aufnahmegrenze über den ansteigenden Linien für Bedarf und Aufgenommenes."
+        alt="Die flache, gestrichelte Linie der Aufnahmeobergrenze über den ansteigenden Linien für Bedarf und Aufgenommenes."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Die gestrichelte Linie „Bedarf" ist die Nachfrageseite. Sie zeigt, wie viele Kohlenhydrate
+        Die gestrichelte Linie „Bedarf“ ist die Nachfrageseite. Sie zeigt, wie viele Kohlenhydrate
         die Strecke zu einer bestimmten Stunde von dir verlangt, abhängig von der
         Belastungsintensität — fährst du einen steilen Anstieg hoch, steigt die Linie, rollst du auf
         der anderen Seite hinunter, fällt sie.
       </p>
       <p style={articleTextStyle}>
-        Ihr gegenüber steht „aufgenommen": wie viele Kohlenhydrate der Körper tatsächlich
+        Ihr gegenüber steht „aufgenommen“: wie viele Kohlenhydrate der Körper tatsächlich
         aufgenommen hat und nutzen kann, begrenzt gleichzeitig durch zwei Dinge — wie viel du
         gegessen hast, und die Aufnahmeobergrenze. Selbst ein gut versorgter Fahrer bringt die Linie
         der aufgenommenen Kohlenhydrate nicht über die Obergrenze hinaus. Beide Linien (Bedarf und
@@ -97,7 +97,7 @@ export default function WhatTheChartShowsDe() {
       />
       <p style={articleTextStyle}>
         Diesen gesamten Prozess direkt sichtbar zu machen, statt einer einzigen Zahl, ist der
-        eigentliche Sinn dieses Diagramms. Es verwandelt die Frage „Habe ich heute genug gegessen?",
+        eigentliche Sinn dieses Diagramms. Es verwandelt die Frage „Habe ich heute genug gegessen?“,
         die du sonst erst nach der Fahrt beantwortest, in etwas, das du im Voraus siehst — Stunden
         im Voraus — und noch korrigieren kannst.
       </p>

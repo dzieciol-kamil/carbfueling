@@ -16,11 +16,11 @@ export const ARTICLES: FaqArticleMeta[] = [
     datePublished: '2026-08-08',
     en: {
       title: "Why can't you absorb more than ~90g of carbs per hour?",
-      description: 'How mixing glucose and fructose raises your gut absorption ceiling.',
+      description: 'How mixing glucose and fructose raises your gut absorption limit.',
     },
     pl: {
       title: 'Dlaczego nie wchłoniesz więcej niż ok. 90 g węglowodanów na godzinę?',
-      description: 'Jak mieszanka glukozy i fruktozy podnosi sufit wchłaniania jelitowego.',
+      description: 'Jak mieszanka glukozy i fruktozy podnosi limit wchłaniania jelitowego.',
     },
     de: {
       title: 'Warum kannst du nicht mehr als ca. 90 g Kohlenhydrate pro Stunde aufnehmen?',
@@ -33,7 +33,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     },
     es: {
       title: '¿Por qué no puedes absorber más de ~90 g de carbohidratos por hora?',
-      description: 'Cómo mezclar glucosa y fructosa eleva el techo de absorción de tu intestino.',
+      description: 'Cómo mezclar glucosa y fructosa eleva el límite de absorción de tu intestino.',
     },
   },
   {
@@ -44,7 +44,7 @@ export const ARTICLES: FaqArticleMeta[] = [
       description: 'The gap between carbs burned and carbs delivered, and how to watch it.',
     },
     pl: {
-      title: 'Co się dzieje, gdy "łapiesz bombę" — i jak to przewidzieć',
+      title: 'Co się dzieje, gdy „łapiesz bombę” — i jak to przewidzieć',
       description: 'Luka między spalanymi a dostarczanymi węglowodanami i jak ją obserwować.',
     },
     de: {
@@ -246,7 +246,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Natrium auf dem Rad: wann zusätzliche Elektrolyte wirklich einen Unterschied machen',
       description:
-        'Wie du erkennst, ob du zu den "Salty Sweaters" gehörst, und wann sich zusätzliches Natrium lohnt.',
+        'Wie du erkennst, ob du zu den „Salty Sweaters“ gehörst, und wann sich zusätzliches Natrium lohnt.',
     },
     it: {
       title: 'Sodio in bici: quando gli elettroliti extra fanno davvero la differenza',
@@ -293,17 +293,17 @@ export const ARTICLES: FaqArticleMeta[] = [
     slug: 'heat-carb-plan',
     datePublished: '2026-08-08',
     en: {
-      title: "How heat changes your carb plan (it's not just 'drink more')",
+      title: 'How heat changes your carb plan (it\'s not just "drink more")',
       description:
         'Why hot-weather riding shifts what and how much you should take in, not just how much you drink.',
     },
     pl: {
-      title: "Jak upał zmienia Twój plan węglowodanowy (to nie tylko 'pij więcej')",
+      title: 'Jak upał zmienia Twój plan węglowodanowy (to nie tylko „pij więcej”)',
       description:
         'Dlaczego jazda w upale zmienia to, co i ile powinieneś przyjmować — nie tylko ile pijesz.',
     },
     de: {
-      title: "Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur 'mehr trinken')",
+      title: 'Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur „mehr trinken“)',
       description:
         'Warum Hitze nicht nur mehr Schweiß bedeutet, sondern auch die Kohlenhydrataufnahme deines Darms bremst.',
     },
@@ -411,11 +411,11 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'What the chart actually shows: from bottle to bloodstream',
       description:
-        'A line-by-line walkthrough of the simulation — intake, gut, absorption cap, and deficit.',
+        'A line-by-line walkthrough of the simulation — intake, gut, absorption limit, and deficit.',
     },
     pl: {
       title: 'Co właściwie pokazuje wykres: od bidonu do krwiobiegu',
-      description: 'Wykres linia po linii — spożycie, żołądek, sufit wchłaniania i niedobór.',
+      description: 'Wykres linia po linii — spożycie, żołądek, limit wchłaniania i niedobór.',
     },
     de: {
       title: 'Was das Diagramm eigentlich zeigt: von der Flasche in den Blutkreislauf',
@@ -429,7 +429,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     },
     es: {
       title: 'Qué muestra realmente el gráfico: del bidón a la sangre',
-      description: 'El gráfico línea a línea — ingesta, estómago, techo de absorción y déficit.',
+      description: 'El gráfico línea a línea — ingesta, estómago, límite de absorción y déficit.',
     },
   },
   {
@@ -438,13 +438,13 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Running vs. cycling: how carb needs and absorption really differ',
       description:
-        "Your gut's absorption ceiling doesn't change between running and cycling — but your practical target should. Here's why.",
+        "Your gut's absorption limit doesn't change between running and cycling — but your practical target should. Here's why.",
     },
     pl: {
       title:
         'Bieganie vs rower: czym naprawdę różni się zapotrzebowanie i wchłanianie węglowodanów',
       description:
-        'Sufit wchłaniania jelita nie zmienia się między bieganiem a rowerem — ale Twój praktyczny cel powinien. Oto dlaczego.',
+        'Limit wchłaniania jelita nie zmienia się między bieganiem a rowerem — ale Twój praktyczny cel powinien. Oto dlaczego.',
     },
     de: {
       title: 'Laufen vs. Rad: wie sich Kohlenhydratbedarf und -aufnahme wirklich unterscheiden',
@@ -460,7 +460,7 @@ export const ARTICLES: FaqArticleMeta[] = [
       title:
         'Correr frente a pedalear: en qué se diferencian realmente la necesidad y la absorción de carbohidratos',
       description:
-        'El techo de absorción de tu intestino no cambia entre correr y pedalear — pero tu objetivo práctico sí debería. Te explicamos por qué.',
+        'El límite de absorción de tu intestino no cambia entre correr y pedalear — pero tu objetivo práctico sí debería. Te explicamos por qué.',
     },
   },
   {

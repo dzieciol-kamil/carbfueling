@@ -6,7 +6,7 @@ export default function Fueling100kmVs300kmPl() {
     <FaqLayout lang="pl" slug="fueling-100km-vs-300km">
       <h1 style={articleH1Style}>Fueling na 100 km vs. 300 km: co się zmienia w strategii</h1>
       <p style={articleTextStyle}>
-        Trasa 300 km to nie jest po prostu "100 km razy trzy". Wraz z liczbą godzin na siodełku
+        Trasa 300 km to nie jest po prostu „100 km razy trzy”. Wraz z liczbą godzin na siodełku
         zmienia się to, co faktycznie ogranicza Twoje tempo — a plan fuelingu dobry na jeden dystans
         potrafi zupełnie zawieść na drugim. Zobaczmy, co konkretnie się zmienia.
       </p>
@@ -14,7 +14,7 @@ export default function Fueling100kmVs300kmPl() {
         Na krótszym wyjeździe — 2-4 godziny, czyli mniej więcej tyle, ile zajmuje 100 km w
         umiarkowanym tempie — głównym ograniczeniem jest{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
-          sufit wchłaniania
+          limit wchłaniania
         </a>{' '}
         jelita. Niezależnie od tego, ile zjesz, jelito przepuści tylko określoną liczbę gramów
         węglowodanów na godzinę. Dobra wiadomość jest taka, że przy kilku godzinach zmęczenie układu
@@ -27,7 +27,7 @@ export default function Fueling100kmVs300kmPl() {
         to już inna historia. Całkowity wydatek energetyczny w ciągu dnia jest ogromny, ale średnia
         intensywność naturalnie spada, im dłużej jesteś w trasie. Niższa intensywność oznacza, że
         organizm potrzebuje trochę mniej węglowodanów na godzinę niż wcześniej, co nieco odciąża
-        problem samego sufitu wchłaniania. Większym wyzwaniem stają się za to inne rzeczy: godziny
+        problem samego limitu wchłaniania. Większym wyzwaniem stają się za to inne rzeczy: godziny
         ciągłego jedzenia i picia męczą żołądek, a ten sam żel czy napój, który smakował dobrze w
         drugiej godzinie, w ósmej potrafi być nie do przełknięcia. To zjawisko czasem nazywa się
         zmęczeniem smakowym. Prawdziwe jedzenie i słone przekąski —{' '}

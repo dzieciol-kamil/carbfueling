@@ -34,7 +34,7 @@ export default function WhatTheChartShowsPl() {
       />
       <p style={articleTextStyle}>
         Bez względu na to, ile zjesz, Twoje jelito wpuści do krwiobiegu tylko ograniczoną ilość
-        węglowodanów na godzinę. To jest sufit wchłaniania i na wykresie widać go jako poziomą linię
+        węglowodanów na godzinę. To jest limit wchłaniania i na wykresie widać go jako poziomą linię
         ograniczenia. Przy dobrej mieszance glukozowo-fruktozowej ten sufit dla większości
         rowerzystów wynosi ok. 90 g na godzinę — zobacz,{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
@@ -49,13 +49,13 @@ export default function WhatTheChartShowsPl() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Przerywana linia "zapotrzebowania" to strona popytu. Pokazuje, ile węglowodanów wymaga od
+        Przerywana linia „zapotrzebowania” to strona popytu. Pokazuje, ile węglowodanów wymaga od
         Ciebie trasa w danej godzinie, zależnie od intensywności wysiłku — wjedź na stromy podjazd,
         a linia rośnie, zjedź z drugiej strony, a spada.
       </p>
       <p style={articleTextStyle}>
-        Naprzeciw niej stoi "wchłonięte": ile węglowodanów organizm faktycznie przyjął i może
-        wykorzystać, ograniczone jednocześnie dwiema rzeczami — tym, ile zjadłeś, i sufitem
+        Naprzeciw niej stoi „wchłonięte”: ile węglowodanów organizm faktycznie przyjął i może
+        wykorzystać, ograniczone jednocześnie dwiema rzeczami — tym, ile zjadłeś, i limitem
         wchłaniania. Nawet dobrze odżywiony rowerzysta nie przesunie linii obrazującej ilość
         wchłoniętych węglowodanów ponad sufit. Obserwowanie obu linii (zapotrzebowania i
         wchłoniętych) obok siebie, godzina po godzinie, to sedno czytania tego wykresu.
@@ -90,7 +90,7 @@ export default function WhatTheChartShowsPl() {
       />
       <p style={articleTextStyle}>
         Pokazanie tego całego procesu wprost, zamiast jednej liczby, to właściwy sens tego wykresu.
-        Zamienia pytanie "Czy dziś zjadłem wystarczająco?", na które odpowiadasz dopiero po jeździe,
+        Zamienia pytanie „Czy dziś zjadłem wystarczająco?”, na które odpowiadasz dopiero po jeździe,
         w coś, co widzisz z wyprzedzeniem — godziny naprzód — i możesz jeszcze naprawić.
       </p>
       <p>

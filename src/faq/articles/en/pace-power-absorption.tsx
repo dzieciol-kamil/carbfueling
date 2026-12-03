@@ -21,8 +21,8 @@ export default function PacePowerAbsorptionEn() {
       <p style={articleTextStyle}>
         Carb Fueling's intensity setting (low, mid, high) changes the demand side of the equation:
         it estimates how many carbs a given route burns per hour based on how hard you're riding.
-        But that number is only half the picture. The other half is your gut's absorption ceiling —
-        a largely separate limit set by the transport proteins in your intestinal wall, explained in{' '}
+        But that number is only half the picture. The other half is your gut's absorption limit — a
+        largely separate limit set by the transport proteins in your intestinal wall, explained in{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           why you can't absorb more than about 90g of carbs per hour
         </a>
@@ -30,10 +30,10 @@ export default function PacePowerAbsorptionEn() {
       </p>
       <p style={articleTextStyle}>
         Here's the part that surprises people: for most of the intensity range you'll actually ride
-        at, that absorption ceiling stays roughly constant. Whether you're spinning easy or pushing
-        a solid tempo, your gut can still move around 60g/h from a single carb source, or up to
-        about 90g/h from a good glucose-fructose blend. Riding harder increases what you need. It
-        does not automatically increase what you can take in.
+        at, that absorption limit stays roughly constant. Whether you're spinning easy or pushing a
+        solid tempo, your gut can still move around 60g/h from a single carb source, or up to about
+        90g/h from a good glucose-fructose blend. Riding harder increases what you need. It does not
+        automatically increase what you can take in.
       </p>
       <p style={articleTextStyle}>
         That changes at the extreme end of the effort scale. Above roughly 80-90% of your maximum
@@ -45,10 +45,10 @@ export default function PacePowerAbsorptionEn() {
       </p>
       <p style={articleTextStyle}>
         For most endurance riding — steady, moderate-to-hard, multi-hour efforts — you never reach
-        that extreme zone. So you can reasonably assume your trained absorption ceiling holds for
-        the whole ride. Racing at very high sustained intensity is where fueling actually gets
-        harder, and it's not simply because you need more carbs. Your capacity to take them in can
-        shrink at exactly the wrong moment.
+        that extreme zone. So you can reasonably assume your trained absorption limit holds for the
+        whole ride. Racing at very high sustained intensity is where fueling actually gets harder,
+        and it's not simply because you need more carbs. Your capacity to take them in can shrink at
+        exactly the wrong moment.
       </p>
       <p style={articleTextStyle}>
         This is one reason{' '}

@@ -10,14 +10,14 @@ import {
 export default function BonkCrisisPl() {
   return (
     <FaqLayout lang="pl" slug="bonk-crisis">
-      <h1 style={articleH1Style}>Co się dzieje, gdy "łapiesz bombę" — i jak to przewidzieć</h1>
+      <h1 style={articleH1Style}>Co się dzieje, gdy „łapiesz bombę” — i jak to przewidzieć</h1>
       <p style={articleTextStyle}>
         Bomba nie przychodzi nagle. To efekt luki, która rośnie przez całą trasę — między
         węglowodanami, które spalasz, a tymi, które faktycznie dostarczasz.
       </p>
       <p style={articleTextStyle}>
         Mięśnie spalają węglowodany w tempie zależnym od wysiłku: mocniejsze tempo, szybsze
-        spalanie. Jelito dostarcza węglowodany we własnym tempie — ograniczonym sufitem wchłaniania
+        spalanie. Jelito dostarcza węglowodany we własnym tempie — ograniczonym limitem wchłaniania
         (zobacz{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego nie wchłoniesz więcej niż ok. 90 g/h
@@ -33,7 +33,7 @@ export default function BonkCrisisPl() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Sygnał ostrzegawczy widać zanim to nastąpi: rosnąca luka między "spalone" a "dostarczone" na
+        Sygnał ostrzegawczy widać zanim to nastąpi: rosnąca luka między „spalone” a „dostarczone” na
         osi czasu. Carb Fueling rysuje obie linie podczas planowania trasy, więc widzisz otwierającą
         się lukę i możesz zareagować — wcześniejszy posiłek, bardziej skoncentrowaną mieszankę
         węglowodanów albo trochę wolniejsze tempo — zanim zrobi się z tego kryzys.
