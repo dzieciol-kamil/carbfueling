@@ -13,14 +13,6 @@ export interface KnownIssue {
 
 // prettier-ignore
 export const KNOWN_ISSUES: KnownIssue[] = [
-  // numbers
-  { file: 'src/faq/articles/de/carb-transporter-mix.tsx', check: 'numbers', note: 'PL writes "o około połowę" (a word), DE has the digits 50' },
-  { file: 'src/faq/articles/en/bottle-refill-planning.tsx', check: 'numbers', note: 'PL writes "zerowym zapasie" (a word), EN "0%"' },
-  { file: 'src/faq/articles/en/carb-transporter-mix.tsx', check: 'numbers', note: 'PL writes "o około połowę" (a word), EN has the digits 50' },
-  { file: 'src/faq/articles/es/bottle-refill-planning.tsx', check: 'numbers', note: 'PL writes "zerowym zapasie" (a word), ES "0 %"' },
-  { file: 'src/faq/articles/es/carb-transporter-mix.tsx', check: 'numbers', note: 'PL writes "o około połowę" (a word), ES has the digits 50' },
-  { file: 'src/faq/articles/it/bottle-refill-planning.tsx', check: 'numbers', note: 'PL writes "zerowym zapasie" (a word), IT "0%"' },
-  { file: 'src/faq/articles/it/carb-transporter-mix.tsx', check: 'numbers', note: 'PL writes "o około połowę" (a word), IT has the digits 50' },
   // dashes
   { file: 'src/faq/articles/de/bonk-crisis.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/de/bottle-refill-planning.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },

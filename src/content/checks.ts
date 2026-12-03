@@ -8,6 +8,7 @@ import type { ArticleFacts } from './extract.ts';
 import { addressFindings, dashFindings, quoteFindings } from './policy.ts';
 import type { ContentLang, Finding } from './policy.ts';
 import { glossaryFindings } from './glossary.ts';
+import { NUMBER_EQUIVALENTS } from './numberEquivalents.ts';
 
 /** PL first: it is the source language (articles are written in Polish, then translated). */
 export const CONTENT_LANGS: readonly ContentLang[] = ['pl', 'en', 'de', 'es', 'it'];
@@ -135,6 +136,7 @@ function articleTexts(facts: ArticleFacts): Text[] {
 
 function crossLangViolations(
   check: (typeof CROSS_LANG_CHECKS)[number],
+  slug: string,
   ref: ArticleFacts,
   other: ArticleFacts,
   lang: string,
@@ -156,8 +158,14 @@ function crossLangViolations(
   switch (check) {
     case 'numbers': {
       const prose = (f: ArticleFacts): Text[] => articleTexts(f);
+      // Values this article writes as a word in some language (numberEquivalents.ts).
+      const inWords = new Set(
+        NUMBER_EQUIVALENTS.filter((e) => e.slug === slug).map((e) => e.value),
+      );
       const numbers = (f: ArticleFacts): string[] =>
-        prose(f).flatMap((t) => findNumbers(t.text).map((n) => n.value));
+        prose(f)
+          .flatMap((t) => findNumbers(t.text).map((n) => n.value))
+          .filter((v) => !inWords.has(v));
       const refProse = prose(ref);
       const otherProse = prose(other);
       // Each differing number, shown in the paragraph that has it, next to the paragraph in the
@@ -251,7 +259,7 @@ export function runChecks(input: ContentInput): Case[] {
         cases.push({
           check,
           file: articlePath(lang, slug),
-          violations: crossLangViolations(check, ref, article(lang, slug), lang),
+          violations: crossLangViolations(check, slug, ref, article(lang, slug), lang),
         });
       }
     }
