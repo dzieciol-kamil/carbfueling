@@ -15,8 +15,15 @@ moved, trust the filesystem over this file and update it.
 - `public/` — static assets served as-is by Vite.
 - `scripts/` — `dev.sh` (start dev server), `build-static.mjs` (prerender `en/`/`pl/`/`de/`/`es/`/`it/`), `renderPage.mjs`,
   `content-diff.mjs` (fact-preservation check for copy edits: numbers, links, images, URLs and sources
-  lines of each changed content file vs a base ref; usage in its header).
+  lines of each changed content file vs a base ref; usage in its header), `gen-glossary.mjs`
+  (regenerates the glossary block of each humanizer overlay from `src/content/glossary.ts`).
 - `.github/` — CI workflows.
+- `.claude/` — Claude Code project files (the rest of `.claude/` is gitignored: local settings).
+  - `skills/humanizer/` — the humanizer skill for site copy (issue #152): `SKILL.md` (entry point,
+    read order and precedence), `core.md` + `LICENSE` (blader/humanizer v4.0.0, verbatim; pin and
+    update steps in `UPSTREAM.md`), `references/project.md` (meaning rules and house rules for every
+    language, #151 failure catalogue), `references/<lang>.md` (language overlay; only `pl.md` so far,
+    its glossary block generated from `src/content/glossary.ts`), `evals/pl/` (calibration cases).
 
 ## src/
 
@@ -89,9 +96,11 @@ moved, trust the filesystem over this file and update it.
 - `content/` — **content checks over the site copy** (issue #152), framework-free and loadable by plain Node:
   `extract.ts` (visible text, numbers, links, images, sources lines from a TSX content file),
   `policy.ts` (per-language quote/dash/form-of-address rules), `glossary.ts` (canonical UI terms from
-  `strings.ts` and their banned variants), `checks.ts` (runs every check, one case per file),
-  `knownIssues.ts` (failures that predate the checks, skipped with a #152 reference), `content.test.ts`
-  (the tests over FAQ, registry, landing and footer); unit tests in `extract.test.ts`, `policy.test.ts`.
+  `strings.ts`, their banned variants, and `renderGlossaryMarkdown()` for the humanizer overlays),
+  `checks.ts` (runs every check, one case per file), `knownIssues.ts` (failures that predate the
+  checks, skipped with a #152 reference), `content.test.ts` (the tests over FAQ, registry, landing and
+  footer), `skill.test.ts` (humanizer `core.md` matches its pinned sha256; overlay glossary blocks match
+  `glossary.ts`); unit tests in `extract.test.ts`, `policy.test.ts`.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
 - `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
@@ -109,5 +118,6 @@ moved, trust the filesystem over this file and update it.
 - Any user-visible text → `src/i18n/strings.ts`.
 - Content checks (cross-language numbers/links, quotes, dashes, address, glossary) → `src/content/`;
   fact diff for copy edits → `scripts/content-diff.mjs`.
+- Rewriting site copy (humanizer rules, language overlays) → `.claude/skills/humanizer/`.
 - Mobile UI → `src/components/mobile/`.
 - Desktop UI → `src/components/panels/` + `src/components/chart/` + `src/components/lanes/`.
