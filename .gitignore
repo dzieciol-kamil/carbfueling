@@ -6,6 +6,7 @@ dist-ssr
 .DS_Store
 docs/
 IDEAS.md
-# Claude Code: local settings stay private; the project skills are shared.
+# Claude Code: local settings stay private; the project skills and agents are shared.
 .claude/*
 !.claude/skills/
+!.claude/agents/
