@@ -25,7 +25,7 @@ export default function RunningVsCyclingCarbsEs() {
         Empecemos por lo que no cambia. Los estudios que comparan directamente la oxidación de
         carbohidratos exógenos entre correr y pedalear a un esfuerzo similar no encontraron
         diferencias significativas en cuántos carbohidratos podía procesar realmente el cuerpo por
-        hora. El techo de absorción del intestino — fijado por los transportadores de azúcar de la
+        hora. El límite de absorción del intestino — fijado por los transportadores de azúcar de la
         pared intestinal, que explicamos en{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué no puedes absorber más de unos 90 g de carbohidratos por hora

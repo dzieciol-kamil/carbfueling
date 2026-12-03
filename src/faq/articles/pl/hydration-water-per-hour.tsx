@@ -12,7 +12,7 @@ export default function HydrationWaterPerHourPl() {
     <FaqLayout lang="pl" slug="hydration-water-per-hour">
       <h1 style={articleH1Style}>Ile wody na godzinę? Nawodnienie, temperatura i tempo pocenia</h1>
       <p style={articleTextStyle}>
-        Nie ma jednej uniwersalnej liczby "pij X ml na godzinę", która pasuje do każdego rowerzysty.
+        Nie ma jednej uniwersalnej liczby „pij X ml na godzinę”, która pasuje do każdego rowerzysty.
         Tempo pocenia różni się między ludźmi ogromnie — od ok. 0,5 do ponad 2,5 litra na godzinę.
         Zależy od budowy ciała, poziomu wytrenowania i aklimatyzacji do upałów, temperatury i
         wilgotności powietrza oraz intensywności jazdy. Dwie osoby na tej samej trasie, w tym samym
@@ -74,7 +74,7 @@ export default function HydrationWaterPerHourPl() {
         </a>{' '}
         i prowadzi do hiponatremii wysiłkowej — jedynego ostrego zagrożenia w całej tej dziedzinie z
         udokumentowaną drogą do szpitala, i takiego, które dopada zwykle wolniejszych uczestników
-        długich imprez, pijących na każdym punkcie „na zapas". Dlatego pasek nawodnienia robi się
+        długich imprez, pijących na każdym punkcie „na zapas”. Dlatego pasek nawodnienia robi się
         bordowy również przy nadmiarze: za wypicie więcej, niż tracisz, nie ma nagrody.
       </p>
       <p style={articleTextStyle}>

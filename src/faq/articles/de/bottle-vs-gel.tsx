@@ -38,7 +38,7 @@ export default function BottleVsGelDe() {
         längeren, ruhigeren Abschnitten. Kauen und langsamere Verdauung stören nicht, wenn die
         Intensität niedrig genug ist — und richtiges Essen bringt Geschmack und Textur, die reine
         süße Gels und Iso-Getränk nicht bieten können. Auf sehr langen Distanzen ist diese
-        Abwechslung sehr wichtig, weil sie den süßen Geschmack im Mund "zurücksetzt" und dir
+        Abwechslung sehr wichtig, weil sie den süßen Geschmack im Mund „zurücksetzt“ und dir
         erlaubt, weiter Kohlenhydrate aufzunehmen, selbst wenn du keine Lust mehr auf Süßes hast.
         Das Problem können Intensität und Gelände sein — es ist schwer zu kauen und zu schlucken,
         wenn du hart fährst, und auf technischem, holprigem Terrain, wo beide Hände am Lenker

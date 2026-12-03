@@ -43,7 +43,7 @@ export default function CarbTransporterMixEn() {
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}
-        alt="Mix panel showing the glucose:fructose ratio presets and the resulting absorption ceiling in Carb Fueling."
+        alt="Mix panel showing the glucose:fructose ratio presets and the resulting absorption limit in Carb Fueling."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

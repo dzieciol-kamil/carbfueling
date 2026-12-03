@@ -14,14 +14,14 @@ export default function HoneySugarDiyMixPl() {
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego nie wchłoniesz więcej niż ok. 90 g węglowodanów na godzinę
         </a>
-        : jelito ma dwoje osobnych "drzwi" na cukier, a użycie obu naraz podnosi Twój sufit
+        : jelito ma dwoje osobnych „drzwi” na cukier, a użycie obu naraz podnosi Twój limit
         wchłaniania.
       </p>
       <p style={articleTextStyle}>
         Zwykły cukier to sacharoza — cząsteczka złożona z jednej reszty glukozy i jednej reszty
         fruktozy, połączonych ze sobą. Enzym w jelicie zwany sacharazą rozbija to wiązanie niemal
         natychmiast, uwalniając wolną glukozę i wolną fruktozę w proporcji zbliżonej do 1:1. Więc
-        mimo że na etykiecie sacharoza wygląda jak "zwykły cukier", organizm i tak zamienia ją w tę
+        mimo że na etykiecie sacharoza wygląda jak „zwykły cukier”, organizm i tak zamienia ją w tę
         samą kombinację glukoza-fruktoza, na której bazują napoje sportowe.
       </p>
       <p style={articleTextStyle}>
@@ -50,7 +50,7 @@ export default function HoneySugarDiyMixPl() {
       <p style={articleTextStyle}>
         Nic z tego nie czyni domowego miksu gorszą opcją. To realna, dużo tańsza alternatywa dla
         wielu rowerzystów — inne źródło, a nie słabszy wynik. Dlatego właśnie w narzędziu do
-        mieszania w Carb Fueling znajdziesz gotowe presety "cukier" i "miód" obok standardowej
+        mieszania w Carb Fueling znajdziesz gotowe presety „cukier” i „miód” obok standardowej
         proporcji glukoza-fruktoza, żeby móc planować wokół obu opcji z tą samą matematyką
         wchłaniania.
       </p>

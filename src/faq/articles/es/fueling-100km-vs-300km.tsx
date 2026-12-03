@@ -15,7 +15,7 @@ export default function Fueling100kmVs300kmEs() {
         En una salida más corta — digamos de 2 a 4 horas, más o menos lo que lleva hacer 100 km a
         ritmo moderado — el límite principal es el{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
-          techo de absorción
+          límite de absorción
         </a>{' '}
         de tu intestino. El intestino solo puede asimilar una cierta cantidad de gramos de
         carbohidratos por hora, comas lo que comas. La buena noticia es que en unas pocas horas la
@@ -29,9 +29,9 @@ export default function Fueling100kmVs300kmEs() {
         una ruta de 300 km — cambia el panorama. La energía total quemada a lo largo del día es
         enorme, pero tu intensidad media baja de forma natural cuanto más tiempo pasas sobre la
         bici. Menos intensidad significa que tu cuerpo necesita algo menos de carbohidratos por hora
-        que al principio, lo que alivia un poco el problema puro del techo de absorción. Los grandes
-        retos pasan a ser otros: horas comiendo y bebiendo sin parar desgastan el intestino, y el
-        mismo gel o la misma bebida que te sentaban bien en la segunda hora pueden resultar
+        que al principio, lo que alivia un poco el problema puro del límite de absorción. Los
+        grandes retos pasan a ser otros: horas comiendo y bebiendo sin parar desgastan el intestino,
+        y el mismo gel o la misma bebida que te sentaban bien en la segunda hora pueden resultar
         difíciles de tragar en la octava. Es lo que a veces se llama fatiga del sabor. La comida de
         verdad y las opciones saladas —{' '}
         <a href={faqHref('es', 'rice-cake-bars')} style={articleLinkStyle}>

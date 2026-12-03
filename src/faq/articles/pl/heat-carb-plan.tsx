@@ -11,12 +11,12 @@ export default function HeatCarbPlanPl() {
   return (
     <FaqLayout lang="pl" slug="heat-carb-plan">
       <h1 style={articleH1Style}>
-        Jak upał zmienia Twój plan węglowodanowy (to nie tylko "pij więcej")
+        Jak upał zmienia Twój plan węglowodanowy (to nie tylko „pij więcej”)
       </h1>
       <p style={articleTextStyle}>
         Upał zwiększa tempo pocenia, ale to nie wszystko — dodatkowo obciąża organizm próbą
         utrzymania temperatury ciała. Żeby się schłodzić, organizm kieruje więcej krwi do skóry. Ta
-        krew musi skądś pochodzić, a jednym z miejsc, z których jest "pożyczana", jest jelito. To
+        krew musi skądś pochodzić, a jednym z miejsc, z których jest „pożyczana”, jest jelito. To
         normalna, zdrowa reakcja, która ma znaczenie przy planowaniu odżywiania.
       </p>
       <p style={articleTextStyle}>
@@ -27,7 +27,7 @@ export default function HeatCarbPlanPl() {
         w przetwarzaniu tego, co do niego trafia.
       </p>
       <p style={articleTextStyle}>
-        Dlatego rada "po prostu pij więcej" jest niepełna. Jeśli zdolność jelita do wchłaniania jest
+        Dlatego rada „po prostu pij więcej” jest niepełna. Jeśli zdolność jelita do wchłaniania jest
         już nieco ograniczona przez stres cieplny, dodatkowy płyn to dobry kierunek — ale
         utrzymywanie tego samego mocnego stężenia węglowodanów przy większej ilości płynu może się
         odbić czkawką. Efektem bywają wzdęcia, mdłości albo skurcze żołądka.

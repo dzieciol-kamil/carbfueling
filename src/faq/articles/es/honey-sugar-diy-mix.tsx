@@ -16,7 +16,7 @@ export default function HoneySugarDiyMixEs() {
           por qué no puedes absorber más de ~90 g de carbohidratos por hora
         </a>
         : tu intestino tiene dos puertas distintas para el azúcar, y usar las dos a la vez eleva tu
-        techo de absorción.
+        límite de absorción.
       </p>
       <p style={articleTextStyle}>
         El azúcar común es una molécula llamada sacarosa, formada por una unidad de glucosa y una de

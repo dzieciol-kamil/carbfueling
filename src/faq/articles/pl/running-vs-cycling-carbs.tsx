@@ -24,7 +24,7 @@ export default function RunningVsCyclingCarbsPl() {
         Zacznijmy od tego, co się nie zmienia. Badania porównujące bezpośrednio utlenianie
         węglowodanów egzogennych podczas biegania i jazdy na rowerze przy podobnej intensywności nie
         wykazały istotnej różnicy w tym, ile węglowodanów na godzinę organizm faktycznie przetwarza.
-        Sufit wchłaniania jelita — wyznaczany przez transportery cukru w ścianie jelita, opisany w
+        Limit wchłaniania jelita — wyznaczany przez transportery cukru w ścianie jelita, opisany w
         artykule o tym,{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego nie wchłoniesz więcej niż ok. 90 g węglowodanów na godzinę
@@ -51,9 +51,9 @@ export default function RunningVsCyclingCarbsPl() {
         — bo sam sport jest częścią obciążenia, nie tylko wysiłek.
       </p>
       <p style={articleTextStyle}>
-        Praktyczny wniosek nie brzmi "jedz mniej, bo Twoje jelito jest słabsze". Brzmi raczej "jedz
+        Praktyczny wniosek nie brzmi „jedz mniej, bo Twoje jelito jest słabsze”. Brzmi raczej „jedz
         z mniejszym marginesem błędu, bo ten sam plan gram w gram ma mniej miejsca, żeby coś poszło
-        nie tak". Widełki węglowodanów na godzinę wg intensywności i czasu trwania z artykułu{' '}
+        nie tak”. Widełki węglowodanów na godzinę wg intensywności i czasu trwania z artykułu{' '}
         <a href={faqHref('pl', 'carbs-per-hour-by-intensity')} style={articleLinkStyle}>
           ile węglowodanów na godzinę naprawdę potrzebujesz
         </a>{' '}

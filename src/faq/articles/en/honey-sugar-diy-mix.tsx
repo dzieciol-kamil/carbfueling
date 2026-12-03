@@ -15,7 +15,7 @@ export default function HoneySugarDiyMixEn() {
           why you can't absorb more than ~90g of carbs per hour
         </a>
         : your gut has two separate doors for sugar, and using both at once raises your absorption
-        ceiling.
+        limit.
       </p>
       <p style={articleTextStyle}>
         Table sugar is a molecule called sucrose, made of one glucose unit and one fructose unit

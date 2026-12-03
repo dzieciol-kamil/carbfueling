@@ -104,10 +104,12 @@ moved, trust the filesystem over this file and update it.
   `extract.ts` (visible text, numbers, links, images, sources lines from a TSX content file),
   `policy.ts` (per-language quote/dash/form-of-address rules), `glossary.ts` (canonical UI terms from
   `strings.ts`, their banned variants, and `renderGlossaryMarkdown()` for the humanizer overlays),
-  `checks.ts` (runs every check, one case per file), `knownIssues.ts` (failures that predate the
-  checks, skipped with a #152 reference), `content.test.ts` (the tests over FAQ, registry, landing and
-  footer), `skill.test.ts` (humanizer `core.md` matches its pinned sha256; overlay glossary blocks match
-  `glossary.ts`); unit tests in `extract.test.ts`, `policy.test.ts`.
+  `checks.ts` (runs every check, one case per file), `numberEquivalents.ts` (numbers an article writes
+  as a word in some language, left out of the numbers check for that article), `knownIssues.ts`
+  (failures that predate the checks, skipped with a #152 reference), `content.test.ts` (the tests over
+  FAQ, registry, landing and footer), `skill.test.ts` (humanizer `core.md` matches its pinned sha256;
+  overlay glossary blocks match `glossary.ts`); unit tests in `extract.test.ts`, `policy.test.ts`,
+  `checks.test.ts`.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
 - `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
