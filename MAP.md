@@ -9,14 +9,16 @@ moved, trust the filesystem over this file and update it.
 - `src/` — app source (see below).
 - `docs/` — **gitignored**, local-only spec/planning docs (see `docs/backlog.md` for open epics/ideas,
   `docs/adr/` for architecture decisions, `docs/superpowers/` for plans/specs, `docs/tests/` for autoplan
-  scenario fixtures).
+  scenario fixtures, `docs/humanizer/` for humanizer fact cards and run artifacts).
 - `en/`, `pl/`, `de/`, `es/`, `it/` — prerendered static output (e.g. `en/planner/index.html`) committed by
   `scripts/build-static.mjs`, per ADR 0001 (language-prefixed static routing). Generated, but tracked in git.
 - `public/` — static assets served as-is by Vite.
 - `scripts/` — `dev.sh` (start dev server), `build-static.mjs` (prerender `en/`/`pl/`/`de/`/`es/`/`it/`), `renderPage.mjs`,
   `content-diff.mjs` (fact-preservation check for copy edits: numbers, links, images, URLs and sources
   lines of each changed content file vs a base ref; usage in its header), `gen-glossary.mjs`
-  (regenerates the glossary block of each humanizer overlay from `src/content/glossary.ts`).
+  (regenerates the glossary block of each humanizer overlay from `src/content/glossary.ts`),
+  `content-stats.mjs` (words, pause dashes and straight quotes of one article before/after a humanizer
+  run, per language).
 - `.github/` — CI workflows.
 - `.claude/` — Claude Code project files (the rest of `.claude/` is gitignored: local settings).
   - `skills/humanizer/` — the humanizer skill for site copy (issue #152): `SKILL.md` (entry point,
@@ -24,6 +26,11 @@ moved, trust the filesystem over this file and update it.
     update steps in `UPSTREAM.md`), `references/project.md` (meaning rules and house rules for every
     language, #151 failure catalogue), `references/<lang>.md` (language overlay; only `pl.md` so far,
     its glossary block generated from `src/content/glossary.ts`), `evals/pl/` (calibration cases).
+  - `skills/humanize-article/` — the `/humanize-article <slug>` command: runs the agents below on one
+    FAQ article in 5 languages and opens a PR led by the owner's decisions (PR body template inside).
+  - `agents/` — subagents for that pipeline: `fact-extractor` (writes the fact card), `writer` (one
+    language, one file), `meaning-reviewer` (old vs new vs fact card only), `app-claim-verifier`
+    (app claims vs `src/`), `style-reviewer` (final text + overlay only).
 
 ## src/
 
@@ -118,6 +125,7 @@ moved, trust the filesystem over this file and update it.
 - Any user-visible text → `src/i18n/strings.ts`.
 - Content checks (cross-language numbers/links, quotes, dashes, address, glossary) → `src/content/`;
   fact diff for copy edits → `scripts/content-diff.mjs`.
-- Rewriting site copy (humanizer rules, language overlays) → `.claude/skills/humanizer/`.
+- Rewriting site copy (humanizer rules, language overlays) → `.claude/skills/humanizer/`; the
+  per-article pipeline → `.claude/skills/humanize-article/` + `.claude/agents/`.
 - Mobile UI → `src/components/mobile/`.
 - Desktop UI → `src/components/panels/` + `src/components/chart/` + `src/components/lanes/`.
