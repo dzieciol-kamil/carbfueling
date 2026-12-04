@@ -24,8 +24,9 @@ moved, trust the filesystem over this file and update it.
   - `skills/humanizer/` — the humanizer skill for site copy (issue #152): `SKILL.md` (entry point,
     read order and precedence), `core.md` + `LICENSE` (blader/humanizer v4.0.0, verbatim; pin and
     update steps in `UPSTREAM.md`), `references/project.md` (meaning rules and house rules for every
-    language, #151 failure catalogue), `references/<lang>.md` (language overlay; only `pl.md` so far,
-    its glossary block generated from `src/content/glossary.ts`), `evals/pl/` (calibration cases).
+    language, #151 failure catalogue), `references/<lang>.md` (language overlays `pl`, `en`, `de`,
+    `es`, `it`, each with a glossary block generated from `src/content/glossary.ts`), `evals/<lang>/`
+    (calibration cases per language).
   - `skills/humanize-article/` — the `/humanize-article <slug>` command: runs the agents below on one
     FAQ article in 5 languages and opens a PR led by the owner's decisions (PR body template inside).
   - `agents/` — subagents for that pipeline: `fact-extractor` (writes the fact card), `writer` (one
@@ -108,8 +109,8 @@ moved, trust the filesystem over this file and update it.
   as a word in some language, left out of the numbers check for that article), `knownIssues.ts`
   (failures that predate the checks, skipped with a #152 reference), `content.test.ts` (the tests over
   FAQ, registry, landing and footer), `skill.test.ts` (humanizer `core.md` matches its pinned sha256;
-  overlay glossary blocks match `glossary.ts`); unit tests in `extract.test.ts`, `policy.test.ts`,
-  `checks.test.ts`.
+  one overlay per content language; overlay glossary blocks match `glossary.ts`); unit tests in
+  `extract.test.ts`, `policy.test.ts`, `checks.test.ts`.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
 - `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
