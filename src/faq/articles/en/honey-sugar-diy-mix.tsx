@@ -26,10 +26,9 @@ export default function HoneySugarDiyMixEn() {
       </p>
       <p style={articleTextStyle}>
         Honey is a bit different chemically. It's mostly already-free glucose and fructose, not
-        bound together the way sucrose is. The exact ratio varies a little by floral source, but it
-        usually sits close to sugar's effective 1:1 split, just tilted slightly more toward
-        fructose. That's close enough that honey behaves similarly to table sugar for absorption
-        purposes.
+        bound together the way sucrose is. The exact ratio varies by floral source, but it usually
+        sits close to sugar's effective 1:1 split, just tilted slightly more toward fructose. That's
+        close enough that honey behaves similarly to table sugar for absorption purposes.
       </p>
       <p style={articleTextStyle}>
         Compare that to plain maltodextrin or dextrose (glucose) powder, which some riders mix into
@@ -45,14 +44,13 @@ export default function HoneySugarDiyMixEn() {
         concentrated the solution is — so there's no need to pull extra water into your gut to
         absorb it. A DIY mix that's too concentrated can cause the same bloating and cramping you're
         trying to avoid, so keep it moderate and test it in training before relying on it during a
-        long ride or race.
+        long race.
       </p>
       <p style={articleTextStyle}>
         None of this makes a DIY mix a downgrade. It's a genuinely viable, much cheaper option for a
-        lot of riders — just a different set of tradeoffs, not worse performance. That's also why
-        Carb Fueling's own mix tool includes built-in "sugar" and "honey" presets alongside the
-        standard glucose-fructose ratio, so you can plan around either one with the same absorption
-        math.
+        lot of riders — just a different source, not worse performance. That's also why Carb
+        Fueling's own mix tool includes built-in "sugar" and "honey" presets alongside the standard
+        glucose-fructose ratio, so you can plan around either one with the same absorption math.
       </p>
       <p>
         <a href={appHref('en')} style={articleLinkStyle}>

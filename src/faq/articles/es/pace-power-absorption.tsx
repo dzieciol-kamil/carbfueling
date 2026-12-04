@@ -23,19 +23,19 @@ export default function PacePowerAbsorptionEs() {
         El ajuste de intensidad de Carb Fueling (baja, media, alta) cambia el lado de la demanda de
         la ecuación: estima cuántos carbohidratos quema una ruta por hora según lo fuerte que vayas.
         Pero esa cifra es solo la mitad de la historia. La otra mitad es el límite de absorción de
-        tu intestino — un límite en gran parte independiente, fijado por las proteínas
-        transportadoras de la pared intestinal, que explicamos en{' '}
+        tu intestino — un límite independiente, fijado por las proteínas transportadoras de la pared
+        intestinal, que explicamos en{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué no puedes absorber más de unos 90 g de carbohidratos por hora
         </a>
         .
       </p>
       <p style={articleTextStyle}>
-        Esta es la parte que sorprende: en casi todo el rango de intensidades al que vas a rodar de
-        verdad, ese límite de absorción se mantiene más o menos constante. Tanto si vas de paseo
-        como si mantienes un buen ritmo de tempo, tu intestino sigue pudiendo mover unos 60 g/h de
-        una sola fuente de carbohidratos, o hasta unos 90 g/h de una buena mezcla de glucosa y
-        fructosa. Ir más fuerte aumenta lo que necesitas. No aumenta automáticamente lo que puedes
+        Esta es la parte que sorprende: en la mayor parte del rango de intensidades al que vas a
+        rodar de verdad, ese límite de absorción se mantiene más o menos constante. Tanto si vas de
+        paseo como si mantienes un buen ritmo de tempo, tu intestino sigue pudiendo mover unos 60
+        g/h de una sola fuente de carbohidratos, o hasta unos 90 g/h de una buena mezcla de glucosa
+        y fructosa. Ir más fuerte aumenta lo que necesitas. No aumenta automáticamente lo que puedes
         asimilar.
       </p>
       <p style={articleTextStyle}>
@@ -44,12 +44,12 @@ export default function PacePowerAbsorptionEs() {
         desvía flujo sanguíneo del intestino hacia los músculos que trabajan y la piel. Menos sangre
         en el intestino significa un vaciado gástrico más lento y una absorción más lenta. En
         esfuerzos realmente máximos, tu techo puede bajar justo cuando tu demanda está en lo más
-        alto. Ese desajuste explica en buena parte por qué los esfuerzos muy duros provocan
-        problemas de estómago con mucha más frecuencia.
+        alto. Ese desajuste explica en buena parte por qué los esfuerzos muy duros acaban tan a
+        menudo en problemas de estómago.
       </p>
       <p style={articleTextStyle}>
         En la mayor parte del ciclismo de resistencia — esfuerzos constantes, de moderados a duros,
-        de varias horas — nunca llegas a esa zona extrema. Así que puedes suponer razonablemente que
+        de varias horas — nunca llegas a esa zona extrema. Así que puedes suponer tranquilamente que
         tu límite de absorción entrenado se mantiene durante toda la salida. Competir a una
         intensidad sostenida muy alta es donde alimentarse se complica de verdad, y no solo porque
         necesites más carbohidratos. Tu capacidad para asimilarlos puede reducirse justo en el peor

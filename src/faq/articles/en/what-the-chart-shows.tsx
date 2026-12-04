@@ -26,12 +26,12 @@ export default function WhatTheChartShowsEn() {
         Food and drink don't turn into usable fuel the moment they reach your mouth. They land in
         your stomach and gut first, and digest gradually. There's a real lag between eating
         something and your body being able to use it. The chart shows this whole process — carbs sit
-        in your gut for a while, waiting, instead of becoming available the instant you swallow
+        in your stomach for a while, waiting, instead of becoming available the instant you swallow
         them.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/gut-strip.jpg')}
-        alt="The gut-content strip at the top of the chart, filling up and draining as carbs digest."
+        alt="The stomach-content strip at the top of the chart, filling up and draining as carbs digest."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
@@ -46,25 +46,25 @@ export default function WhatTheChartShowsEn() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/absorption-cap.jpg')}
-        alt="The flat dashed absorption-limit line sitting above the rising need and absorbed lines."
+        alt="The flat dashed absorption-limit line sitting above the rising requirement and absorbed lines."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        The "need" line is the demand side of the picture. It shows how many carbs your ride
-        requires each hour, based on how hard you're working at that point — climb a steep hill and
-        it rises, roll down the other side and it drops. Against it sits "absorbed": how much
-        carbohydrate your body has actually taken in and can use, held back by two things at once —
-        how much you've eaten, and the absorption limit. Even a well-fed rider can't push absorbed
-        past the ceiling. Watching these two lines side by side, hour by hour, is the core skill of
-        reading this chart.
+        The dashed "Requirement" line is the demand side of the picture. It shows how many carbs
+        your ride requires each hour, based on how hard you're working at that point — climb a steep
+        hill and it rises, roll down the other side and it drops. Against it sits "absorbed": how
+        much carbohydrate your body has actually taken in and can use, held back by two things at
+        once — how much you've eaten, and the absorption limit. Even a well-fed rider can't push
+        absorbed past the ceiling. Watching these two lines side by side, hour by hour, is the core
+        skill of reading this chart.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/need-absorbed.jpg')}
-        alt="Need and absorbed lines together, with the gap between them shaded to show the deficit."
+        alt="Requirement and absorbed lines together, with the gap between them shaded to show the deficit."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        When absorbed drops below need for a stretch of the route, that gap gets marked as a
+        When absorbed drops below requirement for a stretch of the route, that gap gets marked as a
         deficit. This is where bonk risk quietly builds — not in one dramatic moment, but minute by
         minute, hour by hour. See{' '}
         <a href={faqHref('en', 'bonk-crisis')} style={articleLinkStyle}>
@@ -74,16 +74,16 @@ export default function WhatTheChartShowsEn() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/deficit.jpg')}
-        alt="A close-up of the shaded deficit gap between the need and absorbed lines early in the ride."
+        alt="A close-up of the shaded deficit gap between the requirement and absorbed lines early in the ride."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Fluid works the same way, on its own pair of lines: fluid absorbed versus sweat loss,
-        tracking hydration instead of carbs.
+        Fluid works the same way, on its own pair of lines: fluid drunk versus sweat loss, tracking
+        hydration instead of carbs.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/fluid-lines.png')}
-        alt="The fluid absorbed and sweat loss lines on the chart's hydration view."
+        alt="The fluid drunk and sweat loss lines on the chart's hydration view."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

@@ -8,7 +8,7 @@ export default function BottleVsGelIt() {
       <p style={articleTextStyle}>
         I carboidrati possono arrivare al tuo corpo in poche forme diverse: sciolti in una
         borraccia, racchiusi in un gel, o mangiati come cibo solido. Ogni formato ha un compromesso
-        reale. Scegliere quello giusto per il momento — non un solo formato per tutto il giro — è
+        reale. Scegliere quello giusto per il momento — non un solo formato per tutta la gara — è
         ciò che fa funzionare un piano di fueling.
       </p>
       <p style={articleTextStyle}>
@@ -35,22 +35,22 @@ export default function BottleVsGelIt() {
       </p>
       <p style={articleTextStyle}>
         Il cibo solido è il formato che spesso ci si dimentica di pianificare, ma si guadagna il suo
-        posto nei giri più lunghi e regolari. Masticare e digerire più lentamente non sono un
+        posto nei tratti più lunghi e regolari. Masticare e digerire più lentamente non sono un
         problema quando l'intensità è abbastanza bassa — e il cibo vero aggiunge gusto e consistenza
         che un giro fatto solo di gel dolci e bevanda sportiva non può dare. Nelle giornate molto
         lunghe, quella varietà conta molto, perché «resetta» il gusto dolce in bocca e ti permette
         di continuare ad assumere carboidrati anche quando non hai più appetito per lo zucchero. Il
-        limite è l'intensità e il terreno: è difficile masticare e deglutire mentre spingi forte, ed
-        è scomodo mangiare del tutto su terreno tecnico e sconnesso dove ti servono entrambe le mani
-        sul manubrio.
+        limite può essere l'intensità e il terreno: è difficile masticare e deglutire mentre spingi
+        forte, ed è scomodo mangiare del tutto su terreno tecnico e sconnesso dove ti servono
+        entrambe le mani sul manubrio.
       </p>
       <p style={articleTextStyle}>
-        Nella pratica, la maggior parte degli atleti non sceglie un solo formato per tutto il giro —
+        Nella pratica, la maggior parte degli atleti non sceglie un solo formato per tutta la gara —
         li combina. La borraccia è la base, il livello costante, sorseggiata per tutto il tempo. Il
         gel è la ricarica veloce prima di uno sforzo duro, come una salita lunga o uno scatto,
         quando vuoi carboidrati subito senza fermarti a bere dalla borraccia. Il cibo solido riempie
         i tratti calmi e regolari, dove masticare non costa nulla e un cambio di gusto ti aiuta a
-        digerire un altro gel più tardi.
+        riuscire a mangiare un altro gel più tardi.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling ti permette di pianificare con tutti e tre i formati in un unico posto.

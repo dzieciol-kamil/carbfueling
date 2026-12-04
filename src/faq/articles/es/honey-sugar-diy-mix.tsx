@@ -27,10 +27,10 @@ export default function HoneySugarDiyMixEs() {
       </p>
       <p style={articleTextStyle}>
         La miel es algo distinta químicamente. Es sobre todo glucosa y fructosa ya libres, no unidas
-        como en la sacarosa. La proporción exacta varía un poco según el origen floral, pero suele
-        quedar cerca del reparto efectivo 1:1 del azúcar, solo que algo inclinada hacia la fructosa.
-        Es lo bastante parecido como para que la miel se comporte de forma similar al azúcar común
-        en cuanto a absorción.
+        como en la sacarosa. La proporción exacta varía según el origen floral, pero suele quedar
+        cerca del reparto efectivo 1:1 del azúcar, solo que algo inclinada hacia la fructosa. Es lo
+        bastante parecido como para que la miel se comporte de forma similar al azúcar común en
+        cuanto a absorción.
       </p>
       <p style={articleTextStyle}>
         Compáralo con la maltodextrina o la dextrosa (glucosa) en polvo, que algunos ciclistas
@@ -46,16 +46,14 @@ export default function HoneySugarDiyMixEs() {
         osmolalidad — lo concentrada que está la solución — para que el intestino no tenga que
         atraer agua extra para absorberla. Una mezcla casera demasiado concentrada puede causar la
         misma hinchazón y los mismos retortijones que intentas evitar, así que mantenla moderada y
-        pruébala en los entrenamientos antes de confiar en ella en una salida larga o en una
-        carrera.
+        pruébala en los entrenamientos antes de confiar en ella en una carrera larga.
       </p>
       <p style={articleTextStyle}>
         Nada de esto convierte la mezcla casera en una opción de segunda. Es una alternativa
-        totalmente viable y mucho más barata para muchos ciclistas — simplemente con otros pros y
-        contras, no con peor rendimiento. Por eso la herramienta de mezcla de Carb Fueling incluye
-        ajustes predefinidos de «Azúcar» y «Miel» junto a la proporción estándar de glucosa y
-        fructosa, para que puedas planificar con cualquiera de ellos con las mismas cuentas de
-        absorción.
+        totalmente viable y mucho más barata para muchos ciclistas — simplemente con otra fuente, no
+        con peor rendimiento. Por eso la herramienta de mezcla de Carb Fueling incluye ajustes
+        predefinidos de «Azúcar» y «Miel» junto a la proporción estándar de glucosa y fructosa, para
+        que puedas planificar con cualquiera de ellos con las mismas cuentas de absorción.
       </p>
       <p>
         <a href={appHref('es')} style={articleLinkStyle}>

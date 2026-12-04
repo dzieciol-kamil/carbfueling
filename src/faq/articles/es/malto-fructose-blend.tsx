@@ -39,7 +39,7 @@ export default function MaltoFructoseBlendEs() {
       <p style={articleTextStyle}>
         La proporción entre ambas importa. Un buen punto de partida es aproximadamente 2 partes de
         carbohidrato equivalente a glucosa por 1 parte de fructosa en peso — la misma mezcla «Izo»
-        por defecto que se usa en el resto de la app. Esa proporción aprovecha la mayor parte de la
+        por defecto que se usa en el resto de la app. Esa proporción aprovecha casi toda la
         capacidad del SGLT1 y añade la fructosa suficiente para sacar también todo el partido al
         GLUT5.
       </p>

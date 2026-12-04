@@ -37,12 +37,12 @@ export default function CarbTransporterMixIt() {
         Non è solo teoria — è stato misurato direttamente. I fisiologi dell'esercizio lo tracciano
         con prove di alimentazione a doppio tracciante, usando zuccheri marcati per vedere quanto
         rapidamente il carboidrato ingerito diventa davvero carburante bruciato (ossidazione dei
-        carboidrati esogeni). Uno studio sull'alimentazione combinata glucosio-fruttosio
-        (Jeukendrup, 2010) ha trovato che abbinare fonti di carboidrati che usano trasportatori
-        diversi — quelli che lui chiamava «carboidrati multipli trasportabili» — permette agli
-        atleti di ossidare i carboidrati circa il 50% più velocemente rispetto al solo glucosio — il
-        divario tra ~60 g/h e ~90 g/h descritto sopra (in laboratorio si sono misurati anche fino a
-        ~105 g/h).
+        carboidrati esogeni). Gli studi sull'alimentazione combinata glucosio-fruttosio (Jeukendrup,
+        2010) hanno trovato che abbinare fonti di carboidrati che usano trasportatori diversi —
+        quelli che lui chiamava «carboidrati multipli trasportabili» — permette agli atleti di
+        ossidare i carboidrati circa il 50% più velocemente rispetto al solo glucosio — il divario
+        tra ~60 g/h e ~90 g/h descritto sopra (in laboratorio si sono misurati anche fino a ~105
+        g/h).
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}

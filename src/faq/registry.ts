@@ -360,7 +360,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Beeinflussen Tempo oder Leistung, wie viel du aufnehmen kannst?',
       description:
-        'Warum eine härtere Fahrt zwar deinen Kohlenhydratbedarf erhöht, aber nicht deine Aufnahmeobergrenze.',
+        'Warum eine härtere Fahrt zwar deinen Kohlenhydratbedarf erhöht, aber nicht deine Aufnahmeobergrenze, solange die Intensität nicht extrem wird.',
     },
     it: {
       title: 'Ritmo o potenza influenzano quanto puoi assorbire?',
