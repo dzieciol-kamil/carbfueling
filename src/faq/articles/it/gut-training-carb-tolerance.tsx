@@ -73,8 +73,8 @@ export default function GutTrainingCarbToleranceIt() {
         Una volta che conosci la tua soglia allenata attuale, pianifica in base a quella invece di
         indovinare. Carb Fueling mostra il tuo limite di assorbimento in tempo reale mentre imposti
         il rapporto del mix di borraccia e gel. Fai combaciare il rapporto con ciò che il tuo
-        intestino ha davvero allenato, e costruisci un programma di fueling che resta sotto quella
-        soglia invece di superarla il giorno della gara. Un'avvertenza: qualunque sia il rapporto
+        intestino ha davvero allenato, e costruisci un programma di fueling che resta sotto quel
+        limite invece di superarlo il giorno della gara. Un'avvertenza: qualunque sia il rapporto
         che imposti per borraccia e gel, il limite di assorbimento di Carb Fueling arriva al massimo
         a circa 92 g/h. È un valore predefinito prudente e deliberato, non un muro fisiologico
         rigido — un piccolo numero di intestini molto ben allenati può superarlo — ma è una soglia

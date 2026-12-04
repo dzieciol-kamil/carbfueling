@@ -39,12 +39,12 @@ export default function WhatTheChartShowsIt() {
       <p style={articleTextStyle}>
         Qualunque sia la quantità che mangi, il tuo intestino può spingere solo una quantità
         limitata di carboidrati nel sangue ogni ora. Questo è il limite di assorbimento, e appare
-        sul grafico come una linea orizzontale fissa. Con una buona miscela glucosio-fruttosio,
-        quella soglia sta a circa 90 g all'ora per la maggior parte degli atleti — vedi{' '}
+        sul grafico come una linea orizzontale fissa. Con una buona miscela glucosio-fruttosio, quel
+        limite sta a circa 90 g all'ora per la maggior parte degli atleti — vedi{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
-          perché esiste questa soglia e come mescolare zuccheri la alza
+          perché esiste questo limite e come mescolare zuccheri lo alza
         </a>
-        . Mangiare più della soglia non aiuta — l'eccesso resta semplicemente più a lungo nello
+        . Mangiare più del limite non aiuta — l'eccesso resta semplicemente più a lungo nello
         stomaco.
       </p>
       <img
@@ -58,7 +58,7 @@ export default function WhatTheChartShowsIt() {
         sali una salita ripida e sale, scendi dall'altra parte e cala. Contro di essa sta
         «assorbito»: quanto carboidrato il tuo corpo ha davvero assunto e può usare, trattenuto da
         due cose insieme — quanto hai mangiato, e il limite di assorbimento. Anche un atleta ben
-        alimentato non può spingere l'assorbito oltre la soglia. Osservare queste due linee fianco a
+        alimentato non può spingere l'assorbito oltre il limite. Osservare queste due linee fianco a
         fianco, ora per ora, è l'abilità di base per leggere questo grafico.
       </p>
       <img

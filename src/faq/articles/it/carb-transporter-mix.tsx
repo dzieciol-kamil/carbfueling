@@ -56,7 +56,7 @@ export default function CarbTransporterMixIt() {
         preset «Izo».
       </p>
       <p style={articleTextStyle}>
-        Carb Fueling calcola la tua soglia personale dal rapporto della miscela che imposti, e la
+        Carb Fueling calcola il tuo limite personale dal rapporto della miscela che imposti, e lo
         mostra in tempo reale mentre cambi il mix.
       </p>
       <p style={articleSourcesStyle}>
@@ -72,7 +72,7 @@ export default function CarbTransporterMixIt() {
       </p>
       <p>
         <a href={appHref('it')} style={articleLinkStyle}>
-          Scopri la tua soglia →
+          Scopri il tuo limite →
         </a>
       </p>
     </FaqLayout>
