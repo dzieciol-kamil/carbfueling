@@ -75,8 +75,8 @@ intestino/corpo/muscoli/stomaco/sangue/riserve, 25 with the article.
   fornirli solo al proprio ritmo»
 - `carb-transporter-mix.tsx:16` «Il tuo intestino assorbe lo zucchero attraverso due porte separate» →
   «L'intestino assorbe lo zucchero attraverso due porte separate».
-- Keep it where it points at the user's own data or plan: «la tua soglia di assorbimento allenata»
-  (`pace-power-absorption.tsx:51-52`), «il tuo profilo di sudorazione».
+- Keep it where it points at the user's own data or plan: «il tuo limite di assorbimento allenato»
+  (`pace-power-absorption.tsx:50-51`), «il tuo profilo di sudorazione».
 
 **IT-T3. _~_ for "circa"** · _weak alone_. 11 lines in prose, titles, link text and sources.
 
@@ -109,9 +109,9 @@ _range_ 1, _in input_ 1, _stressor_ 1, _«resetta»_ 1.
 alone_ for the rest. Hits: _assumere che_ ("to assume") 1, _hanno trovato che_ ("found that") 1,
 _contro_ ("vs") 2, _genuinamente_ 2, _scalare / cambiare scala_ 2.
 
-- `pace-power-absorption.tsx:51-52` «Quindi puoi tranquillamente assumere che la tua soglia di
-  assorbimento allenata regga per tutto il giro.» → «Quindi puoi tranquillamente presumere che la tua
-  soglia di assorbimento allenata regga per tutto il giro.»
+- `pace-power-absorption.tsx:50-51` «Quindi puoi tranquillamente assumere che il tuo limite di
+  assorbimento allenato regga per tutto il giro.» → «Quindi puoi tranquillamente presumere che il tuo
+  limite di assorbimento allenato regga per tutto il giro.»
 - `carb-transporter-mix.tsx:40-41` «Gli studi sull'alimentazione combinata glucosio-fruttosio
   (Jeukendrup, 2010) hanno trovato che» → «…hanno dimostrato che» (same strength as EN "found": not
   «suggeriscono», not «provano»).
@@ -186,8 +186,8 @@ extra». È «conosci il tuo profilo di sudorazione e adattati alle condizioni»
 inside an argument reads naturally; leave it.
 
 - `pace-power-absorption.tsx:34-35` «Ecco la parte che sorprende: per la maggior parte dell'intervallo di
-  intensità a cui pedali davvero, quella soglia di assorbimento resta più o meno costante.» → «Per la
-  maggior parte dell'intervallo di intensità a cui pedali, quella soglia di assorbimento resta più o meno
+  intensità a cui pedali davvero, quel limite di assorbimento resta più o meno costante.» → «Per la
+  maggior parte dell'intervallo di intensità a cui pedali, quel limite di assorbimento resta più o meno
   costante.»
 - `fueling-100km-vs-300km.tsx:11` «Ecco cosa cambia davvero.» → cut.
 - `running-vs-cycling-carbs.tsx:24` «Parti dalla parte che resta uguale.» → cut.
@@ -263,8 +263,10 @@ _reale/vero_; most are fine. Act on these (PL-C4 and PL-C23 in the source):
 - Palate fatigue: «stanchezza di gusto» (`diy-flavor-additives.tsx:12`, `fueling-100km-vs-300km.tsx:34`,
   `gut-training-carb-tolerance.tsx:50`) and «affaticamento del palato» (named as a synonym on purpose in
   `diy-flavor-additives.tsx:13`: keep). Prefer «stanchezza di gusto».
-- The app's line is **Soglia di assorbimento** everywhere in the FAQ (16 lines, consistent); the UI also
-  says «limite di assorbimento» once (`carbOverCapLabel`). Prose keeps _soglia_.
+- The app's line is **Limite di assorbimento** (`legCap`, `capNote`, `tCap`, `carbOverCapLabel`) and the FAQ
+  uses «limite di assorbimento» throughout (owner decision, #163). A back-reference to it is «il limite»,
+  never «la soglia». _Soglia_ stays only for physiological thresholds (transporter ceilings, the 2%
+  dehydration threshold, «gara a soglia»).
 - Scare quotes: «resetta» (IT-T4). Keep `«…»` for app labels and presets («Izo», «Zucchero», «Miele»),
   quoted advice («bevi di più») and a term on first mention («sudatori salati»).
 
@@ -357,7 +359,7 @@ The app's own labels from `strings.ts`. When prose names this element of the app
 
 <!-- Generated from src/content/glossary.ts by `node scripts/gen-glossary.mjs`; do not edit. -->
 
-- **Soglia di assorbimento** (`legCap`): the absorption limit, the dashed line on the carb chart (legend, summary card).
+- **Limite di assorbimento** (`legCap`): the absorption limit, the dashed line on the carb chart (legend, summary card). Never: `sogli[ae] di assorbimento` (regex, checked by the tests).
 - **Fabbisogno** (`need`): the requirement line, what you need per hour (chart legend).
 - **Assorbito** (`absorbed`): the absorbed line, what the gut actually takes in (chart legend).
 - **Deficit** (`chartHelpDeficitLabel`): the deficit, hours where you absorb less than you need (chart help).

@@ -366,7 +366,7 @@ The app's own labels from `strings.ts`. When prose names this element of the app
 
 <!-- Generated from src/content/glossary.ts by `node scripts/gen-glossary.mjs`; do not edit. -->
 
-- **Aufnahmeobergrenze** (`legCap`): the absorption limit, the dashed line on the carb chart (legend, summary card). Never: `Aufnahmegrenze\p{L}*` (regex, checked by the tests).
+- **Aufnahmeobergrenze** (`legCap`): the absorption limit, the dashed line on the carb chart (legend, summary card). Never: `Aufnahmegrenze\p{L}*`, `Aufnahmelimits?` (regex, checked by the tests).
 - **Bedarf** (`need`): the requirement line, what you need per hour (chart legend).
 - **Aufgenommen** (`absorbed`): the absorbed line, what the gut actually takes in (chart legend).
 - **Defizit** (`chartHelpDeficitLabel`): the deficit, hours where you absorb less than you need (chart help).
