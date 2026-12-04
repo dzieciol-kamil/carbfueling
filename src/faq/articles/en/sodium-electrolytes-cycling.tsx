@@ -22,14 +22,14 @@ export default function SodiumElectrolytesCyclingEn() {
       <p style={articleTextStyle}>
         Riders on the high end are often called "salty sweaters." You can usually spot this
         yourself: if your skin or your clothing gets a visible white residue or crust after a ride,
-        that's dried salt left behind as your sweat evaporated. It's a simple, useful sign that
+        that's dried salt left behind as your sweat evaporated. It's a simple, reliable sign that
         you're losing more sodium than most riders.
       </p>
       <p style={articleTextStyle}>
         For most riders, on most rides, this doesn't need much thought. If your ride is under about
         two to three hours and the conditions are normal, the sodium already in your diet, plus
         whatever is already in your gels or carb mix, is usually enough. Extra electrolyte
-        supplementation on top of that is often unnecessary.
+        supplementation on top of that is most often unnecessary.
       </p>
       <p style={articleTextStyle}>
         It starts to matter more in a few specific situations: long efforts in the heat, riders who
@@ -41,8 +41,8 @@ export default function SodiumElectrolytesCyclingEn() {
       <p style={articleTextStyle}>
         If you fall into one of those higher-risk groups, you don't need to guess. Riders who know
         they're heavy or salty sweaters, or who are riding long in hot conditions, can add
-        electrolyte tablets or extra salt to their bottle or gel. Two simple ways to check where you
-        stand: look for salt residue after a ride, or do a{' '}
+        electrolyte tablets or a little salt to their bottle or gel. Two simple ways to check where
+        you stand: look for salt residue after a ride, or do a{' '}
         <a href={faqHref('en', 'hydration-water-per-hour')} style={articleLinkStyle}>
           sweat-rate weigh-in test
         </a>{' '}

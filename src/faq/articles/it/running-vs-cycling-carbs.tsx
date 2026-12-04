@@ -23,7 +23,7 @@ export default function RunningVsCyclingCarbsIt() {
       <p style={articleTextStyle}>
         Parti dalla parte che resta uguale. Gli studi che confrontano direttamente l'ossidazione dei
         carboidrati esogeni tra corsa e bici a sforzo simile non hanno trovato differenze rilevanti
-        in quanto carboidrato il corpo potesse davvero processare all'ora. La soglia di assorbimento
+        in quanto carboidrato il corpo processasse davvero all'ora. La soglia di assorbimento
         dell'intestino — determinata dai trasportatori di zucchero nella parete intestinale,
         spiegata in{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>

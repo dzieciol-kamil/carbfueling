@@ -8,8 +8,8 @@ export default function BottleVsGelEs() {
       <p style={articleTextStyle}>
         Los carbohidratos pueden llegar a tu cuerpo en varias formas: disueltos en un bidón,
         concentrados en un gel o como comida sólida. Cada formato tiene sus pros y sus contras.
-        Elegir el adecuado para cada momento — y no un único formato para toda la salida — es lo que
-        hace que un plan de alimentación funcione.
+        Elegir el adecuado para cada momento — y no un único formato para toda la carrera — es lo
+        que hace que un plan de alimentación funcione.
       </p>
       <p style={articleTextStyle}>
         La mezcla en el bidón es el formato más fácil para alimentarse de forma continua. Bebes a
@@ -35,17 +35,17 @@ export default function BottleVsGelEs() {
       </p>
       <p style={articleTextStyle}>
         La comida sólida es el formato que la gente olvida planificar, pero se gana su sitio en
-        salidas más largas y regulares. Masticar y una digestión más lenta no son un problema cuando
+        tramos más largos y regulares. Masticar y una digestión más lenta no son un problema cuando
         la intensidad es lo bastante baja — y la comida de verdad aporta un sabor y una textura que
         una salida a base solo de geles dulces y bebida isotónica no tiene. En jornadas muy largas,
         esa variedad importa mucho, porque «resetea» el sabor dulce en la boca y te permite seguir
-        tomando carbohidratos incluso cuando ya no te apetece nada azucarado. El problema son la
-        intensidad y el terreno: cuesta masticar y tragar mientras aprietas, y es incómodo comer en
-        terreno técnico y bacheado, donde necesitas las dos manos en el manillar.
+        tomando carbohidratos incluso cuando ya no te apetece nada azucarado. El problema pueden ser
+        la intensidad y el terreno: cuesta masticar y tragar mientras aprietas, y es incómodo comer
+        en terreno técnico y bacheado, donde necesitas las dos manos en el manillar.
       </p>
       <p style={articleTextStyle}>
-        En la práctica, la mayoría de los ciclistas no eligen un único formato para toda la salida —
-        los combinan. El bidón es la base, el aporte constante que vas bebiendo a sorbos todo el
+        En la práctica, la mayoría de los ciclistas no eligen un único formato para toda la carrera
+        — los combinan. El bidón es la base, el aporte constante que vas bebiendo a sorbos todo el
         rato. El gel es el empujón rápido antes de un esfuerzo duro, como un puerto largo o un
         ataque, cuando quieres meter carbohidratos rápido sin pararte a beber del bidón. La comida
         sólida llena los tramos tranquilos y regulares, en los que masticar no te cuesta nada y un

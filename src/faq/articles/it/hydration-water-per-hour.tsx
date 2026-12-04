@@ -29,13 +29,13 @@ export default function HydrationWaterPerHourIt() {
         quanto si sposta il numero.
       </p>
       <p style={articleTextStyle}>
-        Temperatura e umidità spingono entrambe il tasso di sudorazione verso l'alto, e lo fanno in
-        modi diversi. Una temperatura più alta semplicemente fa produrre più sudore al corpo per
-        restare fresco. L'umidità rende quel sudore meno utile: il raffreddamento dipende
-        dall'evaporazione del sudore dalla pelle, e in aria umida evapora più lentamente. Per questo
-        una giornata calda e umida può risultare più difficile da gestire di una calda e secca alla
-        stessa temperatura sul termometro — il tuo corpo suda molto ma ne ricava meno beneficio di
-        raffreddamento.
+        Temperatura e umidità spingono il tasso di sudorazione verso l'alto indipendentemente l'una
+        dall'altra, e lo fanno in modi diversi. Una temperatura più alta semplicemente fa produrre
+        più sudore al corpo per restare fresco. L'umidità rende quel sudore meno utile: il
+        raffreddamento dipende dall'evaporazione del sudore dalla pelle, e in aria umida evapora più
+        lentamente. Per questo una giornata calda e umida può risultare più difficile da gestire di
+        una calda e secca alla stessa temperatura sul termometro — il tuo corpo suda altrettanto
+        intensamente ma ne ricava molto meno beneficio di raffreddamento.
       </p>
       <p style={articleTextStyle}>
         Questo crea un vero compromesso con il tuo mix di carboidrati. Se mescoli la borraccia forte
@@ -81,9 +81,9 @@ export default function HydrationWaterPerHourIt() {
         </a>{' '}
         e porta all'iponatriemia associata all'esercizio — l'unica modalità di guasto acuto in tutto
         questo argomento con un percorso documentato fino a un letto d'ospedale, e che tipicamente
-        colpisce gli atleti più lenti che bevono a ogni ristoro «per sicurezza». Per questo la barra
-        di idratazione diventa rosso scuro anche per un surplus: non c'è nessun premio per aver
-        bevuto più di quanto hai perso.
+        colpisce gli atleti più lenti delle gare lunghe che bevono a ogni ristoro «per sicurezza».
+        Per questo la barra di idratazione diventa rosso scuro anche per un surplus: non c'è nessun
+        premio per aver bevuto più di quanto hai perso.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling prende la temperatura che imposti per il tuo percorso e il tuo sforzo, e la usa

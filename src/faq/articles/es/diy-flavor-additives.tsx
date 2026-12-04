@@ -25,16 +25,16 @@ export default function DiyFlavorAdditivesEs() {
         pequeña cantidad de carbohidratos extra, lo que es una ventaja y no un problema. El único
         inconveniente es que puede formar grumos si la echas directamente en un bidón lleno. Un
         truco sencillo: mezcla primero el polvo con un poco de agua hasta obtener una pasta o
-        papilla homogénea, y luego añádela al resto del bidón. Funciona mejor en un bidón o en un
+        papilla homogénea, y luego añade el resto del líquido. Funciona mejor en un bidón o en un
         gel casero.
       </p>
       <p style={articleTextStyle}>
         El hibisco, o una infusión suave, merece la pena si quieres un toque ácido natural. El
-        hibisco es ácido por naturaleza, así que añadir un poco te permite reducir el ácido cítrico
-        o el limón sin perder un punto agradable de acidez en la mezcla. Es una buena forma de
-        variar la parte ácida de tu receta más allá del ácido cítrico — y en Carb Fueling ya puedes
-        elegir limón o lima en lugar de ácido cítrico para esa parte de la mezcla, así que el
-        hibisco es simplemente una opción más para ir alternando.
+        hibisco es ácido por naturaleza, así que añadirlo te permite reducir el ácido cítrico o el
+        limón sin perder un punto agradable de acidez en la mezcla. Es una buena forma de variar la
+        parte ácida de tu receta más allá del ácido cítrico — y en Carb Fueling ya puedes elegir
+        limón o lima en lugar de ácido cítrico para esa parte de la mezcla, así que el hibisco es
+        simplemente una opción más para ir alternando.
       </p>
       <p style={articleTextStyle}>
         No te olvides de la propia sal. Una pizca hace más que aportar sodio — también potencia el
@@ -47,8 +47,8 @@ export default function DiyFlavorAdditivesEs() {
         ).
       </p>
       <p style={articleTextStyle}>
-        Para la parte dulce de tu mezcla — azúcar, miel o una mezcla formulada de glucosa y fructosa
-        — consulta{' '}
+        Para la parte dulce de tu mezcla — azúcar, miel o una mezcla formulada de maltodextrina y
+        fructosa — consulta{' '}
         <a href={faqHref('es', 'honey-sugar-diy-mix')} style={articleLinkStyle}>
           miel o azúcar común en lugar de un preparado comercial
         </a>

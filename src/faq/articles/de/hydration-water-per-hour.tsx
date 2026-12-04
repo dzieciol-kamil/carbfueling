@@ -28,13 +28,13 @@ export default function HydrationWaterPerHourDe() {
         an einem kühlen Tag, und du wirst sehen, wie stark sich die Zahl verschiebt.
       </p>
       <p style={articleTextStyle}>
-        Temperatur und Luftfeuchtigkeit treiben deine Schweißrate beide nach oben, aber auf
-        unterschiedliche Weise. Höhere Temperatur zwingt den Körper einfach dazu, mehr Schweiß zur
-        Kühlung zu produzieren. Luftfeuchtigkeit macht diesen Schweiß weniger nützlich: Kühlung
-        hängt davon ab, dass Schweiß von der Haut verdunstet, und in feuchter Luft verdunstet er
-        langsamer. Deshalb kann ein heißer, feuchter Tag schwerer zu bewältigen sein als ein heißer,
-        trockener Tag bei derselben Thermometeranzeige — dein Körper schwitzt stark, bekommt davon
-        aber deutlich weniger Kühleffekt.
+        Temperatur und Luftfeuchtigkeit treiben deine Schweißrate unabhängig voneinander nach oben,
+        aber auf unterschiedliche Weise. Höhere Temperatur zwingt den Körper einfach dazu, mehr
+        Schweiß zur Kühlung zu produzieren. Luftfeuchtigkeit macht diesen Schweiß weniger nützlich:
+        Kühlung hängt davon ab, dass Schweiß von der Haut verdunstet, und in feuchter Luft
+        verdunstet er langsamer. Deshalb kann ein heißer, feuchter Tag schwerer zu bewältigen sein
+        als ein heißer, trockener Tag bei derselben Thermometeranzeige — dein Körper schwitzt
+        genauso stark, bekommt davon aber deutlich weniger Kühleffekt.
       </p>
       <p style={articleTextStyle}>
         Das erzeugt einen echten Zielkonflikt mit deinem Kohlenhydratmix. Wenn du deine Flasche

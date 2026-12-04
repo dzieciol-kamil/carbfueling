@@ -92,7 +92,7 @@ export default function WhatTheChartShowsDe() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/fluid-lines.png')}
-        alt="Linien für aufgenommene Flüssigkeit und Schweißverlust in der Flüssigkeitsansicht des Diagramms."
+        alt="Linien für getrunkene Flüssigkeit und Schweißverlust in der Flüssigkeitsansicht des Diagramms."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

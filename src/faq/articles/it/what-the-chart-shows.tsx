@@ -28,12 +28,12 @@ export default function WhatTheChartShowsIt() {
         Cibo e bevande non diventano carburante utilizzabile nel momento in cui raggiungono la tua
         bocca. Arrivano prima nello stomaco e nell'intestino, e digeriscono gradualmente. C'è un
         vero ritardo tra mangiare qualcosa e il corpo che riesce a usarlo. Il grafico mostra tutto
-        questo processo — i carboidrati restano nell'intestino per un po', in attesa, invece di
+        questo processo — i carboidrati restano nello stomaco per un po', in attesa, invece di
         diventare disponibili nell'istante in cui li deglutisci.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/gut-strip.jpg')}
-        alt="La fascia del contenuto intestinale in cima al grafico, che si riempie e si svuota man mano che i carboidrati digeriscono."
+        alt="La fascia del contenuto dello stomaco in cima al grafico, che si riempie e si svuota man mano che i carboidrati digeriscono."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
@@ -53,13 +53,13 @@ export default function WhatTheChartShowsIt() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        La linea «fabbisogno» è il lato della domanda del quadro. Mostra quanti carboidrati richiede
-        il tuo giro ogni ora, in base a quanto stai spingendo in quel punto — sali una salita ripida
-        e sale, scendi dall'altra parte e cala. Contro di essa sta «assorbito»: quanto carboidrato
-        il tuo corpo ha davvero assunto e può usare, trattenuto da due cose insieme — quanto hai
-        mangiato, e la soglia di assorbimento. Anche un atleta ben alimentato non può spingere
-        l'assorbito oltre la soglia. Osservare queste due linee fianco a fianco, ora per ora, è
-        l'abilità di base per leggere questo grafico.
+        La linea tratteggiata «fabbisogno» è il lato della domanda del quadro. Mostra quanti
+        carboidrati richiede il tuo giro ogni ora, in base a quanto stai spingendo in quel punto —
+        sali una salita ripida e sale, scendi dall'altra parte e cala. Contro di essa sta
+        «assorbito»: quanto carboidrato il tuo corpo ha davvero assunto e può usare, trattenuto da
+        due cose insieme — quanto hai mangiato, e la soglia di assorbimento. Anche un atleta ben
+        alimentato non può spingere l'assorbito oltre la soglia. Osservare queste due linee fianco a
+        fianco, ora per ora, è l'abilità di base per leggere questo grafico.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/need-absorbed.jpg')}
@@ -81,12 +81,12 @@ export default function WhatTheChartShowsIt() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        I liquidi funzionano allo stesso modo, su una loro coppia di linee: liquido assorbito contro
+        I liquidi funzionano allo stesso modo, su una loro coppia di linee: liquido bevuto contro
         perdita di sudore, tracciando l'idratazione invece dei carboidrati.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/fluid-lines.png')}
-        alt="Le linee di liquido assorbito e perdita di sudore nella vista idratazione del grafico."
+        alt="Le linee di liquido bevuto e perdita di sudore nella vista idratazione del grafico."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

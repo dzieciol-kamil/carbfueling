@@ -39,8 +39,8 @@ export default function MaltoFructoseBlendIt() {
       <p style={articleTextStyle}>
         Il rapporto tra i due conta. Un buon punto di partenza è circa 2 parti di carboidrato
         equivalente-glucosio a 1 parte di fruttosio in peso — lo stesso predefinito «Izo» usato
-        altrove in questa app. Quel rapporto usa la maggior parte della capacità dell'SGLT1
-        aggiungendo abbastanza fruttosio da sfruttare bene anche il GLUT5.
+        altrove in questa app. Quel rapporto usa quasi tutta la capacità dell'SGLT1 aggiungendo
+        abbastanza fruttosio da sfruttare pienamente anche il GLUT5.
       </p>
       <p style={articleTextStyle}>
         Andare troppo nell'altra direzione causa problemi propri. Il GLUT5 ha una soglia più bassa

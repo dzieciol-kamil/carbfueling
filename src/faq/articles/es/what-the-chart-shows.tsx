@@ -26,7 +26,7 @@ export default function WhatTheChartShowsEs() {
         La comida y la bebida no se convierten en combustible utilizable en cuanto llegan a la boca.
         Primero llegan al estómago y al intestino, y se digieren poco a poco. Hay un desfase real
         entre comer algo y que tu cuerpo pueda usarlo. El gráfico muestra todo este proceso — los
-        carbohidratos se quedan un rato en el intestino, esperando, en lugar de estar disponibles en
+        carbohidratos se quedan un rato en el estómago, esperando, en lugar de estar disponibles en
         el instante en que los tragas.
       </p>
       <img
@@ -51,13 +51,13 @@ export default function WhatTheChartShowsEs() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        La línea de «necesidad» es el lado de la demanda. Muestra cuántos carbohidratos exige tu
-        salida cada hora, según lo fuerte que estés trabajando en ese momento — subes un puerto duro
-        y sube, bajas por el otro lado y baja. Frente a ella está lo «absorbido»: cuántos
-        carbohidratos ha asimilado realmente tu cuerpo y puede usar, frenado por dos cosas a la vez
-        — cuánto has comido y el límite de absorción. Ni siquiera un ciclista bien alimentado puede
-        llevar lo absorbido por encima del techo. Observar estas dos líneas una junto a otra, hora a
-        hora, es la clave para leer este gráfico.
+        La línea discontinua de «necesidad» es el lado de la demanda. Muestra cuántos carbohidratos
+        exige tu salida cada hora, según lo fuerte que estés trabajando en ese momento — subes un
+        puerto duro y sube, bajas por el otro lado y baja. Frente a ella está lo «absorbido»:
+        cuántos carbohidratos ha asimilado realmente tu cuerpo y puede usar, frenado por dos cosas a
+        la vez — cuánto has comido y el límite de absorción. Ni siquiera un ciclista bien alimentado
+        puede llevar lo absorbido por encima del techo. Observar estas dos líneas una junto a otra,
+        hora a hora, es la clave para leer este gráfico.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/need-absorbed.jpg')}
@@ -79,12 +79,12 @@ export default function WhatTheChartShowsEs() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Los líquidos funcionan igual, con su propio par de líneas: líquido absorbido frente a
-        pérdida por sudor, siguiendo la hidratación en lugar de los carbohidratos.
+        Los líquidos funcionan igual, con su propio par de líneas: líquido bebido frente a pérdida
+        por sudor, siguiendo la hidratación en lugar de los carbohidratos.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/fluid-lines.png')}
-        alt="Las líneas de líquido absorbido y de pérdida por sudor en la vista de hidratación del gráfico."
+        alt="Las líneas de líquido bebido y de pérdida por sudor en la vista de hidratación del gráfico."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
