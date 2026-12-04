@@ -22,7 +22,7 @@ export default function RunningVsCyclingCarbsEn() {
       <p style={articleTextStyle}>
         Start with the part that stays the same. Studies comparing exogenous carb oxidation directly
         between running and cycling at similar effort found no meaningful difference in how much
-        carb the body could actually process per hour. The gut's absorption limit — set by the sugar
+        carb the body actually processed per hour. The gut's absorption limit — set by the sugar
         transporters in the intestinal wall, explained in{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           why you can't absorb more than about 90g of carbs per hour

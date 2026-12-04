@@ -26,15 +26,15 @@ export default function GutTrainingCarbToleranceEn() {
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           ~90g/h
         </a>{' '}
-        without this buildup often end up with stomach pain, bloating, or diarrhea instead of extra
-        energy.
+        without this buildup more often end up with stomach pain, bloating, or diarrhea instead of
+        extra energy.
       </p>
       <p style={articleTextStyle}>
         Practice at the intensity and duration you expect to race at, not just on easy rides. Gut
         comfort at a relaxed pace does not predict gut comfort under hard effort. As your effort
         rises, your body sends more blood to your working muscles and less to your digestive system,
-        so the same amount of carbs can feel much harder to absorb late in a hard race than during
-        an easy training spin.
+        so the same amount of carbs can be much harder to absorb late in a hard race than during an
+        easy training spin.
       </p>
       <p style={articleTextStyle}>
         Also practice with the exact products and mix (the maltodextrin-fructose ratio) you plan to
@@ -66,12 +66,13 @@ export default function GutTrainingCarbToleranceEn() {
       </p>
       <p style={articleTextStyle}>
         Once you know your current trained ceiling, plan around it instead of guessing. Carb Fueling
-        shows your absorption limit live as you dial in your bottle and gel mix ratio, so you can
-        match it to what your gut has actually practiced, then build a fueling schedule that stays
-        under it instead of overshooting on race day. One caveat: no matter how you dial in your
-        bottle and gel mix ratio, Carb Fueling's absorption limit tops out around 92g/h. That's a
-        deliberate safe default, not a hard physiological wall — a small number of very well-trained
-        guts can push past it — but it's a sensible ceiling for the vast majority of riders.
+        shows your absorption limit live as you dial in your bottle and gel mix ratio. Match the
+        ratio to what your gut has actually practiced, then build a fueling schedule that stays
+        under that limit instead of overshooting on race day. One caveat: no matter how you dial in
+        your bottle and gel mix ratio, Carb Fueling's absorption limit tops out around 92g/h. That's
+        a deliberate safe default, not a hard physiological wall — a small number of very
+        well-trained guts can push past it — but it's a sensible ceiling for the vast majority of
+        riders.
       </p>
       <p style={articleSourcesStyle}>
         Sources:{' '}

@@ -29,12 +29,12 @@ export default function GutTrainingCarbToleranceEs() {
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           ~90 g/h
         </a>{' '}
-        sin esta progresión suelen acabar con dolor de estómago, hinchazón o diarrea en lugar de
-        energía extra.
+        sin esta progresión acaban con más frecuencia con dolor de estómago, hinchazón o diarrea en
+        lugar de energía extra.
       </p>
       <p style={articleTextStyle}>
         Practica a la intensidad y con la duración que esperas en carrera, no solo en salidas
-        suaves. Que el intestino vaya bien a ritmo tranquilo no garantiza que vaya bien con un
+        suaves. Que el intestino vaya bien a ritmo tranquilo no dice nada de cómo irá con un
         esfuerzo duro. Cuanto más aprietas, más sangre envía tu cuerpo a los músculos que trabajan y
         menos al aparato digestivo, así que la misma cantidad de carbohidratos puede costar mucho
         más de absorber al final de una carrera dura que en un rodaje suave de entrenamiento.
@@ -71,8 +71,8 @@ export default function GutTrainingCarbToleranceEs() {
       <p style={articleTextStyle}>
         Cuando conozcas tu techo entrenado actual, planifica en torno a él en lugar de adivinar.
         Carb Fueling muestra tu límite de absorción en directo mientras ajustas la proporción de la
-        mezcla del bidón y del gel, así que puedes hacerlo coincidir con lo que tu intestino ha
-        practicado de verdad, y luego crear un plan de alimentación que se mantenga por debajo en
+        mezcla del bidón y del gel. Adapta la proporción a lo que tu intestino ha practicado de
+        verdad, y luego crea un plan de alimentación que se mantenga por debajo de ese límite en
         lugar de pasarte el día de la carrera. Una salvedad: por mucho que ajustes la proporción de
         la mezcla del bidón y del gel, el límite de absorción de Carb Fueling no pasa de unos 92
         g/h. Es un valor por defecto prudente a propósito, no un muro fisiológico — unos pocos

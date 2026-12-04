@@ -24,9 +24,9 @@ export default function RunningVsCyclingCarbsEs() {
       <p style={articleTextStyle}>
         Empecemos por lo que no cambia. Los estudios que comparan directamente la oxidación de
         carbohidratos exógenos entre correr y pedalear a un esfuerzo similar no encontraron
-        diferencias significativas en cuántos carbohidratos podía procesar realmente el cuerpo por
-        hora. El límite de absorción del intestino — fijado por los transportadores de azúcar de la
-        pared intestinal, que explicamos en{' '}
+        diferencias significativas en cuántos carbohidratos procesaba realmente el cuerpo por hora.
+        El límite de absorción del intestino — fijado por los transportadores de azúcar de la pared
+        intestinal, que explicamos en{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué no puedes absorber más de unos 90 g de carbohidratos por hora
         </a>{' '}
@@ -41,7 +41,7 @@ export default function RunningVsCyclingCarbsEs() {
         <a href={faqHref('es', 'pace-power-absorption')} style={articleLinkStyle}>
           si el ritmo o los vatios influyen en lo que puedes absorber
         </a>{' '}
-        — basta para que un estómago que habría ido bien en la bici tenga problemas serios
+        — basta para que un estómago que habría ido bien en la bici tenga problemas reales
         corriendo.
       </p>
       <p style={articleTextStyle}>

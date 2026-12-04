@@ -22,7 +22,7 @@ export default function PacePowerAbsorptionEn() {
         Carb Fueling's intensity setting (low, mid, high) changes the demand side of the equation:
         it estimates how many carbs a given route burns per hour based on how hard you're riding.
         But that number is only half the picture. The other half is your gut's absorption limit — a
-        largely separate limit set by the transport proteins in your intestinal wall, explained in{' '}
+        separate limit set by the transport proteins in your intestinal wall, explained in{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           why you can't absorb more than about 90g of carbs per hour
         </a>
@@ -41,11 +41,11 @@ export default function PacePowerAbsorptionEn() {
         from your gut and toward your working muscles and skin. Less blood reaching the intestine
         means slower gastric emptying and slower absorption. At genuinely maximal efforts, your
         ceiling can drop right when your demand is at its highest. That mismatch is a big part of
-        why very hard efforts are so much more likely to cause stomach trouble.
+        why very hard efforts so often end in stomach trouble.
       </p>
       <p style={articleTextStyle}>
         For most endurance riding — steady, moderate-to-hard, multi-hour efforts — you never reach
-        that extreme zone. So you can reasonably assume your trained absorption limit holds for the
+        that extreme zone. So you can safely assume your trained absorption limit holds for the
         whole ride. Racing at very high sustained intensity is where fueling actually gets harder,
         and it's not simply because you need more carbs. Your capacity to take them in can shrink at
         exactly the wrong moment.

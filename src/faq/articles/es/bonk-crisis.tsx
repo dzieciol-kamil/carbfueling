@@ -37,7 +37,7 @@ export default function BonkCrisisEs() {
         La señal de alarma se ve antes de que ocurra: una brecha cada vez mayor entre los
         «carbohidratos quemados» y los «carbohidratos aportados» a lo largo del tiempo. Carb Fueling
         dibuja ambos mientras preparas una ruta, así que puedes ver cómo se abre la brecha y
-        corregirla — tomas antes, una mezcla más concentrada o un ritmo algo más suave — antes de
+        reaccionar — tomas antes, una mezcla más concentrada o un ritmo algo más suave — antes de
         que se convierta en una crisis.
       </p>
       <p>

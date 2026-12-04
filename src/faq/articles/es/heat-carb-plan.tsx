@@ -22,7 +22,7 @@ export default function HeatCarbPlanEs() {
       <p style={articleTextStyle}>
         Con menos flujo sanguíneo en el intestino, la digestión se ralentiza. Los estudios sobre
         ejercicio con calor muestran que el vaciado gástrico y la absorción de carbohidratos pueden
-        bajar de forma medible cuando sube la temperatura central y el cuerpo prioriza la
+        bajar de forma notable cuando sube la temperatura central y el cuerpo prioriza la
         refrigeración. Así que el calor no solo te hace sudar más — también puede hacer que tu
         intestino sea algo menos capaz de procesar lo que le das.
       </p>
@@ -30,7 +30,7 @@ export default function HeatCarbPlanEs() {
         Por eso «bebe más» es un consejo incompleto. Si la capacidad de absorción de tu intestino ya
         está algo presionada por el estrés térmico, añadir más líquido es bueno, pero mantener la
         misma concentración alta de carbohidratos además de ese líquido extra puede volverse en tu
-        contra. El resultado suele ser hinchazón, náuseas o retortijones.
+        contra. El resultado a veces es hinchazón, náuseas o retortijones.
       </p>
       <p style={articleTextStyle}>
         Para las salidas con calor, es mejor diluir un poco los bidones. Tu necesidad de líquido
@@ -55,7 +55,7 @@ export default function HeatCarbPlanEs() {
         La aclimatación al calor también importa. Los ciclistas que entrenan con calor durante una o
         dos semanas se adaptan: sudan de forma más eficiente, y su intestino suele tolerar mejor el
         estrés térmico durante el ejercicio. Alguien que lleva todo el verano rodando con calor
-        puede afrontar un día caluroso de forma muy distinta a quien se enfrenta a su primera ola de
+        afrontará un día caluroso de forma muy distinta a quien se enfrenta a su primera ola de
         calor de la temporada — así que tu plan debería tener en cuenta lo aclimatado que estás
         realmente, no solo la temperatura de la previsión.
       </p>

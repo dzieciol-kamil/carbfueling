@@ -27,12 +27,12 @@ export default function HydrationWaterPerHourEs() {
         a 1 litro de líquido. Hazlo un día de calor y un día fresco y verás cuánto cambia la cifra.
       </p>
       <p style={articleTextStyle}>
-        La temperatura y la humedad hacen subir la tasa de sudoración, y cada una a su manera. Más
-        temperatura hace simplemente que tu cuerpo produzca más sudor para mantenerse fresco. La
-        humedad hace que ese sudor sirva de menos: la refrigeración depende de que el sudor se
-        evapore de la piel, y en el aire húmedo se evapora más despacio. Por eso un día caluroso y
-        húmedo puede costar más que uno caluroso y seco con la misma lectura en el termómetro — tu
-        cuerpo suda mucho, pero se refrigera menos.
+        La temperatura y la humedad hacen subir la tasa de sudoración de forma independiente, y cada
+        una a su manera. Más temperatura hace simplemente que tu cuerpo produzca más sudor para
+        mantenerse fresco. La humedad hace que ese sudor sirva de menos: la refrigeración depende de
+        que el sudor se evapore de la piel, y en el aire húmedo se evapora más despacio. Por eso un
+        día caluroso y húmedo puede costar más que uno caluroso y seco con la misma lectura en el
+        termómetro — tu cuerpo suda igual de intensamente, pero se refrigera mucho menos.
       </p>
       <p style={articleTextStyle}>
         Esto crea un verdadero compromiso con tu mezcla de carbohidratos. Si preparas el bidón muy
@@ -77,8 +77,9 @@ export default function HydrationWaterPerHourEs() {
         </a>{' '}
         y provoca la hiponatremia asociada al ejercicio — el único fallo agudo de todo este tema con
         un camino documentado hasta una cama de hospital, y que suele afectar a los participantes
-        más lentos que beben en cada avituallamiento «por si acaso». Por eso la barra de hidratación
-        también se pone roja oscura con un excedente: no hay premio por beber más de lo que pierdes.
+        más lentos de pruebas largas que beben en cada avituallamiento «por si acaso». Por eso la
+        barra de hidratación también se pone roja oscura con un excedente: no hay premio por beber
+        más de lo que pierdes.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling toma la temperatura que indicas para tu ruta y tu nivel de esfuerzo, y los usa

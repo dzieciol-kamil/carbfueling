@@ -28,10 +28,10 @@ export default function HoneySugarDiyMixIt() {
       </p>
       <p style={articleTextStyle}>
         Il miele è un po' diverso chimicamente. È già in gran parte glucosio e fruttosio liberi, non
-        legati insieme come nel saccarosio. Il rapporto esatto varia un po' a seconda della fonte
-        floreale, ma di solito sta vicino allo stesso 1:1 effettivo dello zucchero, solo leggermente
-        spostato verso il fruttosio. È abbastanza vicino da far comportare il miele in modo simile
-        allo zucchero da tavola ai fini dell'assorbimento.
+        legati insieme come nel saccarosio. Il rapporto esatto varia a seconda della fonte floreale,
+        ma di solito sta vicino allo stesso 1:1 effettivo dello zucchero, solo leggermente spostato
+        verso il fruttosio. È abbastanza vicino da far comportare il miele in modo simile allo
+        zucchero da tavola ai fini dell'assorbimento.
       </p>
       <p style={articleTextStyle}>
         Confrontalo con le maltodestrine pure o la polvere di destrosio (glucosio), che alcuni
@@ -48,15 +48,14 @@ export default function HoneySugarDiyMixIt() {
         l'osmolalità — quanto è concentrata la soluzione — quindi non serve richiamare acqua extra
         nell'intestino per assorbirla. Un mix fatto in casa troppo concentrato può causare lo stesso
         gonfiore e gli stessi crampi che stai cercando di evitare, quindi tienilo moderato e testalo
-        in allenamento prima di affidarti ad esso durante un giro lungo o una gara.
+        in allenamento prima di affidarti ad esso durante una gara lunga.
       </p>
       <p style={articleTextStyle}>
         Niente di tutto questo rende un mix fatto in casa una scelta peggiore. È un'opzione
-        genuinamente valida, molto più economica per tanti atleti — solo un diverso insieme di
-        compromessi, non una prestazione peggiore. È anche per questo che lo strumento di mix di
-        Carb Fueling include i preset integrati «Zucchero» e «Miele» accanto al rapporto standard
-        glucosio-fruttosio, così puoi pianificare con entrambi usando la stessa matematica di
-        assorbimento.
+        genuinamente valida, molto più economica per tanti atleti — solo una fonte diversa, non una
+        prestazione peggiore. È anche per questo che lo strumento di mix di Carb Fueling include i
+        preset integrati «Zucchero» e «Miele» accanto al rapporto standard glucosio-fruttosio, così
+        puoi pianificare con entrambi usando la stessa matematica di assorbimento.
       </p>
       <p>
         <a href={appHref('it')} style={articleLinkStyle}>

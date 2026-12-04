@@ -19,15 +19,15 @@ export default function HeatCarbPlanEn() {
       </p>
       <p style={articleTextStyle}>
         With less blood flow to the gut, digestion slows down. Studies on exercise in the heat show
-        that gastric emptying and carbohydrate absorption can measurably drop when core temperature
+        that gastric emptying and carbohydrate absorption can markedly drop when core temperature
         climbs and the body prioritizes cooling. So heat doesn't just make you sweat more — it can
         also make your gut somewhat less able to process what you feed it.
       </p>
       <p style={articleTextStyle}>
         This is why "just drink more" is incomplete advice. If your gut's absorption capacity is
         already under some pressure from heat stress, adding more fluid is good, but pushing the
-        same strong carb concentration on top of that extra fluid can backfire. The result is often
-        bloating, nausea, or cramping.
+        same strong carb concentration on top of that extra fluid can backfire. The result is
+        sometimes bloating, nausea, or cramping.
       </p>
       <p style={articleTextStyle}>
         A better approach for hot rides is to dilute your bottles slightly. Your fluid needs go up a
@@ -50,7 +50,7 @@ export default function HeatCarbPlanEn() {
       <p style={articleTextStyle}>
         Heat acclimatization matters too. Riders who train in hot conditions for one to two weeks
         adapt: they sweat more efficiently, and their gut tends to tolerate heat stress better
-        during exercise. A rider who's been riding in the heat all summer can handle a hot day very
+        during exercise. A rider who's been riding in the heat all summer will handle a hot day very
         differently from someone hitting their first heat wave of the season — so your plan should
         account for how acclimatized you actually are, not just the forecast temperature.
       </p>

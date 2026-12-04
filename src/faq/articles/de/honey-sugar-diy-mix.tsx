@@ -28,9 +28,9 @@ export default function HoneySugarDiyMixDe() {
       <p style={articleTextStyle}>
         Honig ist chemisch etwas anders. Er besteht größtenteils schon aus freier Glukose und
         Fruktose, nicht aneinandergebunden wie bei Saccharose. Das genaue Verhältnis variiert je
-        nach Blütenquelle etwas, liegt aber meist nahe am effektiven 1:1-Verhältnis von Zucker, nur
-        leicht zur Fruktose hin verschoben. Das ist nah genug, dass sich Honig bei der Aufnahme
-        ähnlich wie Haushaltszucker verhält.
+        nach Blütenquelle, liegt aber meist nahe am effektiven 1:1-Verhältnis von Zucker, nur leicht
+        zur Fruktose hin verschoben. Das ist nah genug, dass sich Honig bei der Aufnahme ähnlich wie
+        Haushaltszucker verhält.
       </p>
       <p style={articleTextStyle}>
         Vergleiche das mit reinem Maltodextrin- oder Dextrose-(Glukose-)Pulver, das manche Radfahrer

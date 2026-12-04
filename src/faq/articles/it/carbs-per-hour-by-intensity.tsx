@@ -25,15 +25,16 @@ export default function CarbsPerHourByIntensityIt() {
       </p>
       <p style={articleTextStyle}>
         Quando un giro si estende a 1-2,5 ore, i carboidrati iniziano a guadagnarsi il loro posto.
-        Circa 30-60 g all'ora è l'intervallo utile qui. L'obiettivo è risparmiare le riserve di
+        L'intervallo utile qui è di solito 30-60 g all'ora. L'obiettivo è risparmiare le riserve di
         glicogeno e mantenere la qualità dello sforzo nella parte finale del giro, non alimentare
         ogni caloria bruciata.
       </p>
       <p style={articleTextStyle}>
-        Oltre le 2,5-3 ore circa, specialmente con un ritmo da moderato a duro, puoi spingere
-        l'apporto fino a 60-90 g all'ora. Arrivare a quel livello funziona bene solo con una miscela
-        glucosio-fruttosio, perché una singola fonte di carboidrati — glucosio o maltodestrine da
-        sole — tende a fermarsi intorno ai 60 g all'ora qualunque sia la quantità che bevi. Vedi{' '}
+        Oltre le 2,5-3 ore circa, specialmente con un ritmo da moderato a duro, vale la pena
+        spingere l'apporto fino a 60-90 g all'ora. Arrivare a quel livello funziona bene solo con
+        una miscela glucosio-fruttosio, perché una singola fonte di carboidrati — glucosio o
+        maltodestrine da sole — tende a fermarsi intorno ai 60 g all'ora qualunque sia la quantità
+        che bevi. Vedi{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           perché esiste quella soglia e come un mix glucosio-fruttosio la alza
         </a>
@@ -43,8 +44,8 @@ export default function CarbsPerHourByIntensityIt() {
         L'intensità cambia quanto è urgente arrivare in cima all'intervallo di assorbimento. Una
         giornata lunga e facile può spesso stare vicino al livello basso anche dopo diverse ore,
         perché stai bruciando glicogeno più lentamente. Uno sforzo duro o a ritmo gara consuma il
-        glicogeno più in fretta e richiede un apporto di carboidrati più alto, anche a parità di
-        durata.
+        glicogeno molto più in fretta e richiede un apporto di carboidrati più alto, anche a parità
+        di durata.
       </p>
       <p style={articleTextStyle}>
         Un modo semplice per valutare l'intensità senza misuratore di potenza o
