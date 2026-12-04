@@ -32,7 +32,7 @@ export default function RiceCakeBarsIt() {
         minuti, poi incorpora il latte di cocco solido, i datteri, lo zucchero e il sale. Modella il
         composto su carta forno in un blocco rettangolare uniforme — dei taglieri premuti contro i
         lati aiutano a tenere i bordi dritti (puoi anche usare un sacchetto con chiusura zip,
-        schiacciato con un tagliere, per ottenere una placca piatta che riempia tutto il sacchetto)
+        schiacciato con un tagliere, per ottenere uno strato piatto che riempia tutto il sacchetto)
         — e mettilo in frigo o freezer per qualche ora finché non si rassoda. Taglia in 8 pezzi
         uguali e avvolgili singolarmente. Si conserva in frigo fino a 3 giorni, o praticamente senza
         limiti in freezer.

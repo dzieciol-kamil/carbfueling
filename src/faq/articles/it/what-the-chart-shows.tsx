@@ -49,7 +49,7 @@ export default function WhatTheChartShowsIt() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/absorption-cap.jpg')}
-        alt="La linea tratteggiata piatta della soglia di assorbimento sopra le linee crescenti di fabbisogno e assorbito."
+        alt="La linea punteggiata piatta della soglia di assorbimento sopra le linee crescenti di fabbisogno e assorbito."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

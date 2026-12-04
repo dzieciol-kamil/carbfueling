@@ -55,7 +55,7 @@ export default function Fueling100kmVs300kmEs() {
         El ritmo y la fatiga también interactúan de una forma que un objetivo fijo por hora pasa por
         alto. Al ir más lento en las últimas horas de una salida larga, tu necesidad de
         carbohidratos baja junto con la intensidad — pero, al mismo tiempo, la fatiga puede quitarte
-        el apetito y hacer que tu intestino tenga menos ganas de procesar comida.
+        el apetito y ralentizar la digestión.
       </p>
       <p style={articleTextStyle}>
         En los esfuerzos realmente largos — pruebas de ultrafondo, jornadas de bikepacking que se

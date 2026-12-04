@@ -59,7 +59,7 @@ export default function CarbsPerHourByIntensityEs() {
         carbohidratos por hora de lo que sugieren estos rangos. Toma 30–90 g/h como un rango de
         partida que afinar con la práctica, no como un objetivo que sirva igual para todos. El
         objetivo de Carb Fueling se basa solo en la duración y la intensidad de tu salida, no en tu
-        peso — si eres un ciclista grande, tira hacia la parte alta del rango indicado.
+        peso — si eres un ciclista grande, tira hacia la parte alta del rango que te dé.
       </p>
       <p style={articleTextStyle}>
         En lugar de aplicar una regla general, Carb Fueling hace las cuentas para tu salida concreta
