@@ -85,9 +85,12 @@ more in a paragraph, or on body parts. 53 hits; 16 on body parts (_Twoje jelito,
 `fueling-100km-vs-300km.tsx:65`.
 
 - `bottle-vs-gel.tsx:53` „Carb Fueling pozwala zaplanować wszystkie trzy formy naraz.” → „W Carb Fueling
-  zaplanujesz wszystkie trzy formy naraz.”
+  możesz zaplanować wszystkie trzy formy naraz.”
 - _pozwala Ci zrobić X_ means the user does X with the tool. Never rewrite it as _Carb Fueling robi X_:
   that claims an automatic feature (project.md M8, #151 failure 1).
+- Keep the possibility explicit. Prefer „W Carb Fueling możesz zaplanować…” over a bare perfective
+  future („W Carb Fueling zaplanujesz…”): the future can read as a promise of what will happen, and
+  the meaning reviewer flags it as a weight-2 modality change (stage 5 calibration).
 
 **PL-C4. _realny / realnie_ for _real, really, realistic_** · _weak alone_, strong in clusters. 22 hits.
 
