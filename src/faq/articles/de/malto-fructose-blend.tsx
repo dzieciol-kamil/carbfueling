@@ -38,10 +38,9 @@ export default function MaltoFructoseBlendDe() {
       </p>
       <p style={articleTextStyle}>
         Das Verhältnis zwischen beiden spielt eine Rolle. Ein guter Ausgangspunkt sind ca. 2 Teile
-        glukosebasiertes Kohlenhydrat auf 1 Teil Fruktose nach Gewicht — derselbe
-        Standard-„Izo“-Mix, den du in dieser App findest. Dieses Verhältnis nutzt fast die gesamte
-        Kapazität von SGLT1 und fügt gleichzeitig genug Fruktose hinzu, damit auch GLUT5 voll
-        ausgelastet wird.
+        glukosebasiertes Kohlenhydrat auf 1 Teil Fruktose nach Gewicht — dasselbe Verhältnis wie
+        beim Preset „Izo“ in dieser App. Dieses Verhältnis nutzt fast die gesamte Kapazität von
+        SGLT1 und fügt gleichzeitig genug Fruktose hinzu, damit auch GLUT5 voll ausgelastet wird.
       </p>
       <p style={articleTextStyle}>
         Auch die Übertreibung in die andere Richtung hat ihren Preis. GLUT5 hat eine niedrigere

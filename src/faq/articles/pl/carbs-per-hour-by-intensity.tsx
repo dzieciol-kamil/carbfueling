@@ -54,8 +54,8 @@ export default function CarbsPerHourByIntensityPl() {
         osoby z wytrenowanym jelitem często są w stanie przyjąć i wykorzystać więcej węglowodanów na
         godzinę, niż sugerują te widełki. Traktuj 30–90 g/h jako punkt startowy do dopracowania na
         treningach, a nie cel jednakowy dla każdego. Cel wyliczany przez Carb Fueling zależy tylko
-        od czasu jazdy i intensywności, nie od Twojej wagi — jeśli jesteś większym rowerzystą, celuj
-        bliżej górnej granicy podanego zakresu.
+        od dyscypliny, czasu jazdy i intensywności, nie od Twojej wagi — jeśli jesteś większym
+        rowerzystą, celuj bliżej górnej granicy podanych tu zakresów.
       </p>
       <p style={articleTextStyle}>
         Zamiast opierać się na sztywnej regule, Carb Fueling liczy to dla Twojej konkretnej trasy —

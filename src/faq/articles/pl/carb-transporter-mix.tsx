@@ -53,7 +53,7 @@ export default function CarbTransporterMixPl() {
       <p style={articleTextStyle}>
         Proporcja ma znaczenie. Za dużo fruktozy i marnujesz zapas kanału od glukozy; za mało i
         marnujesz zapas kanału od fruktozy. Proporcja 2:1 (glukoza do fruktozy wagowo) to dobry
-        punkt startowy dla większości rowerzystów — to domyślny miks „Izo” w Carb Fueling.
+        punkt startowy dla większości rowerzystów — w Carb Fueling to preset oznaczony jako „Izo”.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling liczy Twój indywidualny sufit na podstawie ustawionej proporcji i pokazuje go

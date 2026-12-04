@@ -49,7 +49,7 @@ export default function CarbTransporterMixEn() {
       <p style={articleTextStyle}>
         The ratio matters. Too much fructose and you waste the glucose door's capacity; too little
         and you waste the fructose door's. A 2:1 glucose-to-fructose ratio by weight is a good
-        starting point for most riders — that's the default "Izo" mix in Carb Fueling.
+        starting point for most riders — that's the preset labeled "Izo" in Carb Fueling.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling calculates your personal ceiling from the mix ratio you set, and shows it live

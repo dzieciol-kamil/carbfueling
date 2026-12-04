@@ -46,17 +46,17 @@ export default function CarbTransporterMixIt() {
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}
-        alt="Pannello Mix che mostra i preset del rapporto glucosio:fruttosio e la soglia di assorbimento risultante in Carb Fueling."
+        alt="Pannello Mix che mostra i preset del rapporto glucosio:fruttosio e il limite di assorbimento risultante in Carb Fueling."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
         Il rapporto conta. Troppo fruttosio e sprechi la capacità della porta del glucosio; troppo
         poco e sprechi quella della porta del fruttosio. Un rapporto glucosio:fruttosio di 2:1 in
-        peso è un buon punto di partenza per la maggior parte degli atleti — è il mix «Izo»
-        predefinito in Carb Fueling.
+        peso è un buon punto di partenza per la maggior parte degli atleti — in Carb Fueling è il
+        preset «Izo».
       </p>
       <p style={articleTextStyle}>
-        Carb Fueling calcola la tua soglia personale dal rapporto della miscela che imposti, e la
+        Carb Fueling calcola il tuo limite personale dal rapporto della miscela che imposti, e lo
         mostra in tempo reale mentre cambi il mix.
       </p>
       <p style={articleSourcesStyle}>
@@ -72,7 +72,7 @@ export default function CarbTransporterMixIt() {
       </p>
       <p>
         <a href={appHref('it')} style={articleLinkStyle}>
-          Scopri la tua soglia →
+          Scopri il tuo limite →
         </a>
       </p>
     </FaqLayout>

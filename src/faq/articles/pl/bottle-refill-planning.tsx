@@ -29,9 +29,11 @@ export default function BottleRefillPlanningPl() {
       />
       <p style={articleTextStyle}>
         W każdym miejscu, w którym planujesz uzupełnić zapasy, możesz dodać punkt zaopatrzenia
-        (postój/sklep). W Carb Fueling możesz wtedy podzielić cały zapas węglowodanów na porcje dla
-        poszczególnych odcinków między punktami. Dzięki temu dokładnie wiesz, ile proszku (mieszanki
-        węglowodanowej), wody i produktów (żele, banany) zabrać ze sobą albo dokupić na trasie.
+        (postój/sklep). Potem możesz ręcznie ustawić dolewki bidonów na tych postojach albo użyć
+        przycisku „Zaproponuj plan”, który może je tam rozplanować. Dla każdego napełnienia Carb
+        Fueling pokazuje, także na wydruku, ile gramów proszku (mieszanki węglowodanowej) odmierzyć
+        i ile wody wlać, a produkty (żele, banany), które kupisz po drodze, możesz oznaczyć jako „na
+        postoju”.
       </p>
       <p style={articleTextStyle}>
         Dodawaj punkty, zanim luka zrobi się zbyt duża. Uzupełnienie przy 15-20% zapasu mieści się w

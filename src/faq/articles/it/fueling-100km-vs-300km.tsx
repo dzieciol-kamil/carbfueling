@@ -12,9 +12,9 @@ export default function Fueling100kmVs300kmIt() {
       </p>
       <p style={articleTextStyle}>
         Su un giro più breve — diciamo 2-4 ore, più o meno quanto richiede un giro di 100 km a ritmo
-        moderato — il limite principale è la{' '}
+        moderato — il vincolo principale è il{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
-          soglia di assorbimento
+          limite di assorbimento
         </a>{' '}
         del tuo intestino. Il tuo intestino può assumere solo un certo numero di grammi di
         carboidrati all'ora, qualunque sia la quantità che mangi. La buona notizia è che nell'arco
@@ -28,7 +28,7 @@ export default function Fueling100kmVs300kmIt() {
         percorso di 300 km — cambia il quadro. L'energia totale bruciata nella giornata è enorme, ma
         l'intensità media cala naturalmente più si sta fuori a lungo. Un'intensità più bassa
         significa che il corpo ha effettivamente bisogno di un po' meno carboidrati all'ora rispetto
-        a prima, il che allevia un po' il puro problema della soglia di assorbimento. Le sfide
+        a prima, il che allevia un po' il puro problema del limite di assorbimento. Le sfide
         maggiori diventano altre: ore di alimentazione e idratazione continue affaticano lo stomaco,
         e lo stesso gel o mix da bere che sapeva bene alla seconda ora può diventare impossibile da
         mandare giù all'ottava. Questo si chiama a volte stanchezza di gusto. Il cibo vero e le

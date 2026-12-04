@@ -29,10 +29,11 @@ export default function BottleRefillPlanningDe() {
       />
       <p style={articleTextStyle}>
         An jedem Ort, an dem du planst nachzufüllen, kannst du einen Verpflegungspunkt (Stop/Laden)
-        hinzufügen. Carb Fueling lässt dich dann deinen gesamten Kohlenhydratvorrat auf die
-        Abschnitte zwischen den Punkten aufteilen, sodass du genau weißt, wie viel Pulver (deinen
-        Kohlenhydratmix), Wasser und Produkte (Gele, Bananen) du mitnehmen — oder unterwegs kaufen —
-        musst.
+        hinzufügen. Danach kannst du die Nachfüllungen deiner Flaschen selbst an diese Punkte legen
+        oder den Knopf „Plan vorschlagen“ nutzen, der sie dort einplanen kann. Für jede Füllung
+        zeigt Carb Fueling, auch auf dem Ausdruck, wie viel Gramm Pulver (deinen Kohlenhydratmix) du
+        abmessen und wie viel Wasser du einfüllen musst, und Produkte (Gele, Bananen), die du
+        unterwegs kaufst, kannst du als „am Stopp“ markieren.
       </p>
       <p style={articleTextStyle}>
         Füge Punkte hinzu, bevor die Lücke zu groß wird, nicht wenn es schon zu spät ist. Denk

@@ -36,9 +36,9 @@ export default function BonkCrisisDe() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Das Warnsignal ist sichtbar, bevor es passiert: eine wachsende Lücke zwischen „verbrannt“
-        und „zugeführt“ auf der Zeitachse. Carb Fueling zeichnet beide Linien, während du deine
-        Route planst, sodass du die sich öffnende Lücke siehst und reagieren kannst — frühere
+        Das Warnsignal ist sichtbar, bevor es passiert: eine wachsende Lücke zwischen den Linien
+        „Bedarf“ und „Aufgenommen“ auf der Zeitachse. Carb Fueling zeichnet beide Linien, während du
+        deine Route planst, sodass du die sich öffnende Lücke siehst und reagieren kannst — frühere
         Mahlzeiten, ein konzentrierterer Kohlenhydratmix oder ein etwas leichteres Tempo — bevor
         daraus eine Krise wird.
       </p>

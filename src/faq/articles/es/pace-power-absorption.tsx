@@ -20,11 +20,11 @@ export default function PacePowerAbsorptionEs() {
         misma manera.
       </p>
       <p style={articleTextStyle}>
-        El ajuste de intensidad de Carb Fueling (baja, media, alta) cambia el lado de la demanda de
-        la ecuación: estima cuántos carbohidratos quema una ruta por hora según lo fuerte que vayas.
-        Pero esa cifra es solo la mitad de la historia. La otra mitad es el límite de absorción de
-        tu intestino — un límite independiente, fijado por las proteínas transportadoras de la pared
-        intestinal, que explicamos en{' '}
+        El ajuste de intensidad de Carb Fueling (baja, media, alta) cambia sobre todo el lado de la
+        demanda de la ecuación: junto con el deporte y la duración, decide cuántos carbohidratos por
+        hora planifica la app. Pero esa cifra es solo la mitad de la historia. La otra mitad es el
+        límite de absorción de tu intestino — un límite independiente, fijado por las proteínas
+        transportadoras de la pared intestinal, que explicamos en{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué no puedes absorber más de unos 90 g de carbohidratos por hora
         </a>
@@ -68,8 +68,8 @@ export default function PacePowerAbsorptionEs() {
       <p style={articleTextStyle}>
         Carb Fueling mantiene estas dos cosas a la vista, una junto a otra: el ajuste de intensidad
         determina cuántos carbohidratos exige tu salida, y la proporción de tu mezcla fija el techo
-        de cuántos puedes absorber. Verlas juntas deja claro cuándo un plan le pide a tu intestino
-        más de lo que puede dar.
+        de cuántos puedes absorber. Con intensidad alta, la app además rebaja ese techo. Verlas
+        juntas deja claro cuándo un plan le pide a tu intestino más de lo que puede dar.
       </p>
       <p style={articleSourcesStyle}>
         Fuentes:{' '}
