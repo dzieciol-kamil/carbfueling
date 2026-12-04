@@ -47,7 +47,7 @@ export default function WhatTheChartShowsEs() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/absorption-cap.jpg')}
-        alt="La línea discontinua plana del límite de absorción, por encima de las líneas ascendentes de necesidad y de absorción."
+        alt="La línea punteada plana del límite de absorción, por encima de las líneas ascendentes de necesidad y de absorción."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

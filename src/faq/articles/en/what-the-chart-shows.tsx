@@ -46,7 +46,7 @@ export default function WhatTheChartShowsEn() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/absorption-cap.jpg')}
-        alt="The flat dashed absorption-limit line sitting above the rising requirement and absorbed lines."
+        alt="The flat dotted absorption-limit line sitting above the rising requirement and absorbed lines."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
@@ -64,9 +64,9 @@ export default function WhatTheChartShowsEn() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        When absorbed drops below requirement for a stretch of the route, that gap gets marked as a
-        deficit. This is where bonk risk quietly builds — not in one dramatic moment, but minute by
-        minute, hour by hour. See{' '}
+        When absorbed drops below the requirement for a stretch of the route, that gap gets marked
+        as a deficit. This is where bonk risk quietly builds — not in one dramatic moment, but
+        minute by minute, hour by hour. See{' '}
         <a href={faqHref('en', 'bonk-crisis')} style={articleLinkStyle}>
           what happens when that gap runs on too long
         </a>

@@ -30,9 +30,9 @@ export default function Fueling100kmVs300kmEn() {
         naturally drops the longer you are out there. Lower intensity means your body actually needs
         somewhat less carbohydrate per hour than it did earlier, which eases the pure
         absorption-limit problem a bit. The bigger challenges become different: hours of continuous
-        eating and drinking wear down your gut, and the same gel or drink mix that tasted fine at
-        hour two can become hard to stomach by hour eight. This is sometimes called flavor fatigue.
-        Real food and savory options —{' '}
+        eating and drinking wear down your stomach, and the same gel or drink mix that tasted fine
+        at hour two can become hard to stomach by hour eight. This is sometimes called flavor
+        fatigue. Real food and savory options —{' '}
         <a href={faqHref('en', 'rice-cake-bars')} style={articleLinkStyle}>
           rice cakes
         </a>
@@ -52,8 +52,7 @@ export default function Fueling100kmVs300kmEn() {
       <p style={articleTextStyle}>
         Pacing and fatigue also interact in a way that a flat hourly target misses. As you slow down
         in the later hours of a long ride, your carbohydrate need drops along with your intensity —
-        but at the same time, fatigue can kill your appetite and make your gut less willing to
-        process food.
+        but at the same time, fatigue can kill your appetite and slow your digestion.
       </p>
       <p style={articleTextStyle}>
         For truly long efforts — ultra-endurance events, bikepacking days that run into the night —

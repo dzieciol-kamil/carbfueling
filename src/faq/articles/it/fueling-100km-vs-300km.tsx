@@ -54,7 +54,7 @@ export default function Fueling100kmVs300kmIt() {
         Ritmo e affaticamento interagiscono anche in un modo che un obiettivo orario fisso non
         coglie. Mentre rallenti nelle ore finali di un giro lungo, il tuo fabbisogno di carboidrati
         scende insieme all'intensità — ma allo stesso tempo la stanchezza può togliere l'appetito e
-        rendere l'intestino meno disposto a digerire il cibo.
+        rallentare la digestione.
       </p>
       <p style={articleTextStyle}>
         Per sforzi davvero lunghi — eventi di ultra-endurance, giornate di bikepacking che arrivano
