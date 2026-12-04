@@ -28,10 +28,12 @@ export default function BottleRefillPlanningIt() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Puoi posizionare una «tappa» a ogni punto di rifornimento sul tuo percorso. Carb Fueling ti
-        permette poi di dividere tutta la tua scorta di carboidrati tra i tratti fra le tappe, così
-        sai esattamente quanta polvere (il tuo mix), acqua e prodotti (gel, banane) portare — o
-        comprare — lungo il percorso.
+        Puoi posizionare una «tappa» a ogni punto di rifornimento sul tuo percorso. Poi puoi
+        posizionare a mano le ricariche delle borracce su queste tappe oppure usare il pulsante
+        «Suggerisci un piano», che può pianificarle lì. Per ogni riempimento Carb Fueling mostra,
+        anche nella versione stampata, quanti grammi di polvere (il tuo mix) misurare e quanta acqua
+        aggiungere, e i prodotti (gel, banane) che comprerai lungo il percorso puoi segnarli come
+        «alla sosta».
       </p>
       <p style={articleTextStyle}>
         Metti le tappe prima che un divario diventi troppo grande, non dopo: ricaricare quando resta

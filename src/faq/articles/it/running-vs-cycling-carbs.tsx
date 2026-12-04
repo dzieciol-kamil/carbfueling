@@ -23,9 +23,9 @@ export default function RunningVsCyclingCarbsIt() {
       <p style={articleTextStyle}>
         Parti dalla parte che resta uguale. Gli studi che confrontano direttamente l'ossidazione dei
         carboidrati esogeni tra corsa e bici a sforzo simile non hanno trovato differenze rilevanti
-        in quanto carboidrato il corpo processasse davvero all'ora. La soglia di assorbimento
-        dell'intestino — determinata dai trasportatori di zucchero nella parete intestinale,
-        spiegata in{' '}
+        in quanto carboidrato il corpo processasse davvero all'ora. Il limite di assorbimento
+        dell'intestino — determinato dai trasportatori di zucchero nella parete intestinale,
+        spiegato in{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           perché non puoi assorbire più di circa 90 g di carboidrati all'ora
         </a>{' '}

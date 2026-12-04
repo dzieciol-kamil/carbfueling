@@ -576,7 +576,7 @@ export const STR: Record<Lang, StringTable> = {
     recipesHint: 'Gramy do odmierzenia na każde napełnienie — osobno na bidon, flask czy słoiczek.',
     ratio: 'Maltodekstryna : Fruktoza',
     mixRatioHint:
-      'Maltodekstryna i fruktoza wchłaniają się w jelicie dwoma osobnymi drogami — łącząc je, organizm przyswaja więcej węglowodanów w ciągu godziny niż z samej maltodekstryny. Domyślna proporcja to 2:1, ale podobny efekt daje zwykły cukier (naturalnie ok. 1:1 glukozy do fruktozy) albo miód (ok. 0,8:1) — to gotowe, naturalne odpowiedniki tej samej mieszanki. Przy dobrze wytrenowanym jelicie sprawdza się też mieszanka 1,2:1.',
+      'Maltodekstryna i fruktoza wchłaniają się w jelicie dwoma osobnymi drogami — łącząc je, organizm przyswaja więcej węglowodanów w ciągu godziny niż z samej maltodekstryny. Preset „Izo” to proporcja 2:1, ale podobny efekt daje zwykły cukier (naturalnie ok. 1:1 glukozy do fruktozy) albo miód (ok. 0,8:1) — to gotowe, naturalne odpowiedniki tej samej mieszanki. Przy dobrze wytrenowanym jelicie sprawdza się też mieszanka 1,2:1.',
     mixSugarBlendHeader: 'Mieszanka cukrów — stosunek Maltodekstryny do Fruktozy',
     mixSugarAmountIzo: 'Ile cukru (łącznie) ma być w napoju',
     mixSugarAmountGel: 'Ile cukru (łącznie) ma być w żelu',
@@ -1117,7 +1117,7 @@ export const STR: Record<Lang, StringTable> = {
     curveHint:
       "The thick solid line is the rate you're actually absorbing carbs at — rust areas are the hours you're absorbing less than you need.",
     absorbed: 'Absorbed',
-    gutLane: 'In the gut',
+    gutLane: 'In the stomach',
     need: 'Requirement',
     timeline: 'Schedule',
     axisTime: 'hours',
@@ -1160,7 +1160,7 @@ export const STR: Record<Lang, StringTable> = {
     recipesHint: 'Grams to measure out for each fill — per bottle, flask or jar.',
     ratio: 'Maltodextrin : Fructose',
     mixRatioHint:
-      "Maltodextrin and fructose are absorbed through two separate gut pathways — combining them lets your body take in more carbs per hour than from maltodextrin alone. The default ratio is 2:1, but plain sugar (naturally about 1:1 glucose to fructose) or honey (about 0.8:1) give a similar effect — they're ready-made, natural equivalents of the same blend. A well-trained gut can also work well with a 1.2:1 mix.",
+      "Maltodextrin and fructose are absorbed through two separate gut pathways — combining them lets your body take in more carbs per hour than from maltodextrin alone. The ‘Izo’ preset is 2:1, but plain sugar (naturally about 1:1 glucose to fructose) or honey (about 0.8:1) give a similar effect — they're ready-made, natural equivalents of the same blend. A well-trained gut can also work well with a 1.2:1 mix.",
     mixSugarBlendHeader: 'Sugar blend — Maltodextrin to Fructose ratio',
     mixSugarAmountIzo: 'How much sugar (total) should be in the drink',
     mixSugarAmountGel: 'How much sugar (total) should be in the gel',
@@ -1701,7 +1701,7 @@ export const STR: Record<Lang, StringTable> = {
     timeline: 'Zeitplan',
     axisTime: 'Stunden',
     gutOver: 'Zu viel auf einmal — ',
-    carbOverCapLabel: 'über dem Aufnahmelimit',
+    carbOverCapLabel: 'über der Aufnahmeobergrenze',
     carbUnneededLabel: 'Belastung unter 1 h',
     gutAt: ' g liegen im Magen gegen ',
     dry: 'Versorgungslücke: ',
@@ -1739,7 +1739,7 @@ export const STR: Record<Lang, StringTable> = {
     recipesHint: 'Gramm zum Abmessen für jede Füllung — pro Flasche, Flask oder Glas.',
     ratio: 'Maltodextrin : Fruktose',
     mixRatioHint:
-      'Maltodextrin und Fruktose werden über zwei getrennte Wege im Darm aufgenommen — kombiniert nimmt dein Körper dadurch mehr Kohlenhydrate pro Stunde auf als mit Maltodextrin allein. Das Standardverhältnis ist 2:1, aber normaler Zucker (natürlich etwa 1:1 Glukose zu Fruktose) oder Honig (etwa 0,8:1) erzielen einen ähnlichen Effekt — sie sind fertige, natürliche Entsprechungen derselben Mischung. Bei einem gut trainierten Darm funktioniert auch ein Verhältnis von 1,2:1 gut.',
+      'Maltodextrin und Fruktose werden über zwei getrennte Wege im Darm aufgenommen — kombiniert nimmt dein Körper dadurch mehr Kohlenhydrate pro Stunde auf als mit Maltodextrin allein. Das Preset „Izo“ hat das Verhältnis 2:1, aber normaler Zucker (natürlich etwa 1:1 Glukose zu Fruktose) oder Honig (etwa 0,8:1) erzielen einen ähnlichen Effekt — sie sind fertige, natürliche Entsprechungen derselben Mischung. Bei einem gut trainierten Darm funktioniert auch ein Verhältnis von 1,2:1 gut.',
     mixSugarBlendHeader: 'Zuckermischung — Verhältnis Maltodextrin zu Fruktose',
     mixSugarAmountIzo: 'Wie viel Zucker (insgesamt) im Getränk sein soll',
     mixSugarAmountGel: 'Wie viel Zucker (insgesamt) im Gel sein soll',
@@ -1959,9 +1959,9 @@ export const STR: Record<Lang, StringTable> = {
       'Tippe jetzt hier und gib deine Strecke ein: Distanz und Geschwindigkeit fürs Radfahren oder Distanz und Pace fürs Laufen.',
     hintAutoplan: 'Erstelle deinen ersten Plan.',
     hintChart:
-      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist das Aufnahmelimit.\nKlick auf „?“ für mehr.',
+      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist die Aufnahmeobergrenze.\nKlick auf „?“ für mehr.',
     hintChartMobile:
-      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist das Aufnahmelimit.\nTipp auf „?“ für mehr.',
+      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist die Aufnahmeobergrenze.\nTipp auf „?“ für mehr.',
     hintClose: 'Tipps schließen',
     tabMix: 'Mix',
     editRoutePrefix: 'Strecke bearbeiten:',
@@ -2296,14 +2296,14 @@ export const STR: Record<Lang, StringTable> = {
     tDry: 'Buco più lungo',
     legFluid: 'Liquidi',
     legSweat: 'Sudore',
-    legCap: 'Soglia di assorbimento',
-    capNote: 'Soglia di assorbimento: ',
+    legCap: 'Limite di assorbimento',
+    capNote: 'Limite di assorbimento: ',
     capNote2:
-      " — è il massimo che il tuo intestino può assorbire in un'ora, qualunque cosa tu mangi; l'eccedenza non sparisce, resta ad aspettare nello stomaco. Sale se mescoli glucosio e fruttosio, perché vengono assorbiti da due vie separate (glucosio ca. 60 g/h, il fruttosio aggiunge ca. 30 g/h) — per questo è calcolata dal tuo rapporto maltodestrine:fruttosio (Jeukendrup, rassegne 2010–2014).",
+      " — è il massimo che il tuo intestino può assorbire in un'ora, qualunque cosa tu mangi; l'eccedenza non sparisce, resta ad aspettare nello stomaco. Sale se mescoli glucosio e fruttosio, perché vengono assorbiti da due vie separate (glucosio ca. 60 g/h, il fruttosio aggiunge ca. 30 g/h) — per questo è calcolato dal tuo rapporto maltodestrine:fruttosio (Jeukendrup, rassegne 2010–2014).",
     capNoteFluid:
-      "Soglia di assorbimento: ca. 900 ml/h — è più o meno la velocità con cui lo stomaco passa liquido all'intestino sotto sforzo (linea tratteggiata); nella pratica varia di qualche centinaio di ml a seconda di intensità e allenamento intestinale. Sopra questo ritmo la linea passa dal giallo all'arancione al rosso — un segnale di rischio crescente, non un limite netto. Nel totale di idratazione conta comunque solo ciò che lo stomaco ha fatto in tempo a smaltire prima della fine del percorso.",
+      "Limite di assorbimento: ca. 900 ml/h — è più o meno la velocità con cui lo stomaco passa liquido all'intestino sotto sforzo (linea tratteggiata); nella pratica varia di qualche centinaio di ml a seconda di intensità e allenamento intestinale. Sopra questo ritmo la linea passa dal giallo all'arancione al rosso — un segnale di rischio crescente, non un limite netto. Nel totale di idratazione conta comunque solo ciò che lo stomaco ha fatto in tempo a smaltire prima della fine del percorso.",
     tAbsorbed: 'Assorbito',
-    tCap: 'Soglia di assorbimento',
+    tCap: 'Limite di assorbimento',
     tGutPeak: 'Picco nello stomaco',
     timelineHint:
       'Solo visualizzazione — posizione, estensione e contenuto di ogni ricarica si impostano sul grafico sopra.',
@@ -2324,7 +2324,7 @@ export const STR: Record<Lang, StringTable> = {
     recipesHint: 'Grammi da misurare per ogni ricarica — per borraccia, flask o barattolo.',
     ratio: 'Maltodestrine : Fruttosio',
     mixRatioHint:
-      "Maltodestrine e fruttosio vengono assorbiti attraverso due vie intestinali separate — combinandoli il corpo assimila più carboidrati all'ora rispetto alla sola maltodestrina. Il rapporto predefinito è 2:1, ma lo zucchero comune (naturalmente circa 1:1 glucosio-fruttosio) o il miele (circa 0,8:1) danno un effetto simile — sono equivalenti naturali già pronti della stessa miscela. Con un intestino ben allenato funziona bene anche un rapporto 1,2:1.",
+      "Maltodestrine e fruttosio vengono assorbiti attraverso due vie intestinali separate — combinandoli il corpo assimila più carboidrati all'ora rispetto alla sola maltodestrina. Il preset ‘Izo’ ha un rapporto 2:1, ma lo zucchero comune (naturalmente circa 1:1 glucosio-fruttosio) o il miele (circa 0,8:1) danno un effetto simile — sono equivalenti naturali già pronti della stessa miscela. Con un intestino ben allenato funziona bene anche un rapporto 1,2:1.",
     mixSugarBlendHeader: 'Miscela di zuccheri — rapporto Maltodestrine su Fruttosio',
     mixSugarAmountIzo: 'Quanto zucchero (totale) deve avere la bevanda',
     mixSugarAmountGel: 'Quanto zucchero (totale) deve avere il gel',
@@ -2551,7 +2551,7 @@ export const STR: Record<Lang, StringTable> = {
     tabMix: 'Mix',
     editRoutePrefix: 'Modifica percorso:',
     narrationRate:
-      "Quanti carboidrati all'ora stai davvero assorbendo (linea) rispetto al fabbisogno (tratteggiata). Punteggiata è la soglia di assorbimento.",
+      "Quanti carboidrati all'ora stai davvero assorbendo (linea) rispetto al fabbisogno (tratteggiata). Punteggiata è il limite di assorbimento.",
     narrationFluid:
       "Quanto liquido bevi all'ora (linea) rispetto a quanto perdi con il sudore (tratteggiata).",
     narrationProfile:
@@ -2591,9 +2591,9 @@ export const STR: Record<Lang, StringTable> = {
     gearHintMobile:
       'Cosa hai sulla bici. Volume e contenuto ammesso decidono quanti carboidrati entrano in una ricarica.',
     mixHintMobile:
-      'Composizione di izo e gel. Cambiarla ricalcola i grammi per ricarica e la soglia di assorbimento.',
+      'Composizione di izo e gel. Cambiarla ricalcola i grammi per ricarica e il limite di assorbimento.',
     absCapNoteMobile:
-      'Con questo rapporto la soglia è {cap} g/h — la linea punteggiata sul grafico.',
+      'Con questo rapporto il limite è {cap} g/h — la linea punteggiata sul grafico.',
     gelPartsStepper: 'Porzioni di gel per ricarica',
     foodStepwise: 'nel tempo',
     fNeedsStop: 'alla sosta',
@@ -2909,7 +2909,7 @@ export const STR: Record<Lang, StringTable> = {
     recipesHint: 'Gramos que debes pesar para cada llenado — por bidón, flask o bote.',
     ratio: 'Maltodextrina : Fructosa',
     mixRatioHint:
-      'La maltodextrina y la fructosa se absorben por dos vías intestinales distintas — combinarlas permite a tu cuerpo asimilar más carbohidratos por hora que solo con maltodextrina. La proporción por defecto es 2:1, pero el azúcar común (de forma natural, aproximadamente 1:1 glucosa y fructosa) o la miel (aproximadamente 0,8:1) dan un efecto parecido — son equivalentes naturales y ya listos de la misma mezcla. Un intestino bien entrenado también puede funcionar bien con una mezcla 1,2:1.',
+      'La maltodextrina y la fructosa se absorben por dos vías intestinales distintas — combinarlas permite a tu cuerpo asimilar más carbohidratos por hora que solo con maltodextrina. El ajuste predefinido «Izo» tiene una proporción 2:1, pero el azúcar común (de forma natural, aproximadamente 1:1 glucosa y fructosa) o la miel (aproximadamente 0,8:1) dan un efecto parecido — son equivalentes naturales y ya listos de la misma mezcla. Un intestino bien entrenado también puede funcionar bien con una mezcla 1,2:1.',
     mixSugarBlendHeader: 'Mezcla de azúcares — proporción maltodextrina:fructosa',
     mixSugarAmountIzo: 'Cuánto azúcar (en total) debe llevar la bebida',
     mixSugarAmountGel: 'Cuánto azúcar (en total) debe llevar el gel',

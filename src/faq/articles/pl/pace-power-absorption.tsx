@@ -19,10 +19,11 @@ export default function PacePowerAbsorptionPl() {
         zależy głównie od zupełnie innego mechanizmu i nie zmienia się w ten sam sposób.
       </p>
       <p style={articleTextStyle}>
-        Ustawienie intensywności w Carb Fueling (niska, średnia, wysoka) zmienia właśnie
-        zapotrzebowanie: szacuje, ile węglowodanów na godzinę spalasz na danej trasie przy danym
-        tempie. To jednak tylko połowa sprawy. Druga połowa to osobny limit wchłaniania, wyznaczany
-        przez transportery cukru w ścianie jelita i opisany w artykule o tym,{' '}
+        Ustawienie intensywności w Carb Fueling (niska, średnia, wysoka) zmienia przede wszystkim
+        zapotrzebowanie: razem z dyscypliną i czasem jazdy decyduje, ile węglowodanów na godzinę
+        zaplanuje aplikacja. To jednak tylko połowa sprawy. Druga połowa to osobny limit
+        wchłaniania, wyznaczany przez transportery cukru w ścianie jelita i opisany w artykule o
+        tym,{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego nie wchłoniesz więcej niż ok. 90 g węglowodanów na godzinę
         </a>
@@ -65,8 +66,8 @@ export default function PacePowerAbsorptionPl() {
       <p style={articleTextStyle}>
         Carb Fueling pokazuje obie te wielkości obok siebie: ustawienie intensywności decyduje o
         zapotrzebowaniu na węglowodany, a proporcja miksu wyznacza limit tego, ile możesz wchłonąć.
-        Na takim zestawieniu od razu widać, kiedy plan wymaga od jelita więcej, niż ono zdoła
-        dostarczyć.
+        Przy wysokiej intensywności aplikacja dodatkowo obniża ten limit. Na takim zestawieniu od
+        razu widać, kiedy plan wymaga od jelita więcej, niż ono zdoła dostarczyć.
       </p>
       <p style={articleSourcesStyle}>
         Źródła:{' '}

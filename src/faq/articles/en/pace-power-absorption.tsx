@@ -19,10 +19,10 @@ export default function PacePowerAbsorptionEn() {
         separate system in your intestine, and it does not scale the same way.
       </p>
       <p style={articleTextStyle}>
-        Carb Fueling's intensity setting (low, mid, high) changes the demand side of the equation:
-        it estimates how many carbs a given route burns per hour based on how hard you're riding.
-        But that number is only half the picture. The other half is your gut's absorption limit — a
-        separate limit set by the transport proteins in your intestinal wall, explained in{' '}
+        Carb Fueling's intensity setting (low, mid, high) mainly changes the demand side of the
+        equation: together with your sport and ride time, it sets how many carbs per hour the app
+        plans for. But that number is only half the picture. The other half is your gut's absorption
+        limit — a separate limit set by the transport proteins in your intestinal wall, explained in{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           why you can't absorb more than about 90g of carbs per hour
         </a>
@@ -63,8 +63,8 @@ export default function PacePowerAbsorptionEn() {
       <p style={articleTextStyle}>
         Carb Fueling keeps these two things visible side by side: the intensity setting drives how
         many carbs your ride demands, and your mix ratio sets the ceiling for how many you can
-        absorb. Seeing both together makes it obvious when a plan is asking more of your gut than it
-        can deliver.
+        absorb. At high intensity the app also lowers that ceiling. Seeing both together makes it
+        obvious when a plan is asking more of your gut than it can deliver.
       </p>
       <p style={articleSourcesStyle}>
         Sources:{' '}

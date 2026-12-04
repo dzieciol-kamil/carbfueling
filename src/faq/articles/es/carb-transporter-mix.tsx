@@ -54,8 +54,8 @@ export default function CarbTransporterMixEs() {
       <p style={articleTextStyle}>
         La proporción importa. Con demasiada fructosa desaprovechas la capacidad de la puerta de la
         glucosa; con demasiado poca, la de la fructosa. Una proporción 2:1 de glucosa y fructosa en
-        peso es un buen punto de partida para la mayoría de los ciclistas — es la mezcla «Izo» por
-        defecto de Carb Fueling.
+        peso es un buen punto de partida para la mayoría de los ciclistas — en Carb Fueling es el
+        ajuste predefinido «Izo».
       </p>
       <p style={articleTextStyle}>
         Carb Fueling calcula tu techo personal a partir de la proporción de mezcla que elijas, y lo

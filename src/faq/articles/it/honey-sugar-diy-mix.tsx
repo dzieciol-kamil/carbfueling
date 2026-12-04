@@ -15,8 +15,8 @@ export default function HoneySugarDiyMixIt() {
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           perché non puoi assorbire più di ~90 g di carboidrati all'ora
         </a>
-        : il tuo intestino ha due porte separate per lo zucchero, e usarle entrambe insieme alza la
-        tua soglia di assorbimento.
+        : il tuo intestino ha due porte separate per lo zucchero, e usarle entrambe insieme alza il
+        tuo limite di assorbimento.
       </p>
       <p style={articleTextStyle}>
         Lo zucchero da tavola è una molecola chiamata saccarosio, fatta da un'unità di glucosio e
