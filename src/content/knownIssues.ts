@@ -25,7 +25,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/de/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/de/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '1 paragraph over the limit, 3 pause dashes' },
   { file: 'src/faq/articles/de/what-the-chart-shows.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/articles/en/bottle-refill-planning.tsx', check: 'dashes', note: '3 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/en/bottle-vs-gel.tsx', check: 'dashes', note: '6 paragraphs over the limit, 7 pause dashes' },
   { file: 'src/faq/articles/en/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '5 paragraphs over the limit, 8 pause dashes' },
   { file: 'src/faq/articles/en/diy-flavor-additives.tsx', check: 'dashes', note: '4 paragraphs over the limit, 5 pause dashes' },
