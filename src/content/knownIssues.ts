@@ -14,7 +14,6 @@ export interface KnownIssue {
 // prettier-ignore
 export const KNOWN_ISSUES: KnownIssue[] = [
   // dashes
-  { file: 'src/faq/articles/de/bottle-vs-gel.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/de/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/de/diy-flavor-additives.tsx', check: 'dashes', note: '2 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/de/fueling-100km-vs-300km.tsx', check: 'dashes', note: '3 paragraphs over the limit, 8 pause dashes' },
@@ -25,7 +24,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/de/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/de/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '1 paragraph over the limit, 3 pause dashes' },
   { file: 'src/faq/articles/de/what-the-chart-shows.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/articles/en/bottle-vs-gel.tsx', check: 'dashes', note: '6 paragraphs over the limit, 7 pause dashes' },
   { file: 'src/faq/articles/en/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '5 paragraphs over the limit, 8 pause dashes' },
   { file: 'src/faq/articles/en/diy-flavor-additives.tsx', check: 'dashes', note: '4 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/en/fueling-100km-vs-300km.tsx', check: 'dashes', note: '6 paragraphs over the limit, 11 pause dashes' },
@@ -37,7 +35,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/en/running-vs-cycling-carbs.tsx', check: 'dashes', note: '5 paragraphs over the limit, 7 pause dashes' },
   { file: 'src/faq/articles/en/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/en/what-the-chart-shows.tsx', check: 'dashes', note: '4 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/articles/es/bottle-vs-gel.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/es/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/es/diy-flavor-additives.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/es/fueling-100km-vs-300km.tsx', check: 'dashes', note: '3 paragraphs over the limit, 8 pause dashes' },
@@ -47,7 +44,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/es/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/es/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '2 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/es/what-the-chart-shows.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/it/bottle-vs-gel.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/it/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/it/diy-flavor-additives.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/it/fueling-100km-vs-300km.tsx', check: 'dashes', note: '3 paragraphs over the limit, 8 pause dashes' },
@@ -57,7 +53,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/it/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/it/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '2 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/it/what-the-chart-shows.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/pl/bottle-vs-gel.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/pl/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/pl/diy-flavor-additives.tsx', check: 'dashes', note: '2 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/pl/fueling-100km-vs-300km.tsx', check: 'dashes', note: '3 paragraphs over the limit, 8 pause dashes' },
