@@ -13,14 +13,14 @@ export default function BottleRefillPlanningEs() {
       <h1 style={articleH1Style}>Cómo planificar las recargas de bidones en una salida larga</h1>
       <p style={articleTextStyle}>
         En cuanto una salida dura más de lo que dan de sí un par de bidones de mezcla, ya no puedes
-        llevar en los bidones toda la reserva de carbohidratos desde la salida. Necesitas puntos de
-        recarga — y un plan de qué va en cada bidón cuando llegues a ellos.
+        llevar en los bidones toda la reserva de carbohidratos desde el principio. Necesitas puntos
+        de recarga y un plan de qué va en cada bidón cuando llegues a ellos.
       </p>
       <p style={articleTextStyle}>
         Empieza por tu necesidad total de carbohidratos y de líquido para toda la distancia (Carb
-        Fueling calcula ambas a partir de tu ruta y de las condiciones). Compárala con lo que caben
+        Fueling calcula ambas a partir de tu ruta y de las condiciones). Compárala con lo que cabe
         realmente en tus bidones y flasks. Todo lo que falte tiene que salir de algún punto del
-        camino — una tienda, un avituallamiento, una fuente.
+        camino: una tienda, un avituallamiento o una fuente.
       </p>
       <img
         src={assetHref('/faq/bottle-refill-planning/shop-stops.png')}
@@ -31,13 +31,13 @@ export default function BottleRefillPlanningEs() {
         Puedes colocar una «parada en tienda» en cada punto de recarga de tu ruta. Después puedes
         situar a mano las recargas de los bidones en esas paradas o usar el botón «Sugerir un plan»,
         que puede planificarlas ahí. Para cada llenado, Carb Fueling muestra, también en la versión
-        impresa, cuántos gramos de polvo (tu mezcla de carbohidratos) pesar y cuánta agua añadir, y
-        puedes marcar los productos (geles, plátanos) que comprarás por el camino como «en una
+        impresa, cuántos gramos de polvo (tu mezcla de carbohidratos) pesar y cuánta agua añadir.
+        Los productos (geles, plátanos) que comprarás por el camino puedes marcarlos como «en una
         parada».
       </p>
       <p style={articleTextStyle}>
-        Pon las paradas antes de que el hueco sea demasiado grande, no después: recargar con un
-        15-20 % de reserva es un plan; recargar al 0 % es una crisis.
+        Pon las paradas antes de que el hueco sea demasiado grande, no después. Recargar con un
+        15-20 % de reserva entra en el plan; hacerlo al 0 % es una crisis.
       </p>
       <p>
         <a href={appHref('es')} style={articleLinkStyle}>

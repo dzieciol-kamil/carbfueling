@@ -24,25 +24,24 @@ export default function BottleRefillPlanningDe() {
       </p>
       <img
         src={assetHref('/faq/bottle-refill-planning/shop-stops.png')}
-        alt="Zeitachse einer Route in Carb Fueling mit Verpflegungspunkten zwischen den Flaschen-Nachfüllungen."
+        alt="Zeitachse einer Route in Carb Fueling mit Stopps zwischen den Nachfüllungen der Flaschen."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        An jedem Ort, an dem du planst nachzufüllen, kannst du einen Verpflegungspunkt (Stop/Laden)
-        hinzufügen. Danach kannst du die Nachfüllungen deiner Flaschen selbst an diese Punkte legen
-        oder den Knopf „Plan vorschlagen“ nutzen, der sie dort einplanen kann. Für jede Füllung
-        zeigt Carb Fueling, auch auf dem Ausdruck, wie viel Gramm Pulver (deinen Kohlenhydratmix) du
-        abmessen und wie viel Wasser du einfüllen musst, und Produkte (Gele, Bananen), die du
-        unterwegs kaufst, kannst du als „am Stopp“ markieren.
+        Überall, wo du das Nachfüllen planst, kannst du einen Stopp (z. B. einen Laden) hinzufügen.
+        Danach kannst du die Nachfüllungen deiner Flaschen selbst an diese Stopps legen oder den
+        Knopf „Plan vorschlagen“ nutzen, der sie dort einplanen kann. Für jede Füllung zeigt Carb
+        Fueling, auch auf dem Ausdruck, wie viel Gramm Pulver (deinen Kohlenhydratmix) du abmessen
+        und wie viel Wasser du einfüllen musst. Produkte (Gele, Bananen), die du unterwegs kaufst,
+        kannst du als „am Stopp“ markieren.
       </p>
       <p style={articleTextStyle}>
-        Füge Punkte hinzu, bevor die Lücke zu groß wird, nicht wenn es schon zu spät ist. Denk
-        daran: Nachfüllen bei 15-20 % Restvorrat ist ein Plan, Nachfüllen bei null Prozent ist eine
-        Krise.
+        Füge Stopps hinzu, bevor die Lücke zu groß wird, nicht wenn es schon zu spät ist. Nachfüllen
+        bei 15-20 % Restvorrat gehört zum Plan, bei null Prozent bedeutet es eine Krise.
       </p>
       <p>
         <a href={appHref('de')} style={articleLinkStyle}>
-          Füge Verpflegungspunkte zu deiner Route hinzu →
+          Füge Stopps zu deiner Route hinzu →
         </a>
       </p>
     </FaqLayout>
