@@ -15,34 +15,34 @@ export default function PacePowerAbsorptionDe() {
       </h1>
       <p style={articleTextStyle}>
         Man verwechselt leicht zwei verschiedene Dinge: wie viele Kohlenhydrate deine Anstrengung
-        verbrennt und wie viele Kohlenhydrate dein Darm aufnehmen kann. Das ist nicht dasselbe, und
-        diese beiden Werte steigen nicht gemeinsam. Der Bedarf — wie viele Kohlenhydrate pro Stunde
-        dein Körper braucht — steigt direkt proportional zur Fahrintensität. Die Aufnahme — wie
-        viele Kohlenhydrate pro Stunde dein Darm tatsächlich verarbeitet — hängt hauptsächlich von
-        einem ganz anderen Mechanismus ab und skaliert nicht auf die gleiche Weise.
+        verbrennt und wie viele der Darm aufnehmen kann. Das ist nicht dasselbe, und diese beiden
+        Werte steigen nicht gemeinsam. Der Bedarf, also wie viele Kohlenhydrate pro Stunde der
+        Körper braucht, steigt direkt proportional zur Fahrintensität. Die Aufnahme (wie viele
+        Kohlenhydrate pro Stunde der Darm verarbeitet) hängt hauptsächlich von einem ganz anderen
+        Mechanismus ab und verändert sich nicht auf die gleiche Weise.
       </p>
       <p style={articleTextStyle}>
-        Die Intensitätseinstellung in Carb Fueling (niedrig, mittel, hoch) verändert vor allem die
-        Bedarfsseite — zusammen mit Sportart und Fahrzeit bestimmt sie, wie viele Kohlenhydrate pro
+        Die Intensitätseinstellung in Carb Fueling (Niedrig, Mittel, Hoch) verändert vor allem die
+        Bedarfsseite. Zusammen mit Sportart und Fahrzeit bestimmt sie, wie viele Kohlenhydrate pro
         Stunde die App einplant. Das ist aber nur die halbe Wahrheit. Die andere Hälfte ist die
-        Aufnahmeobergrenze deines Darms — ein eigenständiges Limit, das von den Zuckertransportern
-        in der Darmwand bestimmt wird, beschrieben im Artikel darüber,{' '}
+        Aufnahmeobergrenze deines Darms, eine eigenständige Grenze, die von den Zuckertransportern
+        in der Darmwand vorgegeben wird (beschrieben im Artikel darüber,{' '}
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           warum du nicht mehr als ca. 90 g Kohlenhydrate pro Stunde aufnehmen kannst
         </a>
-        .
+        ).
       </p>
       <p style={articleTextStyle}>
-        Und hier kommt die Überraschung: In der Praxis bleibt diese Aufnahmeobergrenze über den
-        größten Teil des Intensitätsbereichs, in dem du tatsächlich fährst, ungefähr konstant. Egal
-        ob du locker rollst oder ein solides Tempo fährst — dein Darm lässt weiterhin ca. 60 g/h aus
-        einer einzelnen Kohlenhydratquelle durch, oder bis zu ca. 90 g/h bei einer guten
-        Glukose-Fruktose-Mischung. Härteres Fahren erhöht deinen Bedarf. Es erhöht nicht
-        automatisch, wie viel du aufnehmen kannst.
+        Überraschenderweise bleibt diese Aufnahmeobergrenze in der Praxis über den größten Teil des
+        Intensitätsbereichs, in dem du fährst, ungefähr konstant. Egal, ob du locker rollst oder ein
+        solides Tempo fährst, dein Darm lässt weiterhin ca. 60 g/h aus einer einzelnen
+        Kohlenhydratquelle durch, oder bis zu ca. 90 g/h bei einer guten Glukose-Fruktose-Mischung.
+        Härteres Fahren erhöht deinen Bedarf, aber nicht automatisch die Menge, die du aufnehmen
+        kannst.
       </p>
       <p style={articleTextStyle}>
         Das ändert sich erst am äußersten Rand der Belastungsskala. Oberhalb von etwa 80-90% der
-        maximalen Anstrengung — harte Sprints oder ein Rennen an der Schwelle oder darüber — leitet
+        maximalen Anstrengung (harte Sprints oder ein Rennen an der Schwelle oder darüber) leitet
         der Körper Blut vom Darm weg, hin zu den arbeitenden Muskeln und der Haut. Weniger Blut im
         Darm bedeutet langsamere Magenentleerung und langsamere Aufnahme. Bei wirklich maximaler
         Anstrengung kann deine Obergrenze genau dann sinken, wenn der Bedarf am höchsten ist. Diese
@@ -50,29 +50,29 @@ export default function PacePowerAbsorptionDe() {
         Magenproblemen enden.
       </p>
       <p style={articleTextStyle}>
-        Die meisten Ausdauerfahrten — locker, moderat bis stark intensiv, über mehrere Stunden —
+        Die meisten Ausdauerfahrten (locker, moderat bis stark intensiv, über mehrere Stunden)
         erreichen diese extreme Zone nie. Deshalb kannst du bei ihnen gefahrlos davon ausgehen, dass
-        deine trainierte Aufnahmeobergrenze über die gesamte Strecke hält. Die eigentlichen
-        Schwierigkeiten beginnen bei einem Rennen mit sehr hoher, lange gehaltener Intensität — und
-        dabei geht es nicht nur um den höheren Bedarf. Deine Fähigkeit, Kohlenhydrate aufzunehmen,
-        kann dann genau im ungünstigsten Moment schrumpfen.
+        deine trainierte Aufnahmeobergrenze über die gesamte Strecke bestehen bleibt. Die
+        eigentlichen Schwierigkeiten beginnen bei einem Rennen mit sehr hoher, lange gehaltener
+        Intensität, und das nicht nur wegen des höheren Bedarfs. Deine Fähigkeit, Kohlenhydrate
+        aufzunehmen, kann dann im denkbar ungünstigsten Moment schrumpfen.
       </p>
       <p style={articleTextStyle}>
         Das ist einer der Gründe, warum{' '}
         <a href={faqHref('de', 'gut-training-carb-tolerance')} style={articleLinkStyle}>
           Darmtraining
         </a>{' '}
-        auch Einheiten bei renn-naher Intensität enthalten sollte, nicht nur lockere Ausfahrten. Wie
-        gut du Kohlenhydrate bei lockerem Tempo verträgst, sagt wenig darüber aus, wie du sie in
-        einem harten Rennen verträgst. Die Wahrheit zeigt erst ein Test bei der Intensität, mit der
-        du tatsächlich an den Start gehst.
+        auch Einheiten bei wettkampfnaher Intensität enthalten sollte, nicht nur lockere Ausfahrten.
+        Wie gut du Kohlenhydrate bei lockerem Tempo verträgst, sagt wenig darüber aus, wie du sie in
+        einem harten Rennen verträgst. Das zeigt erst ein Test bei der Intensität, die du im Rennen
+        fährst.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling zeigt beide Größen nebeneinander: Die Intensitätseinstellung bestimmt den
-        Kohlenhydratbedarf, und das Mischungsverhältnis legt die Obergrenze fest, wie viel du
-        aufnehmen kannst. Bei hoher Intensität senkt die App diese Obergrenze zusätzlich. Wenn du
-        beide zusammen siehst, erkennst du sofort, wann ein Plan mehr von deinem Darm verlangt, als
-        er liefern kann.
+        Kohlenhydratbedarf, und das Mischungsverhältnis legt die Aufnahmeobergrenze fest, also wie
+        viel du aufnehmen kannst. Bei hoher Intensität senkt die App diese Obergrenze zusätzlich.
+        Wenn du beide zusammen siehst, erkennst du sofort, wann ein Plan mehr von deinem Darm
+        verlangt, als der Darm liefern kann.
       </p>
       <p style={articleSourcesStyle}>
         Quellen:{' '}
@@ -88,7 +88,7 @@ export default function PacePowerAbsorptionDe() {
       </p>
       <p>
         <a href={appHref('de')} style={articleLinkStyle}>
-          Sieh dir Bedarf und Obergrenze gemeinsam an →
+          Sieh dir Bedarf und Aufnahmeobergrenze gemeinsam an →
         </a>
       </p>
     </FaqLayout>
