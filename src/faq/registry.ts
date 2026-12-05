@@ -263,7 +263,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     slug: 'honey-sugar-diy-mix',
     datePublished: '2026-08-08',
     en: {
-      title: 'Honey or table sugar instead of a store-bought mix — does it work as well?',
+      title: 'Honey or table sugar instead of a store-bought mix: does it work as well?',
       description:
         'The science behind DIY carb mixes, and how they compare to commercial isotonic powders.',
     },
@@ -273,18 +273,18 @@ export const ARTICLES: FaqArticleMeta[] = [
         'Na czym naukowo opierają się domowe miksy węglowodanowe i jak wypadają w porównaniu z gotowymi proszkami izotonicznymi.',
     },
     de: {
-      title: 'Honig oder Haushaltszucker statt fertigem Pulver — funktioniert das genauso gut?',
+      title: 'Honig oder Haushaltszucker statt fertigem Pulver: Funktioniert das genauso gut?',
       description:
         'Warum eine Glukose-Fruktose-Mischung aus Honig oder Zucker fast identisch wirkt wie ein Fertigprodukt.',
     },
     it: {
       title:
-        'Miele o zucchero da tavola al posto di una miscela pronta — funziona altrettanto bene?',
+        'Miele o zucchero da tavola al posto di una miscela pronta: funziona altrettanto bene?',
       description:
         'La scienza dietro le miscele di carboidrati fatte in casa, a confronto con le polveri isotoniche commerciali.',
     },
     es: {
-      title: 'Miel o azúcar común en lugar de un preparado comercial — ¿funciona igual de bien?',
+      title: 'Miel o azúcar común en lugar de un preparado comercial: ¿funciona igual de bien?',
       description:
         'La ciencia detrás de las mezclas caseras de carbohidratos, comparadas con los polvos isotónicos comerciales.',
     },
@@ -350,7 +350,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Does your pace or power affect how much you can absorb?',
       description:
-        "Demand and absorption capacity aren't the same thing — until intensity gets extreme.",
+        "Demand and absorption capacity aren't the same thing, until intensity gets extreme.",
     },
     pl: {
       title: 'Czy tempo lub moc wpływają na to, ile możesz wchłonąć?',
@@ -370,7 +370,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     es: {
       title: '¿Influyen tu ritmo o tus vatios en cuánto puedes absorber?',
       description:
-        'La demanda y la capacidad de absorción no son lo mismo — hasta que la intensidad se vuelve extrema.',
+        'La demanda y la capacidad de absorción no son lo mismo, hasta que la intensidad se vuelve extrema.',
     },
   },
   {
