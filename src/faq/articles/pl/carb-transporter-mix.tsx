@@ -21,29 +21,29 @@ export default function CarbTransporterMixPl() {
         prędkości.
       </p>
       <p style={articleTextStyle}>
-        Transporter SGLT1 przepuszcza maksymalnie ok. 60 g glukozy na godzinę — niezależnie od tego,
-        ile jej wypijesz. To aktywny mechanizm sprzężony z sodem, który po prostu wysyca się przy
-        tym tempie. Jeśli pijesz samą maltodekstrynę albo żele czysto glukozowe, 60 g/h to Twój
-        twardy sufit. Nadmiar zalega w żołądku i kończy się wzdęciami albo skurczami.
+        Transporter SGLT1 przepuszcza maksymalnie ok. 60 g glukozy na godzinę, nawet jeśli wypijesz
+        jej więcej. To aktywny mechanizm sprzężony z sodem, który wysyca się przy tym tempie. Jeśli
+        pijesz samą maltodekstrynę albo żele czysto glukozowe, 60 g/h to Twój twardy sufit. Nadmiar
+        zalega w żołądku i kończy się wzdęciami albo skurczami.
       </p>
       <p style={articleTextStyle}>
-        Fruktoza korzysta z transportera GLUT5, osobny kanał, który wysyca się przy ok. 30 g na
+        Fruktoza korzysta z transportera GLUT5, osobnego kanału, który wysyca się przy ok. 30 g na
         godzinę (zobacz{' '}
         <a href={faqHref('pl', 'gut-training-carb-tolerance')} style={articleLinkStyle}>
           jak wytrenować jelito, żeby zwiększyć tolerancję na węglowodany
         </a>
-        ). Dodając fruktozę do miksu, otwierasz obie bramki naraz — dlatego mieszanki
+        ). Dodając fruktozę do miksu, otwierasz oba kanały naraz — dlatego mieszanki
         glukozowo-fruktozowe podnoszą realny sufit do ok. 90 g na godzinę.
       </p>
       <p style={articleTextStyle}>
-        To nie tylko teoria — zostało to bezpośrednio zmierzone. Fizjolodzy sportu badają to w
-        testach z podwójnym znacznikiem izotopowym, śledząc, jak szybko spożyty cukier faktycznie
-        trafia do spalania (utlenianie węglowodanów egzogennych). Badania nad łączonym podawaniem
-        glukozy i fruktozy (Jeukendrup, 2010) pokazały, że łączenie źródeł węglowodanów
-        korzystających z różnych transporterów — określane przez niego jako „wielokrotnie
-        transportowalne węglowodany” — pozwala utleniać cukry o około połowę szybciej niż sama
-        glukoza — dokładnie tak, jak różnica między ok. 60 g/h a ok. 90 g/h opisana wyżej (w
-        badaniach laboratoryjnych mierzono nawet ok. 105 g/h).
+        Tę teorię potwierdzają bezpośrednie pomiary. Fizjolodzy sportu badają to w testach z
+        podwójnym znacznikiem izotopowym, śledząc, jak szybko spożyty cukier faktycznie trafia do
+        spalania (utlenianie węglowodanów egzogennych). Badania nad łączonym podawaniem glukozy i
+        fruktozy (Jeukendrup, 2010) pokazały, że łączenie źródeł węglowodanów korzystających z
+        różnych transporterów, określane przez niego jako „wielokrotnie transportowalne
+        węglowodany”, pozwala utleniać cukry o około połowę szybciej niż sama glukoza. Odpowiada to
+        dokładnie różnicy między ok. 60 g/h a ok. 90 g/h opisanej wyżej (w badaniach laboratoryjnych
+        mierzono nawet ok. 105 g/h).
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}
@@ -51,9 +51,10 @@ export default function CarbTransporterMixPl() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Proporcja ma znaczenie. Za dużo fruktozy i marnujesz zapas kanału od glukozy; za mało i
-        marnujesz zapas kanału od fruktozy. Proporcja 2:1 (glukoza do fruktozy wagowo) to dobry
-        punkt startowy dla większości rowerzystów — w Carb Fueling to preset oznaczony jako „Izo”.
+        Ważna jest też proporcja: przy nadmiarze fruktozy marnujesz zapas kanału od glukozy, a przy
+        jej niedoborze zapas kanału od fruktozy. Dobrym punktem wyjścia dla większości rowerzystów
+        jest proporcja 2:1 (glukoza do fruktozy wagowo) — w Carb Fueling to preset oznaczony jako
+        „Izo”.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling liczy Twój indywidualny sufit na podstawie ustawionej proporcji i pokazuje go
