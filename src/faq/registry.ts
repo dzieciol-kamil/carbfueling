@@ -40,7 +40,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     slug: 'bonk-crisis',
     datePublished: '2026-08-08',
     en: {
-      title: 'What actually happens when you bonk — and how to see it coming',
+      title: 'What actually happens when you bonk, and how to see it coming',
       description: 'The gap between carbs burned and carbs delivered, and how to watch it.',
     },
     pl: {
