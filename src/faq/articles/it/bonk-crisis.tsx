@@ -19,16 +19,16 @@ export default function BonkCrisisIt() {
         assumendo.
       </p>
       <p style={articleTextStyle}>
-        I tuoi muscoli bruciano carboidrati a un ritmo dettato dallo sforzo: ritmo più duro, consumo
-        più veloce. Il tuo intestino può fornire carboidrati solo al proprio ritmo, vincolato dal
-        limite di assorbimento (vedi{' '}
+        I muscoli bruciano carboidrati a un ritmo dettato dallo sforzo: più spingi, più velocemente
+        li bruciano. L'intestino può fornirli solo al proprio ritmo, vincolato dal limite di
+        assorbimento (vedi{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           perché non puoi assorbire più di ~90 g/h
         </a>
-        ). Se il ritmo di consumo resta sopra quello di rifornimento abbastanza a lungo, le tue
-        riserve di glicogeno — la scorta di carboidrati in muscoli e fegato — si esauriscono. Una
-        volta che quella riserva è quasi vuota, il corpo non riesce più a mantenere la potenza: il
-        ritmo crolla in fretta, insieme a concentrazione e coordinazione. Questa è la crisi di fame.
+        ). Se il ritmo di consumo resta sopra quello di rifornimento abbastanza a lungo, le riserve
+        di glicogeno (la scorta di carboidrati in muscoli e fegato) si esauriscono. Quando quella
+        riserva è quasi vuota, arriva la crisi di fame: il corpo non riesce più a mantenere la
+        potenza e il ritmo crolla in fretta, insieme a concentrazione e coordinazione.
       </p>
       <img
         src={assetHref('/faq/bonk-crisis/supply-demand-gap.png')}
@@ -38,12 +38,12 @@ export default function BonkCrisisIt() {
       <p style={articleTextStyle}>
         Il segnale d'allarme è visibile prima che accada: un divario crescente tra le linee
         «Fabbisogno» e «Assorbito» su una linea temporale. Carb Fueling traccia entrambe mentre
-        costruisci un percorso, così puoi vedere il divario aprirsi e reagire — apporti anticipati,
-        un mix più concentrato o un ritmo leggermente più facile — prima che diventi una crisi.
+        costruisci un percorso, così puoi vedere il divario aprirsi e reagire prima che diventi una
+        crisi: apporti anticipati, un mix più concentrato o un ritmo leggermente più lento.
       </p>
       <p>
         <a href={appHref('it')} style={articleLinkStyle}>
-          Traccia il tuo apporto contro il fabbisogno →
+          Traccia il tuo apporto a confronto con il fabbisogno →
         </a>
       </p>
     </FaqLayout>
