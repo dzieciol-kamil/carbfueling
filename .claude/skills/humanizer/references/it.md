@@ -97,7 +97,8 @@ _range_ 1, _in input_ 1, _stressor_ 1, _«resetta»_ 1.
 - `fueling-100km-vs-300km.tsx:22` «vicino alla cima del proprio range allenato» → «vicino al limite alto
   del proprio intervallo allenato».
 - `heat-carb-plan.tsx:66-67` «Carb Fueling prende in input la temperatura del percorso» → «Carb Fueling
-  usa la temperatura del percorso».
+  usa come dato di input la temperatura del percorso» (keep "input": the rider enters it; plain «usa»
+  reads as if the app found the temperature itself; stage-8 review).
 - `running-vs-cycling-carbs.tsx:66` «lo stressor meccanico è semplicemente assente» → «lo stress meccanico
   è semplicemente assente».
 - `bottle-vs-gel.tsx:41` «perché «resetta» il gusto dolce in bocca» → «perché neutralizza il gusto dolce

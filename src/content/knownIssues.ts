@@ -20,7 +20,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/de/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/de/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '1 paragraph over the limit, 3 pause dashes' },
   { file: 'src/faq/articles/de/what-the-chart-shows.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/articles/en/heat-carb-plan.tsx', check: 'dashes', note: '3 paragraphs over the limit, 3 pause dashes' },
   { file: 'src/faq/articles/en/hydration-water-per-hour.tsx', check: 'dashes', note: '7 paragraphs over the limit, 7 pause dashes' },
   { file: 'src/faq/articles/en/malto-fructose-blend.tsx', check: 'dashes', note: '3 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/en/rice-cake-bars.tsx', check: 'dashes', note: '5 paragraphs over the limit, 6 pause dashes' },
