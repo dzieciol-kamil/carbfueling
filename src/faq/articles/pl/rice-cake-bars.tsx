@@ -28,10 +28,10 @@ export default function RiceCakeBarsPl() {
       <p style={articleTextStyle}>
         Ryż płuczesz dwukrotnie i gotujesz w ok. 2,5-krotnej ilości wody przez 20 minut, potem
         dodajesz stałą część mleczka kokosowego, daktyle, cukier i sól. Masę formujesz na papierze
-        do pieczenia w równy, prostokątny blok — pomagając sobie deskami do krojenia po bokach, żeby
-        krawędzie wyszły proste (możesz też użyć woreczka strunowego, który przygnieciesz deską,
-        żeby zrobić płaski placek wypełniający cały woreczek) — i odstawiasz do lodówki albo
-        zamrażarki na kilka godzin, aż stężeje. Potem kroisz na 8 równych kawałków i zawijasz
+        do pieczenia w równy, prostokątny blok, pomagając sobie deskami do krojenia po bokach, żeby
+        krawędzie wyszły proste (możesz też użyć woreczka strunowego i przygnieść go deską, tak by
+        powstał płaski placek wypełniający cały woreczek). Całość odstawiasz do lodówki albo
+        zamrażarki na kilka godzin, aż stężeje, a potem kroisz na 8 równych kawałków i zawijasz
         pojedynczo. W lodówce wytrzyma do 3 dni, w zamrażarce praktycznie bez ograniczeń.
       </p>
       <p style={articleTextStyle}>
@@ -51,11 +51,11 @@ export default function RiceCakeBarsPl() {
         energii.
       </p>
       <p style={articleTextStyle}>
-        Jedno zastrzeżenie: ten konkretny przepis wciąż jest słodki — daktyle i cukier robią swoje.
-        Jeśli Twój problem to dokładnie zmęczenie słodyczą, a nie tylko konsystencją żelu, warto
-        ograniczyć cukier albo zamienić daktyle na coś mniej słodkiego. Sens rice cake'a jako
-        przełamania monotonii działa najlepiej, gdy smak realnie kontrastuje z tym, co masz w
-        bidonie (niektórzy dodają dobrze wysmażony i posiekany bekon).
+        Ten konkretny przepis wciąż jest jednak słodki — daktyle i cukier robią swoje. Jeśli Twój
+        problem to dokładnie zmęczenie słodyczą, a nie tylko konsystencją żelu, warto ograniczyć
+        cukier albo zamienić daktyle na coś mniej słodkiego. Rice cake najlepiej przełamuje
+        monotonię wtedy, gdy jego smak realnie kontrastuje z tym, co masz w bidonie (niektórzy
+        dodają dobrze wysmażony i posiekany bekon).
       </p>
       <p>
         <a href={appHref('pl')} style={articleLinkStyle}>

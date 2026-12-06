@@ -469,7 +469,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Homemade rice cakes: a real-food recipe for when gels get old',
       description:
-        'A simple rice, coconut, and date bar — the carb count per piece, and why real food beats another gel late in a long ride.',
+        'A simple rice, coconut, and date bar: the carb count per piece, and why real food beats another gel late in a long ride.',
     },
     pl: {
       title: 'Domowy rice cake: przepis na paliwo, gdy żele już nie wchodzą',

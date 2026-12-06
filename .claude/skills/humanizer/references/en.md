@@ -71,8 +71,8 @@ _real_ adds nothing (PL-C4 is the same tell in the source).
 
 - `bottle-refill-planning.tsx:37-38` "refilling at 15-20% supply left is a plan" → "refilling with
   15-20% of your supply left" (the rest of the sentence is EN-A3).
-- `rice-cake-bars.tsx:60` "Add rice cake to your plan →" → "Add rice cakes to your plan →" (the `→`
-  stays).
+- `rice-cake-bars.tsx:60` "Add rice cake to your plan →" → "Add a rice cake to your plan →" (singular:
+  the app's product is one "Rice cake"; the `→` stays).
 - UI labels written as headlines without an article stay: `strings.ts:1207` "Above requirement" (label
   style).
 
