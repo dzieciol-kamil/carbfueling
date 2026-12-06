@@ -14,12 +14,10 @@ export interface KnownIssue {
 // prettier-ignore
 export const KNOWN_ISSUES: KnownIssue[] = [
   // dashes
-  { file: 'src/faq/articles/de/hydration-water-per-hour.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/de/rice-cake-bars.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/de/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/de/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '1 paragraph over the limit, 3 pause dashes' },
   { file: 'src/faq/articles/de/what-the-chart-shows.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/articles/en/hydration-water-per-hour.tsx', check: 'dashes', note: '7 paragraphs over the limit, 7 pause dashes' },
   { file: 'src/faq/articles/en/rice-cake-bars.tsx', check: 'dashes', note: '5 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/en/running-vs-cycling-carbs.tsx', check: 'dashes', note: '5 paragraphs over the limit, 7 pause dashes' },
   { file: 'src/faq/articles/en/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
@@ -32,12 +30,10 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/it/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/it/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '2 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/it/what-the-chart-shows.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/pl/hydration-water-per-hour.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/pl/rice-cake-bars.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/pl/running-vs-cycling-carbs.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/pl/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '2 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/pl/what-the-chart-shows.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/registry.ts#hydration-water-per-hour.en', check: 'dashes', note: '1 paragraph over the limit, 1 pause dashes' },
   { file: 'src/faq/registry.ts#malto-fructose-blend.en', check: 'dashes', note: '1 paragraph over the limit, 1 pause dashes' },
   { file: 'src/faq/registry.ts#rice-cake-bars.en', check: 'dashes', note: '1 paragraph over the limit, 1 pause dashes' },
   { file: 'src/faq/registry.ts#running-vs-cycling-carbs.en', check: 'dashes', note: '1 paragraph over the limit, 1 pause dashes' },

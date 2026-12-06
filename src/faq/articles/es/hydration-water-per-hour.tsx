@@ -28,19 +28,19 @@ export default function HydrationWaterPerHourEs() {
       </p>
       <p style={articleTextStyle}>
         La temperatura y la humedad hacen subir la tasa de sudoración de forma independiente, y cada
-        una a su manera. Más temperatura hace simplemente que tu cuerpo produzca más sudor para
-        mantenerse fresco. La humedad hace que ese sudor sirva de menos: la refrigeración depende de
+        una a su manera. Una temperatura más alta simplemente hace que el cuerpo produzca más sudor
+        para refrescarse. La humedad hace que ese sudor sirva de menos: la refrigeración depende de
         que el sudor se evapore de la piel, y en el aire húmedo se evapora más despacio. Por eso un
         día caluroso y húmedo puede costar más que uno caluroso y seco con la misma lectura en el
         termómetro — tu cuerpo suda igual de intensamente, pero se refrigera mucho menos.
       </p>
       <p style={articleTextStyle}>
-        Esto crea un verdadero compromiso con tu mezcla de carbohidratos. Si preparas el bidón muy
-        concentrado para alcanzar un objetivo alto de carbohidratos, ese bidón no puede llevar a la
-        vez tanta agua. En una salida con calor, esa mezcla concentrada puede no darte suficiente
-        agua para compensar lo que sudas. Muchos ciclistas lo resuelven llevando, los días de calor,
-        un bidón aparte de agua sola junto al de la mezcla de carbohidratos, en lugar de esperar que
-        un solo bidón cubra hidratación y combustible.
+        Esto plantea un verdadero dilema al preparar la mezcla de carbohidratos. Si preparas el
+        bidón muy concentrado para alcanzar un objetivo alto de carbohidratos, ese bidón no puede
+        llevar a la vez tanta agua. En una salida con calor, esa mezcla concentrada puede no darte
+        suficiente agua para compensar lo que sudas. Muchos ciclistas lo resuelven llevando, los
+        días de calor, un bidón aparte de agua sola junto al de la mezcla de carbohidratos, en lugar
+        de esperar que un solo bidón cubra hidratación y combustible.
       </p>
       <p style={articleTextStyle}>
         No necesitas reponer cada gramo de sudor en tiempo real — arrastrar un pequeño déficit de
@@ -51,21 +51,21 @@ export default function HydrationWaterPerHourEs() {
       </p>
       <p style={articleTextStyle}>
         La unidad natural de ese déficit es el porcentaje de la masa corporal, porque es la unidad
-        en la que todos los estudios dan sus resultados — y porque un litro no significa lo mismo
+        en la que todos los estudios dan sus resultados, y porque un litro no significa lo mismo
         para un corredor de 55 kg que para un ciclista de 95 kg. Para un ciclista de 75 kg, un litro
         de déficit es aproximadamente el 1,3 % de su masa corporal. Hasta alrededor del 2 %, las
-        pruebas de un coste fiable en el rendimiento son débiles, y la propia cifra del 2 % es
-        objeto de un debate real: varios ensayos ciegos no encuentran nada al 2–3 %, mientras que
+        pruebas de que el rendimiento empeore de forma fiable son débiles, y la propia cifra del 2 %
+        es objeto de un debate real: varios ensayos ciegos no encuentran nada al 2–3 %, mientras que
         otros encuentran una caída clara con esa misma cifra. Tómalo como una zona de aviso suave,
-        no como un precipicio.
+        no como un límite tajante.
       </p>
       <p style={articleTextStyle}>
-        Lo que más importa, más que la cifra, es el tiempo que hace cuando la acumulas. Sawka,
-        Cheuvront y Kenefick (2015) comprobaron que el coste de un déficit es despreciable hasta que
-        la temperatura de la piel supera unos 27 °C — en su recuento de la literatura, ningún
-        estudio con frío (2–10 °C) mostró un empeoramiento, mientras que 8 de 9 por encima de 25 °C
-        sí lo hicieron. El mismo déficit del 2 % no te cuesta casi nada un día frío y varios puntos
-        de rendimiento con calor de verdad. Por eso Carb Fueling valora el mismo déficit de forma
+        Más que la cifra, cuenta el tiempo que hace mientras acumulas el déficit. Sawka, Cheuvront y
+        Kenefick (2015) comprobaron que el coste de un déficit es despreciable hasta que la
+        temperatura de la piel supera unos 27 °C: en su recuento de la literatura, ningún estudio
+        con frío (2–10 °C) mostró un empeoramiento, mientras que 8 de 9 por encima de 25 °C sí lo
+        hicieron. El mismo déficit del 2 % no te cuesta casi nada un día frío y varios puntos de
+        rendimiento con calor de verdad. Por eso Carb Fueling valora el mismo déficit de forma
         distinta según la temperatura que indiques: a 20 °C o menos la barra sigue verde hasta el
         2,5 % de la masa corporal, y a 30 °C o más solo hasta el 1,2 %.
       </p>
@@ -75,18 +75,18 @@ export default function HydrationWaterPerHourEs() {
         <a href={faqHref('es', 'sodium-electrolytes-cycling')} style={articleLinkStyle}>
           sodio de tu sangre
         </a>{' '}
-        y provoca la hiponatremia asociada al ejercicio — el único fallo agudo de todo este tema con
-        un camino documentado hasta una cama de hospital, y que suele afectar a los participantes
-        más lentos de pruebas largas que beben en cada avituallamiento «por si acaso». Por eso la
-        barra de hidratación también se pone roja oscura con un excedente: no hay premio por beber
-        más de lo que pierdes.
+        y provoca la hiponatremia asociada al ejercicio. Es el único problema agudo de todo este
+        tema que, según está documentado, puede acabar en el hospital, y suele afectar a los
+        participantes más lentos de pruebas largas que beben en cada avituallamiento «por si acaso».
+        Por eso la barra de hidratación también se pone roja con un excedente claro: no hay premio
+        por beber más de lo que pierdes.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling toma la temperatura que indicas para tu ruta y tu nivel de esfuerzo, y los usa
-        para estimar tu necesidad de líquido en ml por hora junto a tu plan de carbohidratos — así
-        no tienes que adivinar ni hacer tu propia prueba de pesaje en plena salida. La cifra sobre
-        la barra de hidratación es ese balance: un signo menos es un déficit; un signo más significa
-        que el plan te hace beber más de lo que sudas.
+        para estimar tu necesidad de líquido en ml por hora junto a tu plan de carbohidratos, así
+        que no tienes que adivinar ni hacer tu propia prueba de pesaje en plena salida. La cifra
+        sobre la barra de hidratación es tu balance hídrico en % de la masa corporal: un signo menos
+        es un déficit; un signo más significa que el plan te hace beber más de lo que sudas.
       </p>
       <p style={articleSourcesStyle}>
         Fuentes:{' '}
