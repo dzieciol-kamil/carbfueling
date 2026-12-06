@@ -22,22 +22,22 @@ export default function MaltoFructoseBlendEn() {
       <p style={articleTextStyle}>
         That transporter is called SGLT1, and it has a fixed speed limit of roughly 60g per hour, no
         matter how the glucose was packaged before you drank it. We cover the mechanism behind that
-        limit — and why a second transporter can raise it — in{' '}
+        limit, and why a second transporter can raise it, in{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           our article on the glucose/fructose transporter mix
         </a>
-        . The short version: pure maltodextrin, however you dose it, still caps out around 60g/h.
+        . In short, pure maltodextrin, however you dose it, still caps out around 60g/h.
       </p>
       <p style={articleTextStyle}>
-        This is exactly why most modern gels and drink mixes are not pure maltodextrin anymore.
-        Manufacturers add fructose directly, or use ingredients that naturally contain it, like
-        sucrose (which is half fructose) or honey. Fructose uses a separate transporter, GLUT5, so
-        adding it opens a second door for carbohydrate to enter your blood alongside the first one.
+        That's why most modern gels and drink mixes are no longer pure maltodextrin. Manufacturers
+        add fructose directly, or use ingredients that naturally contain it, like sucrose (which is
+        half fructose) or honey. Fructose uses a separate transporter, GLUT5, so adding it opens a
+        second door for carbohydrate to enter your blood alongside the first one.
       </p>
       <p style={articleTextStyle}>
-        The ratio between the two matters. A good starting point is roughly 2 parts
-        glucose-equivalent carbohydrate to 1 part fructose by weight — the same ratio as the "Izo"
-        preset in this app. That ratio uses almost all of the SGLT1 capacity while adding enough
+        The ratio between the two is important: a good starting point is roughly 2 parts
+        glucose-equivalent carbohydrate to 1 part fructose by weight. The "Izo" preset in this app
+        has the same ratio. This split uses almost all of the SGLT1 capacity while adding enough
         fructose to make full use of GLUT5 as well.
       </p>
       <p style={articleTextStyle}>
@@ -49,8 +49,8 @@ export default function MaltoFructoseBlendEn() {
       <p style={articleTextStyle}>
         This is also why it is worth reading the ingredient list on a gel or mix instead of just the
         marketing copy. "Complex carbs" or "slow-release energy" on the front of the package does
-        not tell you whether the product is maltodextrin alone or a maltodextrin-fructose blend —
-        and that difference decides how much of it you can actually absorb per hour.
+        not tell you whether the product is maltodextrin alone or a maltodextrin-fructose blend, and
+        that difference decides how much of it you can actually absorb per hour.
       </p>
       <p style={articleSourcesStyle}>
         Sources:{' '}

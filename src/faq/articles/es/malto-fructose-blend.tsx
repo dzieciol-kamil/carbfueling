@@ -22,12 +22,12 @@ export default function MaltoFructoseBlendEs() {
       <p style={articleTextStyle}>
         Ese transportador se llama SGLT1, y tiene un límite de velocidad fijo de unos 60 g por hora,
         da igual cómo estuviera presentada la glucosa antes de bebértela. Explicamos el mecanismo de
-        ese límite — y por qué un segundo transportador puede elevarlo — en{' '}
+        ese límite, y por qué un segundo transportador puede elevarlo, en{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           nuestro artículo sobre la mezcla de transportadores de glucosa y fructosa
         </a>
-        . En resumen: la maltodextrina pura, la dosifiques como la dosifiques, se queda en un tope
-        de unos 60 g/h.
+        . La maltodextrina pura, la dosifiques como la dosifiques, se queda en un tope de unos 60
+        g/h.
       </p>
       <p style={articleTextStyle}>
         Precisamente por eso la mayoría de los geles y bebidas modernos ya no son maltodextrina
@@ -37,22 +37,23 @@ export default function MaltoFructoseBlendEs() {
         carbohidratos pasen a la sangre junto a la primera.
       </p>
       <p style={articleTextStyle}>
-        La proporción entre ambas importa. Un buen punto de partida es aproximadamente 2 partes de
-        carbohidrato equivalente a glucosa por 1 parte de fructosa en peso — la misma proporción que
-        el ajuste predefinido «Izo» de la app. Esa proporción aprovecha casi toda la capacidad del
-        SGLT1 y añade la fructosa suficiente para sacar también todo el partido al GLUT5.
+        La proporción entre ambas es importante: un buen punto de partida es aproximadamente 2
+        partes de carbohidrato equivalente a glucosa por 1 parte de fructosa en peso. El ajuste
+        predefinido «Izo» de la app tiene la misma proporción. Con esa proporción se aprovecha casi
+        toda la capacidad del SGLT1 y se añade la fructosa suficiente para sacar también todo el
+        partido al GLUT5.
       </p>
       <p style={articleTextStyle}>
-        Pasarse en la otra dirección trae sus propios problemas. El GLUT5 tiene un techo más bajo
-        que el SGLT1, así que si la fructosa es una parte demasiado grande de tu mezcla, una parte
-        no se absorberá a tiempo. Esa fructosa sobrante se queda en el intestino y fermenta, una
-        causa habitual de hinchazón, gases y retortijones en las salidas largas.
+        Pasarse en sentido contrario también da problemas. El GLUT5 tiene un techo más bajo que el
+        SGLT1, así que si hay demasiada fructosa en tu mezcla, una parte no se absorberá a tiempo.
+        Esa fructosa sobrante se queda en el intestino y fermenta, una causa habitual de hinchazón,
+        gases y retortijones en las salidas largas.
       </p>
       <p style={articleTextStyle}>
         Por eso también merece la pena leer la lista de ingredientes de un gel o una bebida en lugar
         de quedarse con el texto publicitario. «Carbohidratos complejos» o «energía de liberación
         lenta» en la parte delantera del envase no te dicen si el producto es solo maltodextrina o
-        una mezcla de maltodextrina y fructosa — y esa diferencia decide cuánto puedes absorber
+        una mezcla de maltodextrina y fructosa, y esa diferencia decide cuánto puedes absorber
         realmente por hora.
       </p>
       <p style={articleSourcesStyle}>

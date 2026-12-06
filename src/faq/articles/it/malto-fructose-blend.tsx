@@ -14,45 +14,45 @@ export default function MaltoFructoseBlendIt() {
         Maltodestrine + fruttosio: perché una miscela di trasporto batte il solo glucosio
       </h1>
       <p style={articleTextStyle}>
-        Le maltodestrine suonano come un ingrediente speciale, ma sono solo una catena di unità di
+        Le maltodestrine sembrano un ingrediente speciale, ma sono solo una catena di unità di
         glucosio legate insieme. L'intestino spezza quella catena quasi immediatamente, quindi
         quando arriva alla parete intestinale è semplice glucosio. «Carboidrato complesso» è una
-        descrizione onesta della molecola, ma non cambia quale trasportatore usa per entrare nel
+        descrizione giusta della molecola, ma non cambia quale trasportatore usa per entrare nel
         sangue.
       </p>
       <p style={articleTextStyle}>
         Quel trasportatore si chiama SGLT1, e ha un limite di velocità fisso di circa 60 g all'ora,
-        indipendentemente da come era confezionato il glucosio prima che lo bevessi. Trattiamo il
-        meccanismo dietro quel limite — e perché un secondo trasportatore può alzarlo — nel nostro{' '}
+        indipendentemente da come sia confezionato il glucosio che bevi. Spieghiamo come funziona
+        quel limite, e perché un secondo trasportatore può alzarlo, nel nostro{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           articolo sul mix di trasportatori glucosio/fruttosio
         </a>
-        . In breve: le maltodestrine pure, in qualsiasi dose, si fermano comunque intorno ai 60 g/h.
+        . Le maltodestrine pure, in qualsiasi dose, si fermano comunque intorno ai 60 g/h.
       </p>
       <p style={articleTextStyle}>
-        Questo è esattamente il motivo per cui la maggior parte dei gel e mix da bere moderni non
-        sono più pure maltodestrine. I produttori aggiungono fruttosio direttamente, o usano
-        ingredienti che lo contengono naturalmente, come il saccarosio (che è per metà fruttosio) o
-        il miele. Il fruttosio usa un trasportatore separato, il GLUT5, quindi aggiungerlo apre una
-        seconda porta per far entrare carboidrati nel sangue insieme alla prima.
+        Per questo la maggior parte dei gel e mix da bere moderni non sono più pure maltodestrine. I
+        produttori aggiungono fruttosio direttamente, o usano ingredienti che lo contengono
+        naturalmente, come il saccarosio (che è per metà fruttosio) o il miele. Il fruttosio usa un
+        trasportatore separato, il GLUT5, quindi aggiungerlo apre una seconda porta per far entrare
+        carboidrati nel sangue insieme alla prima.
       </p>
       <p style={articleTextStyle}>
-        Il rapporto tra i due conta. Un buon punto di partenza è circa 2 parti di carboidrato
-        equivalente-glucosio a 1 parte di fruttosio in peso — lo stesso rapporto del preset «Izo» in
-        questa app. Quel rapporto usa quasi tutta la capacità dell'SGLT1 aggiungendo abbastanza
-        fruttosio da sfruttare pienamente anche il GLUT5.
+        Il rapporto tra i due è importante: un buon punto di partenza è circa 2 parti di carboidrato
+        equivalente-glucosio a 1 parte di fruttosio in peso. Il preset «Izo» di questa app ha lo
+        stesso rapporto. Con questo rapporto si usa quasi tutta la capacità dell'SGLT1 e, allo
+        stesso tempo, si aggiunge abbastanza fruttosio da sfruttare pienamente anche il GLUT5.
       </p>
       <p style={articleTextStyle}>
-        Andare troppo nell'altra direzione causa problemi propri. Il GLUT5 ha una soglia più bassa
-        dell'SGLT1, quindi se il fruttosio è troppa parte del tuo mix, una parte non verrà assorbita
-        in tempo. Quel fruttosio in eccesso resta nell'intestino e fermenta, il che è una causa
-        comune di gonfiore, gas e crampi sui giri lunghi.
+        Anche esagerare nella direzione opposta crea problemi. Il GLUT5 ha una soglia più bassa
+        dell'SGLT1, quindi se nel mix c'è troppo fruttosio, una parte non verrà assorbita in tempo.
+        Quel fruttosio in eccesso resta nell'intestino e fermenta, il che è una causa comune di
+        gonfiore, gas e crampi sui giri lunghi.
       </p>
       <p style={articleTextStyle}>
-        Ecco anche perché vale la pena leggere la lista ingredienti di un gel o un mix invece che
-        solo il testo di marketing. «Carboidrati complessi» o «energia a rilascio lento» sulla
-        confezione non ti dice se il prodotto è solo maltodestrine o una miscela
-        maltodestrine-fruttosio — e quella differenza decide quanto ne puoi davvero assorbire
+        Ecco anche perché vale la pena leggere la lista degli ingredienti di un gel o di un mix
+        invece che solo il testo di marketing. «Carboidrati complessi» o «energia a rilascio lento»
+        sulla confezione non ti dicono se il prodotto è solo maltodestrine o una miscela
+        maltodestrine-fruttosio, e quella differenza decide quanto ne puoi davvero assorbire
         all'ora.
       </p>
       <p style={articleSourcesStyle}>

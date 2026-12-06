@@ -20,14 +20,14 @@ export default function MaltoFructoseBlendPl() {
         nie zmienia to, którym transporterem ta glukoza wchodzi do krwi.
       </p>
       <p style={articleTextStyle}>
-        Tym transporterem jest SGLT1, a jego wydajność jest z góry ograniczona — ok. 60 g na
-        godzinę, niezależnie od tego, w jakiej postaci glukozę wypijesz. Mechanizm tego ograniczenia
-        i to, jak drugi transporter potrafi je podnieść, opisaliśmy dokładniej w{' '}
+        Tym transporterem jest SGLT1, a jego wydajność jest z góry ograniczona do ok. 60 g na
+        godzinę, w jakiejkolwiek postaci wypijesz glukozę. Mechanizm tego ograniczenia i to, jak
+        drugi transporter potrafi je podnieść, opisaliśmy dokładniej w{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           artykule o mieszance transporterów glukoza/fruktoza
         </a>
-        . W skrócie: czysta maltodekstryna, obojętnie jak ją zadozujesz, i tak zatrzyma się na
-        poziomie ok. 60 g/h.
+        . Czysta maltodekstryna, obojętnie jak ją zadozujesz, i tak zatrzyma się na poziomie ok. 60
+        g/h.
       </p>
       <p style={articleTextStyle}>
         Dlatego większość dzisiejszych żeli i napojów węglowodanowych to już nie sama
@@ -37,22 +37,22 @@ export default function MaltoFructoseBlendPl() {
         węglowodany mogą jednocześnie wchodzić do krwi.
       </p>
       <p style={articleTextStyle}>
-        Proporcja między nimi ma znaczenie. Dobry punkt wyjścia to ok. 2 części węglowodanu
-        glukozowego na 1 część fruktozy wagowo — tę samą proporcję ma w tej aplikacji preset „Izo”.
-        Taka proporcja wykorzystuje niemal całą przepustowość SGLT1, a jednocześnie dodaje na tyle
-        dużo fruktozy, żeby w pełni zapracował też GLUT5.
+        Liczy się przy tym proporcja między nimi: dobry punkt wyjścia to ok. 2 części węglowodanu
+        glukozowego na 1 część fruktozy wagowo. Tę samą proporcję ma w tej aplikacji preset „Izo”.
+        Taki podział wykorzystuje niemal całą przepustowość SGLT1, a jednocześnie daje na tyle dużo
+        fruktozy, żeby w pełni zapracował też GLUT5.
       </p>
       <p style={articleTextStyle}>
         Przesada w drugą stronę też ma swoją cenę. GLUT5 ma niższy sufit niż SGLT1, więc jeśli
         fruktozy w mieszance jest za dużo, część z niej nie zdąży się wchłonąć na czas. Ta
-        nadmiarowa fruktoza zostaje w jelicie i zaczyna fermentować — to częsta przyczyna wzdęć,
+        nadmiarowa fruktoza zostaje w jelicie i zaczyna fermentować, co jest częstą przyczyną wzdęć,
         gazów i skurczów żołądka na długich trasach.
       </p>
       <p style={articleTextStyle}>
         Dlatego warto zaglądać do składu żelu czy proszku, a nie tylko na hasła na opakowaniu.
-        Napisy „węglowodany złożone” albo „energia o powolnym uwalnianiu” na opakowaniu nie mówią o
-        tym, czy w środku jest sama maltodekstryna, czy mieszanka maltodekstryny z fruktozą — a to
-        właśnie ta różnica decyduje, ile faktycznie wchłoniesz w ciągu godziny.
+        Napisy „węglowodany złożone” albo „energia o powolnym uwalnianiu” nie mówią o tym, czy w
+        środku jest sama maltodekstryna, czy mieszanka maltodekstryny z fruktozą, a właśnie od tej
+        różnicy zależy, ile faktycznie wchłoniesz w ciągu godziny.
       </p>
       <p style={articleSourcesStyle}>
         Źródła:{' '}
