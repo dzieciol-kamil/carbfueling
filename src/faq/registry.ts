@@ -129,7 +129,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     pl: {
       title: 'Ile węglowodanów na godzinę naprawdę potrzebujesz?',
       description:
-        'Praktyczny przewodnik wg intensywności i czasu trwania — od luźnej jazdy po wielogodzinne wysiłki.',
+        'Praktyczny przewodnik wg intensywności i czasu trwania, od luźnej jazdy po wielogodzinne wysiłki.',
     },
     de: {
       title: 'Wie viele Kohlenhydrate pro Stunde brauchst du wirklich?',

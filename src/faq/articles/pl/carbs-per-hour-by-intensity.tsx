@@ -14,24 +14,25 @@ export default function CarbsPerHourByIntensityPl() {
       <p style={articleTextStyle}>
         Nie ma jednej słusznej liczby gramów na godzinę. Odpowiednia ilość zależy przede wszystkim
         od tego, jak długo jedziesz i z jaką intensywnością. Poniżej znajdziesz praktyczny przedział
-        dla większości rowerzystów. Pamiętaj, to tylko punkt wyjścia, który dostosujesz do własnego
+        dla większości rowerzystów. To tylko punkt wyjścia, który dostosujesz do własnego
         samopoczucia.
       </p>
       <p style={articleTextStyle}>
         Przy spokojnym wyjeździe krótszym niż godzina węglowodany właściwie nie mają znaczenia.
-        Zapasy glikogenu — cukru zmagazynowanego w mięśniach i wątrobie — w zupełności wystarczają
-        na taki wysiłek, więc ważniejsze jest wtedy nawodnienie niż dostarczanie węglowodanów.
+        Zapasy glikogenu, czyli cukru zmagazynowanego w mięśniach i wątrobie, w zupełności
+        wystarczają na taki wysiłek, więc ważniejsze jest wtedy nawodnienie niż dostarczanie
+        węglowodanów.
       </p>
       <p style={articleTextStyle}>
-        Gdy wyjazd wydłuża się do 1–2,5 godziny, węglowodany zaczynają mieć realny sens. Przydatny
+        Gdy wyjazd wydłuża się do 1–2,5 godziny, węglowodany zaczynają mieć znaczenie. Przydatny
         zakres to zwykle 30–60 g na godzinę. Chodzi tu głównie o oszczędzanie zapasów glikogenu i
         utrzymanie jakości wysiłku w dalszej części trasy, a nie o pokrycie każdej spalonej kalorii.
       </p>
       <p style={articleTextStyle}>
-        Powyżej ok. 2,5–3 godzin, zwłaszcza przy tempie umiarkowanym do wysokiego, warto podnieść
-        podaż do 60–90 g na godzinę. Tak wysoki poziom sensownie osiągnąć tylko przy mieszance
-        glukozowo-fruktozowej — sam jeden rodzaj cukru, np. glukoza czy maltodekstryna, zwykle
-        wysyca się przy ok. 60 g na godzinę, niezależnie od tego, ile go wypijesz. Zobacz{' '}
+        Powyżej ok. 2,5–3 godzin, zwłaszcza przy umiarkowanym lub wysokim tempie, warto podnieść
+        podaż do 60–90 g na godzinę. Tak wysoki poziom da się rozsądnie osiągnąć tylko przy
+        mieszance glukozowo-fruktozowej — sam jeden rodzaj cukru, np. glukoza czy maltodekstryna,
+        zwykle wysyca się przy ok. 60 g na godzinę, nawet jeśli wypijesz go więcej. Zobacz,{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego istnieje ten sufit i jak podnosi go mieszanka glukozowo-fruktozowa
         </a>
@@ -44,23 +45,22 @@ export default function CarbsPerHourByIntensityPl() {
         glikogen znacznie szybciej i przy tym samym czasie wymaga wyższej podaży węglowodanów.
       </p>
       <p style={articleTextStyle}>
-        Prosty sposób na ocenę intensywności bez pomiaru mocy czy tętna, to zadanie sobie pytania:
-        czy możesz rozmawiać? Niska oznacza, że swobodnie rozmawiasz pełnymi zdaniami. Średnia — że
-        rozmawiasz, ale pojedynczymi zdaniami. Wysoka — że ledwo mówisz, skupiony na oddechu. Tej
-        samej skali używa ustawienie intensywności w Carb Fueling.
+        Bez pomiaru mocy czy tętna intensywność można prosto ocenić, zadając sobie pytanie: czy
+        możesz rozmawiać? Niska oznacza, że swobodnie rozmawiasz pełnymi zdaniami. Średnia oznacza,
+        że rozmawiasz, ale pojedynczymi zdaniami. Wysoka oznacza, że ledwo mówisz, skupiając się na
+        oddechu. Tej samej skali używa ustawienie intensywności w Carb Fueling.
       </p>
       <p style={articleTextStyle}>
-        Masa ciała i stopień wytrenowania też przesuwają dokładną liczbę — więksi rowerzyści albo
-        osoby z wytrenowanym jelitem często są w stanie przyjąć i wykorzystać więcej węglowodanów na
-        godzinę, niż sugerują te widełki. Traktuj 30–90 g/h jako punkt startowy do dopracowania na
+        Masa ciała i stopień wytrenowania też przesuwają dokładną liczbę: więksi rowerzyści albo
+        osoby z wytrenowanym jelitem często potrafią przyjąć i wykorzystać więcej węglowodanów na
+        godzinę, niż sugerują te widełki. Traktuj 30–90 g/h jako punkt wyjścia do dopracowania na
         treningach, a nie cel jednakowy dla każdego. Cel wyliczany przez Carb Fueling zależy tylko
-        od dyscypliny, czasu jazdy i intensywności, nie od Twojej wagi — jeśli jesteś większym
-        rowerzystą, celuj bliżej górnej granicy podanych tu zakresów.
+        od dyscypliny, czasu jazdy i intensywności, nie od Twojej wagi — jeśli masz większą masę
+        ciała, celuj bliżej górnej granicy podanych tu zakresów.
       </p>
       <p style={articleTextStyle}>
-        Zamiast opierać się na sztywnej regule, Carb Fueling liczy to dla Twojej konkretnej trasy —
-        na podstawie czasu jazdy i intensywności wylicza Twoje rzeczywiste zapotrzebowanie na
-        węglowodany w ciągu godziny.
+        Carb Fueling ustala cel na godzinę na podstawie dyscypliny, czasu jazdy i intensywności,
+        według widełek podobnych do tych z tego artykułu.
       </p>
       <p style={articleSourcesStyle}>
         Źródła:{' '}
