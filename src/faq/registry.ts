@@ -236,7 +236,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Sodium on the bike: when extra electrolytes actually make a difference',
       description:
-        "Sweat sodium losses vary a lot between riders — here's when supplementing is worth it.",
+        "Sweat sodium losses vary a lot between riders: here's when supplementing is worth it.",
     },
     pl: {
       title: 'Sód na rowerze: kiedy dodatkowa suplementacja elektrolitowa ma sens',
