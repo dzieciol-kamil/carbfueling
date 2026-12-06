@@ -438,13 +438,13 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Running vs. cycling: how carb needs and absorption really differ',
       description:
-        "Your gut's absorption limit doesn't change between running and cycling — but your practical target should. Here's why.",
+        "Your gut's absorption limit doesn't change between running and cycling, but your practical target should. Here's why.",
     },
     pl: {
       title:
         'Bieganie vs rower: czym naprawdę różni się zapotrzebowanie i wchłanianie węglowodanów',
       description:
-        'Limit wchłaniania jelita nie zmienia się między bieganiem a rowerem — ale Twój praktyczny cel powinien. Oto dlaczego.',
+        'Limit wchłaniania jelita nie zmienia się między bieganiem a rowerem, ale Twój praktyczny cel powinien. Oto dlaczego.',
     },
     de: {
       title: 'Laufen vs. Rad: wie sich Kohlenhydratbedarf und -aufnahme wirklich unterscheiden',
@@ -454,13 +454,13 @@ export const ARTICLES: FaqArticleMeta[] = [
     it: {
       title: "Corsa vs bici: come cambiano davvero il fabbisogno e l'assorbimento dei carboidrati",
       description:
-        'Il limite di assorbimento intestinale non cambia tra corsa e bici — ma il tuo obiettivo pratico sì. Ecco perché.',
+        'Il limite di assorbimento intestinale non cambia tra corsa e bici, ma il tuo obiettivo pratico sì. Ecco perché.',
     },
     es: {
       title:
         'Correr frente a pedalear: en qué se diferencian realmente la necesidad y la absorción de carbohidratos',
       description:
-        'El límite de absorción de tu intestino no cambia entre correr y pedalear — pero tu objetivo práctico sí debería. Te explicamos por qué.',
+        'El límite de absorción de tu intestino no cambia entre correr y pedalear, pero tu objetivo práctico sí debería. Te explicamos por qué.',
     },
   },
   {

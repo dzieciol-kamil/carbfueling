@@ -226,7 +226,8 @@ error…»».
   también da problemas:»
 - `what-the-chart-shows.tsx:27-28` «Hay un desfase real entre comer algo y que tu cuerpo pueda usarlo.» →
   «Entre comer algo y que el cuerpo pueda usarlo pasa un tiempo.»
-- `running-vs-cycling-carbs.tsx:44-45` «tenga problemas reales corriendo» → «tenga problemas corriendo».
+- `running-vs-cycling-carbs.tsx:44-45` «tenga problemas reales corriendo»: keep «reales». Here it marks
+  how serious the problem is, and dropping it weakens the claim (stage-8 meaning review).
 - `honey-sugar-diy-mix.tsx:52-53` «Es una alternativa totalmente viable»: _viable_ is a claim, keep it
   (#151 failure 15).
 

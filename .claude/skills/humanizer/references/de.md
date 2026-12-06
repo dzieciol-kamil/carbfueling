@@ -90,7 +90,8 @@ _dein-_ + Darm/Magen/Körper/Muskeln/Glykogen, 22 with the article.
   vergeht Zeit.“
 - `gut-training-carb-tolerance.tsx:51` „Geschmacksermüdung ist ebenfalls ein reales Problem —“ →
   „Auch Geschmacksermüdung macht Probleme:“ (PL-C4 in the source).
-- `running-vs-cycling-carbs.tsx:44` „in echte Probleme zu bringen“ → „in Schwierigkeiten zu bringen“.
+- `running-vs-cycling-carbs.tsx:44` „in echte Probleme zu bringen“: keep „echte“. Here it marks how
+  serious the problem is, and dropping it weakens the claim (stage-8 meaning review).
 - Same tell: `bottle-vs-gel.tsx:10` „einen echten Trade-off“ (DE-T4), `hydration-water-per-hour.tsx:40`
   „einen echten Zielkonflikt“, `what-the-chart-shows.tsx:81` „zu einer echten Krise“,
   `carb-transporter-mix.tsx:36` „die reale Aufnahmeobergrenze“.
