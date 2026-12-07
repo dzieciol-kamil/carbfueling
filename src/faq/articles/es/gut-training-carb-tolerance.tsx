@@ -14,11 +14,11 @@ export default function GutTrainingCarbToleranceEs() {
         Entrenar el intestino: cómo aumentar con seguridad tu tolerancia a los carbohidratos
       </h1>
       <p style={articleTextStyle}>
-        La capacidad de tu intestino para absorber carbohidratos durante el ejercicio no es fija.
-        Funciona un poco como un músculo: exponer el intestino repetidamente a carbohidratos
-        mientras pedaleas lo entrena para mover el azúcar más rápido, con menos hinchazón y menos
-        retortijones. Esta adaptación requiere semanas de práctica constante, y no puedes activarla
-        la mañana de la carrera simplemente bebiendo más.
+        La capacidad de tu intestino para absorber carbohidratos durante el ejercicio no es fija. Se
+        puede entrenar, igual que un músculo: exponer el intestino repetidamente a carbohidratos en
+        los entrenamientos le enseña a mover el azúcar más rápido, con menos hinchazón y menor
+        riesgo de retortijones. Esta adaptación requiere semanas de práctica constante, y no puedes
+        activarla la mañana de la carrera simplemente bebiendo más.
       </p>
       <p style={articleTextStyle}>
         Lo más seguro es desarrollar esta tolerancia poco a poco. Empieza bastante por debajo de tu

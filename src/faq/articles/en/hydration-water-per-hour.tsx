@@ -35,10 +35,10 @@ export default function HydrationWaterPerHourEn() {
       </p>
       <p style={articleTextStyle}>
         This creates a tradeoff with your carb mix. If you mix your bottle strong to hit a high carb
-        target, you're limited in how much plain fluid that bottle can also carry. On a hot ride,
-        that concentrated mix may not give you enough water to keep up with sweat losses. Many
-        riders solve this by carrying a separate plain-water bottle alongside the carb mix on hot
-        days, rather than expecting one bottle to cover both hydration and fuel.
+        target, that same bottle can hold less plain fluid. On a hot ride, that concentrated mix may
+        not give you enough water to keep up with sweat losses. Many riders solve this by carrying a
+        separate plain-water bottle alongside the carb mix on hot days, rather than expecting one
+        bottle to cover both hydration and fuel.
       </p>
       <p style={articleTextStyle}>
         You don't need to replace every gram of sweat loss in real time: running a small fluid

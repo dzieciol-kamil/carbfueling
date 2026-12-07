@@ -13,8 +13,8 @@ export default function CarbsPerHourByIntensityEn() {
       <h1 style={articleH1Style}>How many carbs per hour do you actually need?</h1>
       <p style={articleTextStyle}>
         There's no single correct number of grams per hour. The right amount depends mainly on how
-        long you're riding and how hard. What follows is a practical range for most riders, not a
-        strict rule. Think of it as a starting point to adjust based on how you feel.
+        long you're riding and how hard. What follows is a practical range for most riders. It's
+        only a starting point to adjust based on how you feel.
       </p>
       <p style={articleTextStyle}>
         For an easy ride under an hour, carbs barely matter. Your body's glycogen stores (the sugar
@@ -23,8 +23,8 @@ export default function CarbsPerHourByIntensityEn() {
       </p>
       <p style={articleTextStyle}>
         Once a ride stretches to 1–2.5 hours, carbs start to earn their place. The useful range here
-        is usually 30–60g per hour. The goal is to spare your glycogen stores and keep your effort
-        quality up in the later part of the ride, rather than to fuel every calorie you burn.
+        is usually 30–60g per hour. The goal is mainly to spare your glycogen stores and keep your
+        effort quality up in the later part of the ride, rather than to fuel every calorie you burn.
       </p>
       <p style={articleTextStyle}>
         Beyond about 2.5–3 hours, especially if the pace is moderate to hard, it's worth pushing

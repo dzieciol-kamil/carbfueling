@@ -9,11 +9,10 @@ export default function DiyFlavorAdditivesIt() {
       </h1>
       <p style={articleTextStyle}>
         Su un giro lungo, il gusto è più di un extra piacevole. Dopo qualche ora, lo stesso sapore
-        dolce diventa più difficile da mandare giù (gli atleti parlano di «stanchezza di gusto» o di
-        affaticamento del palato). Il tuo mix non è cambiato, ma la tua tolleranza sì. Se hai un
-        modo per variare o migliorare il gusto, è più probabile che continui a bere e mangiare
-        secondo programma, e questo conta molto più di quanto sembri: un piano di carboidrati
-        funziona solo se lo segui.
+        dolce diventa più difficile da mandare giù (a volte si parla di «stanchezza di gusto»). Il
+        tuo mix non è cambiato, ma la tua tolleranza sì. Se hai un modo per variare o migliorare il
+        gusto, ti sarà molto più facile attenerti al piano per bere e mangiare, e questo conta molto
+        più di quanto sembri: un piano di carboidrati funziona solo se lo segui.
       </p>
       <p style={articleTextStyle}>
         Le essenze o gli estratti aromatici sono la soluzione più semplice. Poche gocce di succo di
@@ -23,11 +22,11 @@ export default function DiyFlavorAdditivesIt() {
       </p>
       <p style={articleTextStyle}>
         La frutta liofilizzata in polvere è un'altra opzione. Dà un vero sapore di frutta, più una
-        piccola quantità di carboidrati extra, che è un bonus e non un problema. L'unico
+        piccola quantità di carboidrati extra, che è più un bonus che un problema. L'unico
         inconveniente è che può fare grumi se la versi direttamente in una borraccia piena. È facile
         evitarlo: mescola prima la polvere in una piccola quantità d'acqua, fino a ottenere una
-        pasta liscia, poi aggiungi il resto del liquido. Funziona meglio per una borraccia o per un
-        gel fatto in casa.
+        pasta liscia, poi aggiungi il resto del liquido. È più una soluzione per una borraccia o un
+        gel che prepari in casa.
       </p>
       <p style={articleTextStyle}>
         Se vuoi una nota acidula naturale, vale la pena provare l'ibisco o una leggera infusione di

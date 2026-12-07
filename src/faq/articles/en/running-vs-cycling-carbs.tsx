@@ -48,8 +48,8 @@ export default function RunningVsCyclingCarbsEn() {
         is part of the stress, not just the effort.
       </p>
       <p style={articleTextStyle}>
-        The practical takeaway isn't "eat less because your gut is weaker." It's "eat with less
-        margin for error, because the same gram-for-gram plan has less room to go wrong." The
+        The practical takeaway isn't "eat less because your gut is weaker." It's more like "eat with
+        less margin for error, because the same gram-for-gram plan has less room to go wrong." The
         carbs-per-hour ranges by intensity and duration in our article on{' '}
         <a href={faqHref('en', 'carbs-per-hour-by-intensity')} style={articleLinkStyle}>
           how many carbs per hour you actually need

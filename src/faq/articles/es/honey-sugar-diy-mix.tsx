@@ -8,10 +8,9 @@ export default function HoneySugarDiyMixEs() {
         Miel o azúcar común en lugar de un preparado comercial: ¿funciona igual de bien?
       </h1>
       <p style={articleTextStyle}>
-        Sí, en la mayoría de los casos funciona más o menos igual de bien. El azúcar común
-        (sacarosa) y la miel aportan a tu intestino una mezcla de glucosa y fructosa, que es
-        exactamente lo que busca una bebida deportiva comercial. El mecanismo es el mismo que
-        explicamos en{' '}
+        Sí, en la mayoría de los casos funciona de forma casi idéntica. El azúcar común (sacarosa) y
+        la miel aportan a tu intestino una mezcla de glucosa y fructosa, que es exactamente lo que
+        busca una bebida deportiva comercial. El mecanismo es el mismo que explicamos en{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué no puedes absorber más de ~90 g de carbohidratos por hora
         </a>

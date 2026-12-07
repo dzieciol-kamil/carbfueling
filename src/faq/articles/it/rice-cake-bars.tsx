@@ -12,11 +12,11 @@ export default function RiceCakeBarsIt() {
         <a href={faqHref('it', 'fueling-100km-vs-300km')} style={articleLinkStyle}>
           fueling per 100 km vs. 300+ km
         </a>{' '}
-        nota che dopo abbastanza ore, lo stesso gel o la stessa bevanda che sapeva bene all'inizio
-        può diventare impossibile da mandare giù — stanchezza di gusto. I rice cake sono una
-        risposta classica a questo problema: una barretta di riso densa e compatta popolare tra
-        ciclisti a lunga distanza e atleti ultra proprio perché non sa affatto di gel dolce o
-        bevanda isotonica.
+        nota che dopo qualche ora, lo stesso gel o la stessa bevanda che sapeva bene all'inizio può
+        diventare impossibile da mandare giù — stanchezza di gusto. I rice cake sono una risposta
+        classica a questo problema: una barretta di riso densa e compatta popolare tra ciclisti a
+        lunga distanza e atleti ultra proprio perché non sa affatto di gel dolce o bevanda
+        isotonica.
       </p>
       <p style={articleTextStyle}>Ricetta, per 8 barrette:</p>
       <ul style={{ ...articleTextStyle, paddingLeft: 20 }}>
@@ -44,11 +44,11 @@ export default function RiceCakeBarsIt() {
           60-90 g di carboidrati all'ora
         </a>
         , una barretta copre circa mezz'ora, quindi è facile calcolare quanti pezzi servono per un
-        dato tratto del tuo giro — allo stesso modo di qualsiasi altro prodotto inserito in un piano
-        Carb Fueling.
+        dato tratto del tuo giro — esattamente come per qualsiasi altro prodotto che inserisci in un
+        piano Carb Fueling.
       </p>
       <p style={articleTextStyle}>
-        Il vantaggio di questo formato è la consistenza: mantiene la forma in una tasca della
+        Il vantaggio di questo formato è la consistenza: mantiene bene la forma in una tasca della
         maglia. Il grasso del latte di cocco dà anche una sensazione di sazietà più lunga rispetto
         al solo zucchero, il che può aiutare nel tratto più calmo di un giro lungo, quando non serve
         più solo un picco veloce di energia.

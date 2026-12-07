@@ -37,12 +37,12 @@ export default function PacePowerAbsorptionEn() {
         what you can take in.
       </p>
       <p style={articleTextStyle}>
-        That changes at the extreme end of the effort scale. Above roughly 80-90% of your maximum
-        effort (hard sprints, or racing at threshold or above), your body redirects blood flow away
-        from your gut and toward your working muscles and skin. Less blood reaching the intestine
-        means slower gastric emptying and slower absorption. At genuinely maximal efforts, your
-        absorption limit can drop right when your demand is at its highest. That mismatch is a big
-        part of why very hard efforts so often end in stomach trouble.
+        That only changes at the very extreme end of the effort scale. Above roughly 80-90% of your
+        maximum effort (hard sprints, or racing at threshold or above), your body redirects blood
+        flow away from your gut and toward your working muscles and skin. Less blood reaching the
+        intestine means slower gastric emptying and slower absorption. At genuinely maximal efforts,
+        your absorption limit can drop right when your demand is at its highest. That mismatch is a
+        big part of why very hard efforts so often end in stomach trouble.
       </p>
       <p style={articleTextStyle}>
         For most endurance riding (steady, moderate-to-hard, multi-hour efforts), you never reach

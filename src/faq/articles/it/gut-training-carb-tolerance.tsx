@@ -14,18 +14,18 @@ export default function GutTrainingCarbToleranceIt() {
         Allenare l'intestino: come alzare in sicurezza la tolleranza ai carboidrati
       </h1>
       <p style={articleTextStyle}>
-        La capacità del tuo intestino di assorbire carboidrati durante l'esercizio non è fissa.
-        Funziona un po' come un muscolo: l'esposizione ripetuta ai carboidrati mentre vai in bici
-        allena l'intestino a spostare lo zucchero più velocemente, con meno gonfiore e meno crampi.
-        Questo adattamento richiede settimane di pratica costante, e non puoi attivarlo la mattina
-        di una gara semplicemente bevendo di più.
+        La capacità del tuo intestino di assorbire carboidrati durante l'esercizio non è fissa. Si
+        può allenare, proprio come un muscolo: l'esposizione ripetuta ai carboidrati in allenamento
+        insegna all'intestino a spostare lo zucchero più velocemente, con meno gonfiore e un minor
+        rischio di crampi. Questo adattamento richiede settimane di pratica costante, e non puoi
+        attivarlo la mattina di una gara semplicemente bevendo di più.
       </p>
       <p style={articleTextStyle}>
         La cosa più sicura è aumentare questa tolleranza gradualmente. Parti ben sotto il tuo
         obiettivo finale: circa 30 g di carboidrati all'ora è un buon punto di partenza per la
-        maggior parte degli atleti. Poi aumenta la quantità lentamente, di circa 5-10 g all'ora ogni
+        maggior parte dei ciclisti. Poi aumenta la quantità lentamente, di circa 5-10 g all'ora ogni
         una o due settimane. Dai all'intestino il tempo di adattarsi a ogni passo prima di spingere
-        oltre. Gli atleti che saltano direttamente a{' '}
+        oltre. I ciclisti che saltano direttamente a{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           ~90 g/h
         </a>{' '}
@@ -41,10 +41,10 @@ export default function GutTrainingCarbToleranceIt() {
         allenamento.
       </p>
       <p style={articleTextStyle}>
-        Allenati anche con gli stessi prodotti e lo stesso mix (il rapporto maltodestrine-fruttosio)
-        che prevedi di usare il giorno della gara. Un gel o una bevanda che va bene in allenamento
-        potrebbe non essere quella che usi davvero in gara, e cambiare prodotti o mix all'ultimo
-        minuto vanifica il beneficio di tutto il tuo allenamento.
+        Allenati anche proprio con gli stessi prodotti e lo stesso mix (il rapporto
+        maltodestrine-fruttosio) che prevedi di usare il giorno della gara. Un gel o una bevanda che
+        va bene in allenamento potrebbe non essere quella che usi davvero in gara, e cambiare
+        prodotti o mix all'ultimo minuto vanifica il beneficio di tutto il tuo allenamento.
       </p>
       <p style={articleTextStyle}>
         Anche la stanchezza di gusto crea problemi: un sapore che va bene per un'ora può diventare
@@ -77,8 +77,8 @@ export default function GutTrainingCarbToleranceIt() {
         quel limite invece di superarlo il giorno della gara. Qualunque sia il rapporto che imposti,
         però, il limite di assorbimento di Carb Fueling arriva al massimo a circa 92 g/h. È un tetto
         fisso integrato nell'app, prudente e deliberato, non un muro fisiologico rigido. Un piccolo
-        numero di intestini molto ben allenati può superarlo, ma per la grande maggioranza degli
-        atleti è un limite sensato.
+        numero di intestini molto ben allenati può superarlo, ma per la grande maggioranza dei
+        ciclisti è un limite sensato.
       </p>
       <p style={articleSourcesStyle}>
         Fonti:{' '}

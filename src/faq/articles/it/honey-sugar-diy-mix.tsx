@@ -8,10 +8,10 @@ export default function HoneySugarDiyMixIt() {
         Miele o zucchero da tavola al posto di una miscela pronta: funziona altrettanto bene?
       </h1>
       <p style={articleTextStyle}>
-        Sì, nella maggior parte dei casi funziona più o meno altrettanto bene. Sia lo zucchero da
-        tavola (saccarosio) sia il miele forniscono all'intestino un mix di glucosio e fruttosio,
-        cioè esattamente quello che una bevanda sportiva commerciale cerca di ottenere. Il
-        meccanismo è lo stesso che spieghiamo in{' '}
+        Sì, nella maggior parte dei casi funziona in modo quasi identico. Sia lo zucchero da tavola
+        (saccarosio) sia il miele forniscono all'intestino un mix di glucosio e fruttosio, cioè
+        esattamente quello che una bevanda sportiva commerciale cerca di ottenere. Il meccanismo è
+        lo stesso che spieghiamo in{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           perché non puoi assorbire più di ~90 g di carboidrati all'ora
         </a>
@@ -34,10 +34,10 @@ export default function HoneySugarDiyMixIt() {
       </p>
       <p style={articleTextStyle}>
         Confrontalo con le maltodestrine pure o la polvere di destrosio (glucosio), che alcuni
-        atleti sciolgono in acqua pensando sia una fonte di carburante semplice ed economica. Quelle
-        aprono solo la porta del glucosio. Qualunque sia la quantità che bevi, il limite resta di
-        circa 60 g all'ora, e lo zucchero in eccesso ristagna nello stomaco. Un mix fatto in casa
-        con zucchero o miele qui ha un vantaggio: apre entrambe le porte, come una miscela
+        ciclisti sciolgono in acqua pensando sia una fonte di carburante semplice ed economica.
+        Quelle aprono solo la porta del glucosio. Qualunque sia la quantità che bevi, il limite
+        resta di circa 60 g all'ora, e lo zucchero in eccesso ristagna nello stomaco. Un mix fatto
+        in casa con zucchero o miele qui ha un vantaggio: apre entrambe le porte, come una miscela
         commerciale a due carboidrati.
       </p>
       <p style={articleTextStyle}>
@@ -52,7 +52,7 @@ export default function HoneySugarDiyMixIt() {
       </p>
       <p style={articleTextStyle}>
         Niente di tutto questo rende un mix fatto in casa una scelta peggiore. È un'opzione valida a
-        tutti gli effetti, molto più economica per tanti atleti: cambia solo la fonte, e la
+        tutti gli effetti, molto più economica per tanti ciclisti: cambia solo la fonte, e la
         prestazione non è peggiore. Anche per questo lo strumento di mix di Carb Fueling include i
         preset integrati «Zucchero» e «Miele» accanto al rapporto standard glucosio-fruttosio, così
         puoi pianificare con entrambi usando gli stessi calcoli di assorbimento.

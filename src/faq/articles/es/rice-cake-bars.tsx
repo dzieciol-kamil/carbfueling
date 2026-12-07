@@ -12,10 +12,10 @@ export default function RiceCakeBarsEs() {
         <a href={faqHref('es', 'fueling-100km-vs-300km')} style={articleLinkStyle}>
           cómo alimentarse en 100 km frente a 300+ km
         </a>{' '}
-        señala que, al cabo de bastantes horas, el mismo gel o la misma bebida que te sentaban bien
-        al principio pueden volverse difíciles de tragar — la fatiga del sabor. Los rice cakes son
-        una respuesta clásica a ese problema: una barrita de arroz densa y compacta, muy popular
-        entre los ciclistas de larga distancia y los ultrafondistas precisamente porque no sabe en
+        señala que, al cabo de unas horas, el mismo gel o la misma bebida que te sabían bien al
+        principio pueden volverse imposibles de tragar — la fatiga del sabor. Los rice cakes son una
+        respuesta clásica a ese problema: una barrita de arroz densa y compacta, muy popular entre
+        los ciclistas de larga distancia y los ultrafondistas precisamente porque no sabe en
         absoluto a gel dulce ni a bebida isotónica.
       </p>
       <p style={articleTextStyle}>Receta, para 8 barritas:</p>
@@ -44,12 +44,12 @@ export default function RiceCakeBarsEs() {
           60-90 g de carbohidratos por hora
         </a>
         , una barrita cubre aproximadamente media hora, así que es fácil calcular cuántos trozos
-        necesita un tramo concreto de tu salida — igual que con cualquier otro producto que
-        introduzcas en un plan de Carb Fueling.
+        necesita un tramo concreto de tu salida — exactamente igual que con cualquier otro producto
+        que introduzcas en un plan de Carb Fueling.
       </p>
       <p style={articleTextStyle}>
-        La ventaja de este formato es la textura: mantiene la forma en el bolsillo del maillot. La
-        grasa de la leche de coco también da una sensación de saciedad más duradera que el azúcar
+        La ventaja de este formato es la textura: mantiene bien la forma en el bolsillo del maillot.
+        La grasa de la leche de coco también da una sensación de saciedad más duradera que el azúcar
         solo, lo que puede ayudar en los tramos más tranquilos de una salida larga, cuando ya no
         necesitas solo un chute rápido de energía.
       </p>

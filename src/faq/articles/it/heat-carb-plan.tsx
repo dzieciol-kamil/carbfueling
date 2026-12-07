@@ -52,7 +52,7 @@ export default function HeatCarbPlanIt() {
         ).
       </p>
       <p style={articleTextStyle}>
-        Anche l'acclimatazione al caldo è importante. Gli atleti che si allenano in condizioni calde
+        Anche l'acclimatazione al caldo è importante. I ciclisti che si allenano in condizioni calde
         per una o due settimane si adattano: sudano in modo più efficiente, e il loro intestino
         tende a tollerare meglio lo stress da caldo durante l'esercizio. Chi ha pedalato al caldo
         per tutta l'estate gestirà una giornata calda in modo molto diverso da chi affronta la prima

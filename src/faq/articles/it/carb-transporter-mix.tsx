@@ -19,10 +19,10 @@ export default function CarbTransporterMixIt() {
         il proprio limite di velocità indipendente.
       </p>
       <p style={articleTextStyle}>
-        L'SGLT1 può trasportare circa 60 g di glucosio all'ora, qualunque sia la quantità che bevi.
-        È un trasportatore attivo, legato al sodio, che si satura a quel ritmo. Se bevi solo gel a
-        base di glucosio o maltodestrine pure, 60 g/h è la tua soglia invalicabile: lo zucchero in
-        eccesso resta nello stomaco e causa gonfiore o crampi.
+        L'SGLT1 può trasportare al massimo circa 60 g di glucosio all'ora, qualunque sia la quantità
+        che bevi. È un trasportatore attivo, legato al sodio, che si satura a quel ritmo. Se bevi
+        solo gel a base di glucosio o maltodestrine pure, 60 g/h è la tua soglia invalicabile: lo
+        zucchero in eccesso resta nello stomaco e causa gonfiore o crampi.
       </p>
       <p style={articleTextStyle}>
         Il GLUT5 gestisce il fruttosio su una via separata, buona per altri 30 g circa all'ora (vedi{' '}
@@ -41,8 +41,8 @@ export default function CarbTransporterMixIt() {
         2010) hanno dimostrato che abbinare fonti di carboidrati che usano trasportatori diversi
         (quelli che lui chiamava «carboidrati multipli trasportabili») permette agli atleti di
         ossidare i carboidrati circa il 50% più velocemente rispetto al solo glucosio. Corrisponde
-        al divario tra circa 60 e circa 90 g/h descritto sopra (in laboratorio si sono misurati
-        anche fino a circa 105 g/h).
+        esattamente al divario tra circa 60 e circa 90 g/h descritto sopra (in laboratorio si sono
+        misurati anche fino a circa 105 g/h).
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}
@@ -52,7 +52,7 @@ export default function CarbTransporterMixIt() {
       <p style={articleTextStyle}>
         Il rapporto è importante: con troppo fruttosio sprechi la capacità della porta del glucosio,
         con troppo poco quella della porta del fruttosio. Un rapporto glucosio:fruttosio di 2:1 in
-        peso è un buon punto di partenza per la maggior parte degli atleti — in Carb Fueling è il
+        peso è un buon punto di partenza per la maggior parte dei ciclisti — in Carb Fueling è il
         preset «Izo».
       </p>
       <p style={articleTextStyle}>

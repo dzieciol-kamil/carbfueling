@@ -14,8 +14,8 @@ export default function CarbsPerHourByIntensityIt() {
       <p style={articleTextStyle}>
         Non esiste un unico numero corretto di grammi all'ora. La quantità giusta dipende
         soprattutto da quanto dura il giro e quanto è intenso. Quello che segue è un intervallo
-        pratico per la maggior parte degli atleti, non una regola rigida. Consideralo un punto di
-        partenza da correggere in base a come ti senti.
+        pratico per la maggior parte dei ciclisti. È solo un punto di partenza da correggere in base
+        a come ti senti.
       </p>
       <p style={articleTextStyle}>
         Per un giro facile sotto l'ora, i carboidrati contano poco. Le riserve di glicogeno (lo
@@ -25,9 +25,9 @@ export default function CarbsPerHourByIntensityIt() {
       </p>
       <p style={articleTextStyle}>
         Quando un giro si allunga a 1-2,5 ore, i carboidrati iniziano a contare. L'intervallo utile
-        qui è di solito 30-60 g all'ora. L'obiettivo è risparmiare le riserve di glicogeno e
-        mantenere la qualità dello sforzo nella parte finale del giro, non reintegrare ogni caloria
-        bruciata.
+        qui è di solito 30-60 g all'ora. L'obiettivo è soprattutto risparmiare le riserve di
+        glicogeno e mantenere la qualità dello sforzo nella parte finale del giro, non reintegrare
+        ogni caloria bruciata.
       </p>
       <p style={articleTextStyle}>
         Oltre le 2,5-3 ore circa, specialmente con un ritmo da moderato a duro, vale la pena
@@ -54,7 +54,7 @@ export default function CarbsPerHourByIntensityIt() {
         stessa scala usata dall'impostazione di intensità di Carb Fueling.
       </p>
       <p style={articleTextStyle}>
-        Anche corporatura e livello di allenamento spostano il numero esatto: un atleta più
+        Anche massa corporea e livello di allenamento spostano il numero esatto: un ciclista più
         corpulento o con un intestino ben allenato può spesso gestire e usare più carboidrati
         all'ora di quanto suggeriscano questi intervalli. Considera 30-90 g/h come un punto di
         partenza da affinare con la pratica, non un obiettivo che va bene per ogni atleta allo

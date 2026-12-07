@@ -22,23 +22,23 @@ export default function BottleVsGelEn() {
         .
       </p>
       <p style={articleTextStyle}>
-        Gels solve the storage problem. A single gel packet is small and dense, so you can carry
-        several hours of carbs in a jersey pocket without much weight or bulk. Dosing is precise:
-        each packet has a known, fixed amount of carbs, so you don't have to guess how much you just
-        took in. The downside is that a gel is concentrated. Taken on its own, without water, it can
-        sit heavy in the stomach or move through your gut faster than you'd like. Most gels work
-        best with a water chaser. And each packet leaves a wrapper you have to stash somewhere until
-        you can bin it.
+        Gels solve the storage problem. A single gel packet is small and energy-dense, so you can
+        carry several hours of carbs in a jersey pocket with practically no weight or bulk. Dosing
+        is precise: each packet has a known, fixed amount of carbs, so you don't have to guess how
+        much you just took in. The downside is that a gel is concentrated. Taken on its own, without
+        water, it can sit heavy in the stomach or move through your gut faster than you'd like. Most
+        gels work best with a water chaser. And each packet leaves a wrapper you have to stash
+        somewhere until you can bin it.
       </p>
       <p style={articleTextStyle}>
-        Solid food is the format people forget to plan around, but it earns its place on longer,
-        steadier stretches. Chewing and slower digestion aren't a problem when your intensity is low
-        enough, and real food adds taste and texture that sweet gels and sports drink alone can't
-        give you. On very long days, that variety matters a lot, because it "resets" the sweet taste
-        in your mouth and lets you keep taking in carbs even when you have no appetite left for
-        sugar. Intensity and terrain can get in the way: it's hard to chew and swallow while pushing
-        hard, and awkward to eat at all on technical, bumpy terrain where you need both hands on the
-        bar.
+        Solid food is the format people often forget to plan around, but it works really well on
+        longer, steadier stretches. Chewing and slower digestion aren't a problem when your
+        intensity is low enough, and real food adds taste and texture that sweet gels and sports
+        drink alone can't give you. On very long days, that variety matters a lot, because it
+        "resets" the sweet taste in your mouth and lets you keep taking in carbs even when you have
+        no appetite left for sugar. Intensity and terrain can get in the way: it's hard to chew and
+        swallow while pushing hard, and awkward to eat at all on technical, bumpy terrain where you
+        need both hands on the bar.
       </p>
       <p style={articleTextStyle}>
         In practice, most riders blend formats rather than pick one for the whole race. The bottle

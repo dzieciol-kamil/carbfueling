@@ -6,9 +6,9 @@ export default function Fueling100kmVs300kmEs() {
     <FaqLayout lang="es" slug="fueling-100km-vs-300km">
       <h1 style={articleH1Style}>Alimentarse en 100 km frente a 300+ km: qué cambia realmente</h1>
       <p style={articleTextStyle}>
-        Una salida de 100 km y una de 300 km no son «lo mismo, pero tres veces más largo». El factor
-        limitante cambia a medida que se suman las horas, y un plan de alimentación que funciona
-        bien en una distancia puede fallar estrepitosamente en la otra.
+        Una salida de 100 km y una de 300 km no son «lo mismo, pero tres veces más largo». Lo que
+        realmente limita tu ritmo cambia a medida que se suman las horas, y un plan de alimentación
+        que funciona bien en una distancia puede fallar estrepitosamente en la otra.
       </p>
       <p style={articleTextStyle}>
         En una salida más corta (digamos de 2 a 4 horas, más o menos lo que lleva hacer 100 km a
@@ -29,7 +29,7 @@ export default function Fueling100kmVs300kmEs() {
         intensidad significa que el cuerpo necesita algo menos de carbohidratos por hora que al
         principio, lo que alivia un poco el problema del propio límite de absorción. Los grandes
         retos pasan a ser otros: horas comiendo y bebiendo sin parar cansan el estómago, y el mismo
-        gel o la misma bebida que te sentaban bien en la segunda hora pueden resultar difíciles de
+        gel o la misma bebida que te sabían bien en la segunda hora pueden resultar imposibles de
         tragar en la octava (lo que a veces se llama fatiga del sabor). La comida de verdad y las
         opciones saladas, como{' '}
         <a href={faqHref('es', 'rice-cake-bars')} style={articleLinkStyle}>
@@ -58,8 +58,8 @@ export default function Fueling100kmVs300kmEs() {
       <p style={articleTextStyle}>
         En los esfuerzos realmente largos (pruebas de ultrafondo, jornadas de bikepacking que se
         alargan hasta la noche) se suman además el sueño y la oscuridad. La disciplina al comer y
-        beber tiende a relajarse cuando te vence el cansancio, y es fácil saltarse una toma prevista
-        cuando el sueño te pesa en la bici. Ayuda planificar a conciencia y de antemano la
+        beber se desmorona fácilmente cuando te vence el cansancio, y es fácil saltarse una toma
+        prevista cuando el sueño te pesa en la bici. Ayuda planificar a conciencia y de antemano la
         alimentación nocturna, en lugar de confiar en que te acordarás en el momento.
       </p>
       <p style={articleTextStyle}>

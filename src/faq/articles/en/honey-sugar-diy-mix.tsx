@@ -8,9 +8,9 @@ export default function HoneySugarDiyMixEn() {
         Honey or table sugar instead of a store-bought mix: does it work as well?
       </h1>
       <p style={articleTextStyle}>
-        Yes, in most cases it works about as well. Table sugar (sucrose) and honey both give your
-        gut a mix of glucose and fructose, which is exactly what a formulated sports drink is trying
-        to do. The mechanism is the same one we explain in the article on{' '}
+        Yes, in most cases it works almost identically. Table sugar (sucrose) and honey both give
+        your gut a mix of glucose and fructose, which is exactly what a formulated sports drink is
+        trying to do. The mechanism is the same one we explain in the article on{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           why you can't absorb more than ~90g of carbs per hour
         </a>

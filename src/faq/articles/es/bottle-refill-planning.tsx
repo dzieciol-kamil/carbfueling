@@ -19,8 +19,8 @@ export default function BottleRefillPlanningEs() {
       <p style={articleTextStyle}>
         Empieza por tu necesidad total de carbohidratos y de líquido para toda la distancia (Carb
         Fueling calcula ambas a partir de tu ruta y de las condiciones). Compárala con lo que cabe
-        realmente en tus bidones y flasks. Todo lo que falte tiene que salir de algún punto del
-        camino: una tienda, un avituallamiento o una fuente.
+        realmente en tus recipientes. Todo lo que falte tiene que salir de algún punto del camino:
+        una tienda, un avituallamiento o una fuente.
       </p>
       <img
         src={assetHref('/faq/bottle-refill-planning/shop-stops.png')}

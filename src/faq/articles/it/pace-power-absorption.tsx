@@ -37,12 +37,12 @@ export default function PacePowerAbsorptionIt() {
         forte aumenta quanto ti serve, ma non aumenta automaticamente quanto puoi assumere.
       </p>
       <p style={articleTextStyle}>
-        Questo cambia all'estremo della scala di sforzo. Sopra circa l'80-90% dello sforzo massimo
-        (scatti duri, o gara a soglia o oltre), il corpo devia il flusso sanguigno dall'intestino
-        verso i muscoli che lavorano e la pelle. Se all'intestino arriva meno sangue, lo svuotamento
-        gastrico e l'assorbimento rallentano. Con sforzi davvero massimali, il tuo limite può calare
-        proprio quando il fabbisogno è più alto. Questo disallineamento spiega in buona parte perché
-        gli sforzi molto duri finiscono così spesso con problemi di stomaco.
+        Questo cambia solo al limite estremo della scala di sforzo. Sopra circa l'80-90% dello
+        sforzo massimo (scatti duri, o gara a soglia o oltre), il corpo devia il flusso sanguigno
+        dall'intestino verso i muscoli che lavorano e la pelle. Se all'intestino arriva meno sangue,
+        lo svuotamento gastrico e l'assorbimento rallentano. Con sforzi davvero massimali, il tuo
+        limite può calare proprio quando il fabbisogno è più alto. Questo disallineamento spiega in
+        buona parte perché gli sforzi molto duri finiscono così spesso con problemi di stomaco.
       </p>
       <p style={articleTextStyle}>
         Nella maggior parte del ciclismo di endurance (sforzi costanti, da moderati a duri, di più
