@@ -14,13 +14,7 @@ export interface KnownIssue {
 // prettier-ignore
 export const KNOWN_ISSUES: KnownIssue[] = [
   // dashes
-  { file: 'src/faq/articles/de/what-the-chart-shows.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/articles/en/what-the-chart-shows.tsx', check: 'dashes', note: '4 paragraphs over the limit, 6 pause dashes' },
-  { file: 'src/faq/articles/es/what-the-chart-shows.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/it/what-the-chart-shows.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/pl/what-the-chart-shows.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/registry.ts#malto-fructose-blend.en', check: 'dashes', note: '1 paragraph over the limit, 1 pause dashes' },
-  { file: 'src/faq/registry.ts#what-the-chart-shows.en', check: 'dashes', note: '1 paragraph over the limit, 1 pause dashes' },
   { file: 'src/i18n/strings.ts#de.ft*', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/i18n/strings.ts#en.ft*', check: 'dashes', note: '2 paragraphs over the limit, 3 pause dashes' },
   { file: 'src/i18n/strings.ts#es.ft*', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
