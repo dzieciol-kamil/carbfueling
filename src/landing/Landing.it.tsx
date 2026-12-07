@@ -504,8 +504,8 @@ export default function LandingIt() {
           <div className="landing-cluster">
             <h2 className="landing-q">
               Gel e bevande isotoniche <br />
-              ti svuotano il portafoglio <br />
-              in silenzio, anche se non vuoi <br />
+              ti svuotano il portafoglio, <br />
+              anche se non vuoi <br />
               rinunciarci?
             </h2>
             <figure className="landing-shot">
@@ -516,12 +516,12 @@ export default function LandingIt() {
               <img
                 className="is-light"
                 src={assetHref('/landing/mix.png')}
-                alt="Pannello Mix e borracce: la ricetta isotonica, misurata in miele, sale e limone"
+                alt="Pannello Mix: la ricetta della bevanda isotonica, con dosi misurate di miele, sale e limone"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/mix-dark.png')}
-                alt="Pannello Mix e borracce: la ricetta isotonica, misurata in miele, sale e limone"
+                alt="Pannello Mix: la ricetta della bevanda isotonica, con dosi misurate di miele, sale e limone"
               />
             </figure>
           </div>
@@ -553,12 +553,12 @@ export default function LandingIt() {
               <img
                 className="is-light"
                 src={assetHref('/landing/chart.png')}
-                alt="Il grafico di pianificazione, che mostra il divario tra carboidrati assorbiti e bruciati"
+                alt="Il grafico di pianificazione, che mostra il divario tra i carboidrati assorbiti e il fabbisogno"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/chart-dark.png')}
-                alt="Il grafico di pianificazione, che mostra il divario tra carboidrati assorbiti e bruciati"
+                alt="Il grafico di pianificazione, che mostra il divario tra i carboidrati assorbiti e il fabbisogno"
               />
             </figure>
           </div>
@@ -616,7 +616,7 @@ export default function LandingIt() {
               href={faqHref('it')}
               style={{ fontSize: 13, fontWeight: 600, color: 'var(--muted-2)', marginTop: 4 }}
             >
-              Curioso di sapere perché funziona? Leggi le FAQ →
+              Ti incuriosisce sapere perché funziona? Leggi le FAQ →
             </a>
           </div>
         </section>

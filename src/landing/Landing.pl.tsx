@@ -467,7 +467,7 @@ export default function LandingPl() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h1 className="landing-q">
-              Jeździsz na rowerze, biegasz, czy uprawiasz inny sport, <br />w którym musisz
+              Jeździsz na rowerze, biegasz czy uprawiasz inny sport, <br />w którym musisz
               uzupełniać energię w trakcie <br />
               wysiłku?
             </h1>
@@ -502,8 +502,7 @@ export default function LandingPl() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h2 className="landing-q">
-              Czujesz, jak żele czy izotoniki drenują Twój portfel, <br />a nie chcesz z nich
-              rezygnować?
+              Odczuwasz po kieszeni ceny żeli czy izotoników, <br />a nie chcesz z nich rezygnować?
             </h2>
             <figure className="landing-shot">
               <figcaption className="landing-cap">
@@ -512,12 +511,12 @@ export default function LandingPl() {
               <img
                 className="is-light"
                 src={assetHref('/landing/mix.png')}
-                alt="Panel mieszanki: przepis na izotonik i żel odmierzony miodem, solą i cytryną"
+                alt="Panel mieszanki: przepis na izotonik z odmierzonych ilości miodu, soli i cytryny"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/mix-dark.png')}
-                alt="Panel mieszanki: przepis na izotonik i żel odmierzony miodem, solą i cytryną"
+                alt="Panel mieszanki: przepis na izotonik z odmierzonych ilości miodu, soli i cytryny"
               />
             </figure>
           </div>
@@ -536,7 +535,7 @@ export default function LandingPl() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h2 className="landing-q">
-              A może złapałeś kiedyś bombę i zastanawiasz się, <br />
+              A może dopadła Cię kiedyś bomba i zastanawiasz się, <br />
               jak temu przeciwdziałać?
             </h2>
             <figure className="landing-shot">
@@ -546,12 +545,12 @@ export default function LandingPl() {
               <img
                 className="is-light"
                 src={assetHref('/landing/chart.png')}
-                alt="Wykres planu pokazujący lukę między wchłoniętymi a spalonymi węglowodanami"
+                alt="Wykres planu pokazujący lukę między wchłoniętymi węglowodanami a zapotrzebowaniem"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/chart-dark.png')}
-                alt="Wykres planu pokazujący lukę między wchłoniętymi a spalonymi węglowodanami"
+                alt="Wykres planu pokazujący lukę między wchłoniętymi węglowodanami a zapotrzebowaniem"
               />
             </figure>
           </div>

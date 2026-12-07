@@ -551,7 +551,7 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Limit wchłaniania',
     capNote: 'Limit wchłaniania: ',
     capNote2:
-      ' — tyle maksymalnie na godzinę wchłonie Twoje jelito, obojętnie ile zjesz; nadwyżka nie znika, tylko czeka w żołądku. Rośnie, gdy mieszasz glukozę z fruktozą, bo mają osobne drogi wchłaniania (glukoza ok. 60 g/h, fruktoza dokłada do tego ok. 30 g/h) — dlatego liczę go z Twojej proporcji maltodekstryna:fruktoza (Jeukendrup, przegląd 2010–2014).',
+      ' — tyle maksymalnie na godzinę wchłonie jelito, obojętnie ile zjesz; nadwyżka nie znika, tylko czeka w żołądku. Limit rośnie, gdy mieszasz glukozę z fruktozą, bo mają osobne drogi wchłaniania (glukoza ok. 60 g/h, fruktoza dokłada do tego ok. 30 g/h), dlatego liczę go z Twojej proporcji maltodekstryna:fruktoza (Jeukendrup, przegląd 2010–2014).',
     capNoteFluid:
       'Limit wchłaniania: ok. 900 ml/h — tyle żołądek średnio oddaje do jelita w wysiłku (przerywana linia); u konkretnej osoby to realnie ±kilkaset ml, zależnie od intensywności i wytrenowania jelita. Powyżej tego tempa linia robi się coraz bardziej żółta, potem pomarańczowa i czerwona — to sygnał rosnącego ryzyka zalegania i dyskomfortu, nie twardy limit. Do sumy nawodnienia i tak liczy się tylko tyle, ile żołądek zdążył przepuścić, zanim trasa się skończyła.',
     tAbsorbed: 'Wchłonięte',
@@ -714,7 +714,7 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling liczy, ile węglowodanów i płynów zabrać na trasę — z dystansu, tempa, wagi, intensywności i temperatury — a potem rozkłada je na bidony, flaski i jedzenie w czasie. Plan, sprzęt i lista produktów zapisują się w tej przeglądarce.',
+      'Carb Fueling liczy, ile węglowodanów i płynów zabrać na trasę (z dystansu, tempa i intensywności, a płyny także z wagi i temperatury), a potem rozkłada je na bidony, flaski i jedzenie w czasie. Plan, sprzęt i lista produktów zapisują się w tej przeglądarce.',
     ftPrivacy:
       'Bez konta, bez serwera, bez cookies. Anonimowe liczniki odwiedzin (GoatCounter) — bez śledzenia Cię między stronami.',
     ftLegal: 'Zastrzeżenie prawne',
@@ -1135,7 +1135,7 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Absorption limit',
     capNote: 'Absorption limit: ',
     capNote2:
-      " — that's the most your gut can absorb per hour no matter how much you eat; anything above it doesn't vanish, it just waits in the stomach. It goes up when you mix glucose and fructose, since they're absorbed through separate routes (glucose ~60 g/h, fructose adds ~30 g/h on top) — that's why it's derived from your maltodextrin:fructose ratio (Jeukendrup, 2010–2014 reviews).",
+      ". That's the most your gut can absorb per hour no matter how much you eat; anything above it doesn't vanish but waits in the stomach. The limit goes up when you mix glucose and fructose, since they're absorbed through separate routes (glucose ~60 g/h, fructose adds ~30 g/h on top), which is why it's derived from your maltodextrin:fructose ratio (Jeukendrup, 2010–2014 reviews).",
     capNoteFluid:
       'Absorption limit: ~900 ml/h — roughly how fast the stomach passes fluid on to the gut under load (dashed line); the real number varies by a few hundred ml either way depending on intensity and gut training. Above that pace the line shifts from yellow to orange to red — a comfort-risk signal, not a hard cutoff. Your hydration total still only counts what the stomach had time to clear before the ride ended.',
     tAbsorbed: 'Absorbed',
@@ -1297,9 +1297,9 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling works out how many carbs and how much fluid to take on a ride — from distance, pace, weight, intensity and temperature — then spreads them across bottles, flasks and food over time. Your plan, gear and product list stay in this browser.',
+      'Carb Fueling works out how many carbs and how much fluid to take on a ride (from distance, pace and intensity, plus weight and temperature for fluid), then spreads them across bottles, flasks and food over time. Your plan, gear and product list are saved in this browser.',
     ftPrivacy:
-      'No account, no server, no cookies. Anonymous, cookieless visit counts (GoatCounter) — no cross-site tracking.',
+      'No account, no server, no cookies. Anonymous visit counts (GoatCounter), no cross-site tracking.',
     ftLegal: 'Disclaimer',
     ftLegalBody:
       'This is an educational planning aid — not medical, dietary or coaching advice, and no substitute for a professional. All figures are estimates based on averaged models; your real requirement, gut tolerance, hydration status and response to effort may differ significantly. You use the app on your own responsibility and entirely at your own risk. The author accepts no liability for any health consequences, injury, damage, loss or decisions made on the basis of these results — and specifically takes no responsibility for your health or life. If you have a medical condition (including diabetes, kidney, heart or gastrointestinal disease), take medication, are pregnant, or are preparing for a long or very hard event, discuss your fuelling plan with a doctor or sports dietitian. Never ignore symptoms: if you feel dizzy, nauseous, disoriented, cramping, or suspect hyponatraemia, stop and seek help. The app is provided "as is", without warranty of any kind.',
@@ -1714,7 +1714,7 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Aufnahmeobergrenze',
     capNote: 'Aufnahmeobergrenze: ',
     capNote2:
-      ' — so viel nimmt dein Darm maximal pro Stunde auf, egal wie viel du isst; der Überschuss verschwindet nicht, sondern wartet im Magen. Sie steigt, wenn du Glukose und Fruktose mischst, da sie über getrennte Wege aufgenommen werden (Glukose ca. 60 g/h, Fruktose legt ca. 30 g/h obendrauf) — deshalb wird sie aus deinem Verhältnis Maltodextrin:Fruktose berechnet (Jeukendrup, Übersichtsarbeiten 2010–2014).',
+      ' — so viel nimmt dein Darm maximal pro Stunde auf, egal wie viel du isst; der Überschuss verschwindet nicht, sondern wartet im Magen. Die Obergrenze steigt, wenn du Glukose und Fruktose mischst, da beide über getrennte Wege aufgenommen werden (Glukose ca. 60 g/h, Fruktose legt ca. 30 g/h obendrauf). Deshalb wird sie aus deinem Verhältnis Maltodextrin:Fruktose berechnet (Jeukendrup, Übersichtsarbeiten 2010–2014).',
     capNoteFluid:
       'Aufnahmeobergrenze: ca. 900 ml/h — so schnell gibt der Magen unter Belastung im Schnitt Flüssigkeit an den Darm weiter (gestrichelte Linie); real schwankt das je nach Intensität und Darmtraining um einige hundert ml. Oberhalb dieses Tempos wird die Linie zunehmend gelb, dann orange und rot — ein Signal für steigendes Risiko, kein harter Grenzwert. In die Flüssigkeitssumme zählt trotzdem nur, was der Magen bis zum Ende der Strecke tatsächlich weitergeben konnte.',
     tAbsorbed: 'Aufgenommen',
@@ -1877,10 +1877,10 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling berechnet, wie viele Kohlenhydrate und wie viel Flüssigkeit du auf die Strecke mitnimmst — aus Distanz, Tempo, Gewicht, Intensität und Temperatur — und verteilt sie dann zeitlich auf Flaschen, Flasks und Essen. Dein Plan, deine Ausrüstung und deine Produktliste bleiben in diesem Browser gespeichert.',
+      'Carb Fueling berechnet, wie viele Kohlenhydrate und wie viel Flüssigkeit auf die Strecke mitzunehmen sind (aus Distanz, Tempo und Intensität, für die Flüssigkeit auch aus Gewicht und Temperatur), und verteilt sie dann zeitlich auf Flaschen, Flasks und Essen. Dein Plan, deine Ausrüstung und deine Produktliste bleiben in diesem Browser gespeichert.',
     ftSources2: 'Schweißverlust: eine Schätzung aus Gewicht, Intensität und Temperatur.',
     ftPrivacy:
-      'Kein Konto, kein Server, keine Cookies. Anonyme, cookiefreie Besucherzählung (GoatCounter) — kein seitenübergreifendes Tracking.',
+      'Kein Konto, kein Server, keine Cookies. Anonyme Besucherzählung (GoatCounter) — kein seitenübergreifendes Tracking.',
     ftLegal: 'Haftungsausschluss',
     ftLegalBody:
       'Dies ist ein Hilfsmittel für Aufklärung und Planung — keine medizinische, ernährungswissenschaftliche oder trainingsbezogene Beratung und kein Ersatz für eine Fachperson. Alle Werte sind Schätzungen auf Basis gemittelter Modelle; dein tatsächlicher Bedarf, deine Magen-Darm-Toleranz, dein Hydratationsstatus und deine Reaktion auf Belastung können davon erheblich abweichen. Du nutzt die App in eigener Verantwortung und ausschließlich auf eigenes Risiko. Der Autor übernimmt keine Haftung für gesundheitliche Folgen, Verletzungen, Schäden, Verluste oder Entscheidungen, die auf Grundlage dieser Ergebnisse getroffen werden — insbesondere übernimmt er keine Verantwortung für deine Gesundheit oder dein Leben. Wenn du eine Erkrankung hast (u. a. Diabetes, Nieren-, Herz- oder Magen-Darm-Erkrankungen), Medikamente einnimmst, schwanger bist oder dich auf einen langen oder sehr intensiven Wettkampf vorbereitest, besprich deinen Ernährungsplan mit ärztlichem Fachpersonal oder einer Sporternährungsberatung. Ignoriere keine Symptome: Bei Schwindel, Übelkeit, Verwirrtheit, Krämpfen oder Verdacht auf Hyponatriämie brich die Belastung ab und hol dir Hilfe. Die App wird „wie besehen“ bereitgestellt, ohne jegliche Gewährleistung.',
@@ -2299,7 +2299,7 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Limite di assorbimento',
     capNote: 'Limite di assorbimento: ',
     capNote2:
-      " — è il massimo che il tuo intestino può assorbire in un'ora, qualunque cosa tu mangi; l'eccedenza non sparisce, resta ad aspettare nello stomaco. Sale se mescoli glucosio e fruttosio, perché vengono assorbiti da due vie separate (glucosio ca. 60 g/h, il fruttosio aggiunge ca. 30 g/h) — per questo è calcolato dal tuo rapporto maltodestrine:fruttosio (Jeukendrup, rassegne 2010–2014).",
+      " — è il massimo che il tuo intestino può assorbire in un'ora, indipendentemente da quanto mangi; l'eccedenza non sparisce, resta ad aspettare nello stomaco. Il limite sale se mescoli glucosio e fruttosio, perché vengono assorbiti attraverso due vie separate (glucosio ca. 60 g/h, il fruttosio aggiunge ca. 30 g/h). Per questo è calcolato dal tuo rapporto maltodestrine:fruttosio (Jeukendrup, rassegne 2010–2014).",
     capNoteFluid:
       "Limite di assorbimento: ca. 900 ml/h — è più o meno la velocità con cui lo stomaco passa liquido all'intestino sotto sforzo (linea tratteggiata); nella pratica varia di qualche centinaio di ml a seconda di intensità e allenamento intestinale. Sopra questo ritmo la linea passa dal giallo all'arancione al rosso — un segnale di rischio crescente, non un limite netto. Nel totale di idratazione conta comunque solo ciò che lo stomaco ha fatto in tempo a smaltire prima della fine del percorso.",
     tAbsorbed: 'Assorbito',
@@ -2462,9 +2462,9 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      "Carb Fueling calcola quanti carboidrati e quanto liquido portare su un percorso — da distanza, ritmo, peso, intensità e temperatura — e poi li distribuisce nel tempo tra borracce, flask e cibo. Il tuo piano, l'attrezzatura e la lista prodotti restano salvati in questo browser.",
+      "Carb Fueling calcola quanti carboidrati e quanto liquido portare su un percorso (in base a distanza, ritmo e intensità, e per il liquido anche a peso e temperatura), e poi li distribuisce nel tempo tra borracce, flask e cibo. Il tuo piano, l'attrezzatura e la lista prodotti restano salvati in questo browser.",
     ftPrivacy:
-      'Nessun account, nessun server, nessun cookie. Conteggio visite anonimo e senza cookie (GoatCounter) — nessun tracciamento tra siti.',
+      'Nessun account, nessun server, nessun cookie. Conteggio visite anonimo (GoatCounter) — nessun tracciamento tra siti.',
     ftLegal: 'Note legali',
     ftLegalBody:
       "Questo è uno strumento educativo e di pianificazione — non è un consiglio medico, dietetico o di allenamento e non sostituisce un professionista. Tutti i valori sono stime basate su modelli medi; il tuo reale fabbisogno, la tolleranza intestinale, lo stato di idratazione e la risposta allo sforzo possono differire in modo significativo. Usi l'app sotto la tua responsabilità e a tuo esclusivo rischio. L'autore non si assume alcuna responsabilità per conseguenze sulla salute, infortuni, danni, perdite o decisioni prese sulla base di questi risultati — in particolare non risponde della tua salute o della tua vita. Se hai una condizione medica (tra cui diabete, malattie renali, cardiache o gastrointestinali), assumi farmaci, sei incinta o ti stai preparando per un evento lungo o molto intenso, discuti il tuo piano alimentare con un medico o un dietista sportivo. Non ignorare i sintomi: in caso di vertigini, nausea, disorientamento, crampi o sospetta iponatriemia, fermati e cerca aiuto. L'app viene fornita «così com'è», senza alcuna garanzia.",
@@ -2884,7 +2884,7 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Límite de absorción',
     capNote: 'Límite de absorción: ',
     capNote2:
-      ' — es lo máximo que tu intestino puede absorber por hora, comas lo que comas; lo que lo supera no desaparece, simplemente espera en el estómago. Sube cuando combinas glucosa y fructosa, porque se absorben por vías distintas (glucosa ~60 g/h, la fructosa suma ~30 g/h más) — por eso se calcula a partir de tu proporción maltodextrina:fructosa (revisiones de Jeukendrup, 2010–2014).',
+      ' — es lo máximo que tu intestino puede absorber por hora, por mucho que comas; lo que lo supera no desaparece, sino que espera en el estómago. El límite sube cuando combinas glucosa y fructosa, porque se absorben por vías distintas (glucosa ~60 g/h, la fructosa suma ~30 g/h más). Por eso se calcula a partir de tu proporción maltodextrina:fructosa (revisiones de Jeukendrup, 2010–2014).',
     capNoteFluid:
       'Límite de absorción: ~900 ml/h — aproximadamente la velocidad a la que el estómago pasa líquido al intestino durante el esfuerzo (línea discontinua); la cifra real varía unos cientos de ml arriba o abajo según la intensidad y el entrenamiento intestinal. Por encima de ese ritmo la línea pasa de amarillo a naranja y a rojo — una señal de riesgo de molestias, no un corte estricto. Tu total de hidratación solo cuenta lo que el estómago tuvo tiempo de vaciar antes de terminar.',
     tAbsorbed: 'Absorbido',
@@ -3048,9 +3048,9 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling calcula cuántos carbohidratos y cuánto líquido llevar en una salida — a partir de la distancia, el ritmo, el peso, la intensidad y la temperatura — y luego los reparte en el tiempo entre bidones, flasks y comida. Tu plan, tu equipo y tu lista de productos se quedan en este navegador.',
+      'Carb Fueling calcula cuántos carbohidratos y cuánto líquido llevar en una salida (a partir de la distancia, el ritmo y la intensidad, y para el líquido también del peso y la temperatura), y luego los reparte en el tiempo entre bidones, flasks y comida. Tu plan, tu equipo y tu lista de productos se guardan en este navegador.',
     ftPrivacy:
-      'Sin cuenta, sin servidor, sin cookies. Recuento anónimo de visitas sin cookies (GoatCounter) — sin seguimiento entre sitios.',
+      'Sin cuenta, sin servidor, sin cookies. Recuento anónimo de visitas (GoatCounter) — sin seguimiento entre sitios.',
     ftLegal: 'Aviso legal',
     ftLegalBody:
       'Esto es una ayuda educativa para planificar — no es consejo médico, dietético ni de entrenamiento, y no sustituye a un profesional. Todas las cifras son estimaciones basadas en modelos promedio; tu necesidad real, tu tolerancia intestinal, tu estado de hidratación y tu respuesta al esfuerzo pueden diferir notablemente. Usas la app bajo tu propia responsabilidad y por tu cuenta y riesgo. El autor no acepta ninguna responsabilidad por consecuencias para la salud, lesiones, daños, pérdidas o decisiones tomadas a partir de estos resultados — y, en concreto, no asume ninguna responsabilidad por tu salud ni por tu vida. Si tienes una enfermedad (como diabetes o enfermedades renales, cardíacas o gastrointestinales), tomas medicación, estás embarazada o te preparas para una prueba larga o muy dura, consulta tu plan de alimentación con un médico o un dietista deportivo. No ignores nunca los síntomas: si sientes mareo, náuseas, desorientación, calambres o sospechas una hiponatremia, para y busca ayuda. La app se ofrece «tal cual», sin garantía de ningún tipo.',

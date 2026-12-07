@@ -32,35 +32,35 @@ const LANDING_META = {
   en: {
     title: 'Carb Fueling — carbohydrate & hydration planner',
     description:
-      'Plan how many carbs and how much fluid to take on a ride, and how to spread them across bottles, flasks and food over time. Free, no account, runs in your browser.',
+      'Plan how many carbs and how much fluid to take on a ride, and how to spread them over time. Free, no account, runs in your browser.',
     jsonLdDescription:
       'Plan how many carbs and how much fluid to take on a ride, and how to spread them across bottles, flasks and food over time.',
   },
   pl: {
     title: 'Carb Fueling — planer węglowodanów i nawodnienia',
     description:
-      'Zaplanuj, ile węglowodanów i płynów zabrać na trasę, i jak rozłożyć je w czasie. Za darmo, bez konta, działa w przeglądarce.',
+      'Zaplanuj, ile węglowodanów i płynów zabrać na trasę i jak rozłożyć je w czasie. Za darmo, bez konta, działa w przeglądarce.',
     jsonLdDescription:
-      'Zaplanuj, ile węglowodanów i płynów zabrać na trasę, i jak rozłożyć je na bidony, flaszki i jedzenie w czasie.',
+      'Zaplanuj, ile węglowodanów i płynów zabrać na trasę i jak rozłożyć je na bidony, flaski i jedzenie w czasie.',
   },
   de: {
     title: 'Carb Fueling — Kohlenhydrat- und Flüssigkeitsplaner',
     description:
-      'Plane, wie viele Kohlenhydrate und wie viel Flüssigkeit du auf eine Fahrt mitnimmst, und wie du sie über die Zeit verteilst. Kostenlos, kein Konto, läuft im Browser.',
+      'Plane, wie viele Kohlenhydrate und wie viel Flüssigkeit du auf eine Fahrt mitnimmst und wie du sie über die Zeit verteilst. Kostenlos, kein Konto, läuft im Browser.',
     jsonLdDescription:
-      'Plane, wie viele Kohlenhydrate und wie viel Flüssigkeit du auf eine Fahrt mitnimmst, und wie du sie auf Flaschen, Flasks und Essen über die Zeit verteilst.',
+      'Plane, wie viele Kohlenhydrate und wie viel Flüssigkeit du auf eine Fahrt mitnimmst und wie du sie auf Flaschen, Flasks und Essen über die Zeit verteilst.',
   },
   it: {
     title: 'Carb Fueling — pianificatore di carboidrati e idratazione',
     description:
-      "Pianifica quanti carboidrati e quanto liquido portare su un giro, e come distribuirli nel tempo tra borracce, flask e cibo. Gratis, senza account, funziona nel browser.",
+      'Pianifica quanti carboidrati e quanto liquido portare su un giro, e come distribuirli nel tempo. Gratis, senza account, funziona nel browser.',
     jsonLdDescription:
       "Pianifica quanti carboidrati e quanto liquido portare su un giro, e come distribuirli tra borracce, flask e cibo nel tempo.",
   },
   es: {
     title: 'Carb Fueling — planificador de carbohidratos e hidratación',
     description:
-      'Planifica cuántos carbohidratos y cuánto líquido llevar en una salida, y cómo repartirlos en el tiempo entre bidones, flasks y comida. Gratis, sin cuenta, funciona en tu navegador.',
+      'Planifica cuántos carbohidratos y cuánto líquido llevar en una salida, y cómo repartirlos en el tiempo. Gratis, sin cuenta, funciona en tu navegador.',
     jsonLdDescription:
       'Planifica cuántos carbohidratos y cuánto líquido llevar en una salida, y cómo repartirlos entre bidones, flasks y comida a lo largo del tiempo.',
   },
