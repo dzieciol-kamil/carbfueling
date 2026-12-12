@@ -21,13 +21,13 @@ export default function MaltoFructoseBlendDe() {
         gelangt.
       </p>
       <p style={articleTextStyle}>
-        Dieser Transporter heißt SGLT1, und seine Kapazität ist von vornherein begrenzt — auf ca. 60
-        g pro Stunde, egal in welcher Form du die Glukose trinkst. Den Mechanismus dieser Grenze —
-        und wie ein zweiter Transporter sie anheben kann — beschreiben wir genauer im{' '}
+        Dieser Transporter heißt SGLT1, und seine Kapazität ist von vornherein auf ca. 60 g pro
+        Stunde begrenzt, egal in welcher Form du die Glukose trinkst. Wie diese Grenze zustande
+        kommt und wie ein zweiter Transporter sie anheben kann, beschreiben wir genauer im{' '}
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           Artikel über die Glukose/Fruktose-Transporter-Mischung
         </a>
-        . Kurz gesagt: reines Maltodextrin bleibt, egal wie du es dosierst, bei ca. 60 g/h stehen.
+        . Reines Maltodextrin bleibt, wie auch immer du es dosierst, bei ca. 60 g/h stehen.
       </p>
       <p style={articleTextStyle}>
         Deshalb bestehen die meisten heutigen Gele und Getränkemischungen nicht mehr nur aus
@@ -37,23 +37,23 @@ export default function MaltoFructoseBlendDe() {
         Kohlenhydrate gleichzeitig ins Blut gelangen können.
       </p>
       <p style={articleTextStyle}>
-        Das Verhältnis zwischen beiden spielt eine Rolle. Ein guter Ausgangspunkt sind ca. 2 Teile
-        glukosebasiertes Kohlenhydrat auf 1 Teil Fruktose nach Gewicht — dasselbe Verhältnis wie
-        beim Preset „Izo“ in dieser App. Dieses Verhältnis nutzt fast die gesamte Kapazität von
-        SGLT1 und fügt gleichzeitig genug Fruktose hinzu, damit auch GLUT5 voll ausgelastet wird.
+        Das Verhältnis zwischen beiden spielt eine Rolle: Ein guter Ausgangspunkt sind ca. 2 Teile
+        glukosebasiertes Kohlenhydrat auf 1 Teil Fruktose nach Gewicht. Dasselbe Verhältnis hat in
+        dieser App das Preset „Izo“. Dieses Verhältnis nutzt fast die gesamte Kapazität von SGLT1
+        und fügt gleichzeitig genug Fruktose hinzu, damit auch GLUT5 voll ausgelastet wird.
       </p>
       <p style={articleTextStyle}>
-        Auch die Übertreibung in die andere Richtung hat ihren Preis. GLUT5 hat eine niedrigere
-        Obergrenze als SGLT1 — enthält der Mix also zu viel Fruktose, wird ein Teil davon nicht
-        rechtzeitig aufgenommen. Diese überschüssige Fruktose bleibt im Darm und beginnt zu gären —
-        eine häufige Ursache für Blähungen, Gase und Magenkrämpfe auf langen Fahrten.
+        Übertreibst du es in die andere Richtung, hat das ebenfalls seinen Preis. GLUT5 hat eine
+        niedrigere Obergrenze als SGLT1. Enthält der Mix also zu viel Fruktose, wird ein Teil davon
+        nicht rechtzeitig aufgenommen. Diese überschüssige Fruktose bleibt im Darm und beginnt zu
+        gären — eine häufige Ursache für Blähungen, Gase und Magenkrämpfe auf langen Fahrten.
       </p>
       <p style={articleTextStyle}>
         Deshalb lohnt es sich, die Zutatenliste eines Gels oder Pulvers zu lesen und nicht nur die
         Werbeaussagen auf der Verpackung. Begriffe wie „komplexe Kohlenhydrate“ oder „langsam
-        freigesetzte Energie“ auf der Verpackung sagen nicht, ob drin reines Maltodextrin oder eine
-        Maltodextrin-Fruktose-Mischung steckt — und genau dieser Unterschied entscheidet, wie viel
-        du tatsächlich pro Stunde aufnimmst.
+        freigesetzte Energie“ sagen nicht, ob drin reines Maltodextrin oder eine
+        Maltodextrin-Fruktose-Mischung steckt. Und genau dieser Unterschied entscheidet, wie viel du
+        tatsächlich pro Stunde aufnimmst.
       </p>
       <p style={articleSourcesStyle}>
         Quellen:{' '}
