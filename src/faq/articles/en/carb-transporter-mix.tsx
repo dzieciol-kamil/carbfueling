@@ -13,16 +13,16 @@ export default function CarbTransporterMixEn() {
     <FaqLayout lang="en" slug="carb-transporter-mix">
       <h1 style={articleH1Style}>Why can't you absorb more than ~90g of carbs per hour?</h1>
       <p style={articleTextStyle}>
-        Your gut absorbs sugar through two separate doors — two different transport proteins built
+        Your gut absorbs sugar through two separate doors: two different transport proteins built
         into the intestinal wall. Glucose uses one, called SGLT1; fructose uses another, called
         GLUT5. Because they're physically separate systems, each has its own independent speed
         limit.
       </p>
       <p style={articleTextStyle}>
-        SGLT1 can move about 60g of glucose per hour, no matter how much glucose you drink — it's an
-        active, sodium-linked carrier that simply saturates at that rate. Drink only glucose gels or
-        plain maltodextrin, and 60g/h is your hard ceiling — extra sugar just sits in your stomach
-        and causes bloating or cramps.
+        SGLT1 can move about 60g of glucose per hour, no matter how much glucose you drink. It's an
+        active, sodium-linked carrier that saturates at that rate. Drink only glucose gels or plain
+        maltodextrin, and 60g/h is your hard ceiling. Extra sugar sits in your stomach and causes
+        bloating or cramps.
       </p>
       <p style={articleTextStyle}>
         GLUT5 handles fructose on a separate route, good for about another 30g per hour (see{' '}
@@ -33,12 +33,12 @@ export default function CarbTransporterMixEn() {
         glucose-fructose blends push the realistic ceiling up to around 90g per hour.
       </p>
       <p style={articleTextStyle}>
-        This isn't just theory — it's been measured directly. Exercise physiologists track it with
-        dual-tracer feeding trials, using labelled sugars to see how quickly ingested carbohydrate
-        actually shows up as fuel being burned (exogenous carbohydrate oxidation). Research on
-        combined glucose-fructose feeding (Jeukendrup, 2010) found that pairing carb sources that
-        use different transporters — what he called "multiple transportable carbohydrates" — lets
-        riders oxidize carbs roughly 50% faster than glucose alone — the ~60g/h vs ~90g/h gap
+        Direct measurements back the theory up. Exercise physiologists track this with dual-tracer
+        feeding trials, using labeled sugars to see how quickly ingested carbohydrate actually shows
+        up as fuel being burned (exogenous carbohydrate oxidation). Research on combined
+        glucose-fructose feeding (Jeukendrup, 2010) found that pairing carb sources that use
+        different transporters (what he called "multiple transportable carbohydrates") lets riders
+        oxidize carbs roughly 50% faster than glucose alone. That's the ~60g/h vs ~90g/h gap
         described above (lab studies have measured up to ~105g/h).
       </p>
       <img
@@ -47,9 +47,9 @@ export default function CarbTransporterMixEn() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        The ratio matters. Too much fructose and you waste the glucose door's capacity; too little
-        and you waste the fructose door's. A 2:1 glucose-to-fructose ratio by weight is a good
-        starting point for most riders — that's the preset labeled "Izo" in Carb Fueling.
+        The ratio is important: too much fructose wastes the glucose door's capacity, too little
+        wastes the fructose door's. A 2:1 glucose-to-fructose ratio by weight is a good starting
+        point for most riders. In Carb Fueling, that's the preset labeled "Izo".
       </p>
       <p style={articleTextStyle}>
         Carb Fueling calculates your personal ceiling from the mix ratio you set, and shows it live
