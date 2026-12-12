@@ -66,10 +66,10 @@ export default function GutTrainingCarbToleranceEn() {
       </p>
       <p style={articleTextStyle}>
         Once you know your current trained ceiling, plan around it instead of guessing. Carb Fueling
-        shows your absorption cap live as you dial in your bottle and gel mix ratio, so you can
+        shows your absorption limit live as you dial in your bottle and gel mix ratio, so you can
         match it to what your gut has actually practiced, then build a fueling schedule that stays
         under it instead of overshooting on race day. One caveat: no matter how you dial in your
-        bottle and gel mix ratio, Carb Fueling's absorption cap tops out around 92g/h. That's a
+        bottle and gel mix ratio, Carb Fueling's absorption limit tops out around 92g/h. That's a
         deliberate safe default, not a hard physiological wall — a small number of very well-trained
         guts can push past it — but it's a sensible ceiling for the vast majority of riders.
       </p>
@@ -87,7 +87,7 @@ export default function GutTrainingCarbToleranceEn() {
       </p>
       <p>
         <a href={appHref('en')} style={articleLinkStyle}>
-          Check your absorption cap →
+          Check your absorption limit →
         </a>
       </p>
     </FaqLayout>

@@ -36,7 +36,7 @@ export default function WhatTheChartShowsEn() {
       />
       <p style={articleTextStyle}>
         No matter how much you eat, your gut can only push a limited amount of carbohydrate into
-        your bloodstream each hour. This is the absorption cap, and it shows up on the chart as a
+        your bloodstream each hour. This is the absorption limit, and it shows up on the chart as a
         flat ceiling line. With a good glucose-fructose blend, that ceiling sits at roughly 90g per
         hour for most riders — see{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
@@ -54,7 +54,7 @@ export default function WhatTheChartShowsEn() {
         requires each hour, based on how hard you're working at that point — climb a steep hill and
         it rises, roll down the other side and it drops. Against it sits "absorbed": how much
         carbohydrate your body has actually taken in and can use, held back by two things at once —
-        how much you've eaten, and the absorption cap. Even a well-fed rider can't push absorbed
+        how much you've eaten, and the absorption limit. Even a well-fed rider can't push absorbed
         past the ceiling. Watching these two lines side by side, hour by hour, is the core skill of
         reading this chart.
       </p>

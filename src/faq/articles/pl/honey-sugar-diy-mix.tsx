@@ -14,7 +14,7 @@ export default function HoneySugarDiyMixPl() {
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
           dlaczego nie wchłoniesz więcej niż ok. 90 g węglowodanów na godzinę
         </a>
-        : jelito ma dwoje osobnych „drzwi” na cukier, a użycie obu naraz podnosi Twój sufit
+        : jelito ma dwoje osobnych „drzwi” na cukier, a użycie obu naraz podnosi Twój limit
         wchłaniania.
       </p>
       <p style={articleTextStyle}>

@@ -34,7 +34,7 @@ export default function WhatTheChartShowsPl() {
       />
       <p style={articleTextStyle}>
         Bez względu na to, ile zjesz, Twoje jelito wpuści do krwiobiegu tylko ograniczoną ilość
-        węglowodanów na godzinę. To jest sufit wchłaniania i na wykresie widać go jako poziomą linię
+        węglowodanów na godzinę. To jest limit wchłaniania i na wykresie widać go jako poziomą linię
         ograniczenia. Przy dobrej mieszance glukozowo-fruktozowej ten sufit dla większości
         rowerzystów wynosi ok. 90 g na godzinę — zobacz,{' '}
         <a href={faqHref('pl', 'carb-transporter-mix')} style={articleLinkStyle}>
@@ -55,7 +55,7 @@ export default function WhatTheChartShowsPl() {
       </p>
       <p style={articleTextStyle}>
         Naprzeciw niej stoi „wchłonięte”: ile węglowodanów organizm faktycznie przyjął i może
-        wykorzystać, ograniczone jednocześnie dwiema rzeczami — tym, ile zjadłeś, i sufitem
+        wykorzystać, ograniczone jednocześnie dwiema rzeczami — tym, ile zjadłeś, i limitem
         wchłaniania. Nawet dobrze odżywiony rowerzysta nie przesunie linii obrazującej ilość
         wchłoniętych węglowodanów ponad sufit. Obserwowanie obu linii (zapotrzebowania i
         wchłoniętych) obok siebie, godzina po godzinie, to sedno czytania tego wykresu.
