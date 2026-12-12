@@ -12,10 +12,10 @@ export default function RiceCakeBarsEs() {
         <a href={faqHref('es', 'fueling-100km-vs-300km')} style={articleLinkStyle}>
           cómo alimentarse en 100 km frente a 300+ km
         </a>{' '}
-        señala que, tras suficientes horas, el mismo gel o la misma bebida que te sentaban bien al
-        principio pueden volverse difíciles de tragar — la fatiga del sabor. Los rice cakes son una
-        respuesta clásica a ese problema: una barrita de arroz densa y compacta, muy popular entre
-        los ciclistas de larga distancia y los ultrafondistas precisamente porque no sabe en
+        señala que, al cabo de bastantes horas, el mismo gel o la misma bebida que te sentaban bien
+        al principio pueden volverse difíciles de tragar — la fatiga del sabor. Los rice cakes son
+        una respuesta clásica a ese problema: una barrita de arroz densa y compacta, muy popular
+        entre los ciclistas de larga distancia y los ultrafondistas precisamente porque no sabe en
         absoluto a gel dulce ni a bebida isotónica.
       </p>
       <p style={articleTextStyle}>Receta, para 8 barritas:</p>
@@ -30,10 +30,10 @@ export default function RiceCakeBarsEs() {
       <p style={articleTextStyle}>
         Lava el arroz dos veces y cuécelo en unas 2,5 veces su volumen de agua durante 20 minutos;
         después incorpora la parte sólida de la leche de coco, los dátiles, el azúcar y la sal. Da
-        forma a la mezcla sobre papel de horno hasta obtener un bloque rectangular uniforme —
-        apretar unas tablas de cortar contra los lados ayuda a que los bordes queden rectos (también
-        puedes usar una bolsa con cierre zip y aplastarla con una tabla para formar una placa plana
-        que llene toda la bolsa) — y enfríala en la nevera o el congelador unas horas, hasta que se
+        forma a la mezcla sobre papel de horno hasta obtener un bloque rectangular uniforme. Apretar
+        unas tablas de cortar contra los lados ayuda a que los bordes queden rectos (también puedes
+        usar una bolsa con cierre zip y aplastarla con una tabla para formar una placa plana que
+        llene toda la bolsa). Luego enfríala en la nevera o el congelador unas horas, hasta que se
         endurezca. Córtala en 8 trozos iguales y envuélvelos uno a uno. Se conserva hasta 3 días en
         la nevera, o prácticamente sin límite en el congelador.
       </p>
@@ -54,15 +54,15 @@ export default function RiceCakeBarsEs() {
         necesitas solo un chute rápido de energía.
       </p>
       <p style={articleTextStyle}>
-        Una advertencia: esta receta en concreto sigue siendo dulce — de eso se encargan los dátiles
-        y el azúcar. Si tu problema es específicamente el empacho de dulce y no solo la textura del
-        gel, vale la pena reducir el azúcar o cambiar los dátiles por algo menos dulce. Un rice cake
+        Eso sí, esta receta en concreto sigue siendo dulce: de eso se encargan los dátiles y el
+        azúcar. Si tu problema es específicamente el empacho de dulce y no solo la textura del gel,
+        vale la pena reducir el azúcar o cambiar los dátiles por algo menos dulce. Un rice cake
         rompe mejor la monotonía cuando su sabor contrasta de verdad con lo que ya llevas en el
         bidón (algunos añaden beicon bien frito y picado).
       </p>
       <p>
         <a href={appHref('es')} style={articleLinkStyle}>
-          Añade rice cakes a tu plan →
+          Añade un rice cake a tu plan →
         </a>
       </p>
     </FaqLayout>

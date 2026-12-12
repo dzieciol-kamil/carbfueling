@@ -75,13 +75,13 @@ _dein-_ + Darm/Magen/Körper/Muskeln/Glykogen, 22 with the article.
 
 **DE-T2. Missing article (Polish has none)** · strong (a grammar slip). 5 hits.
 
-| file:line                            | verbatim                                                | same meaning                                                  |
-| ------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------------- |
-| `rice-cake-bars.tsx:16-17`           | „Rice Cake ist eine der klassischen Antworten“          | „Der Rice Cake ist eine der klassischen Antworten“            |
-| `rice-cake-bars.tsx:61`              | „und nicht nur die Konsistenz von Gel“                  | „und nicht nur die Konsistenz der Gels“                       |
-| `rice-cake-bars.tsx:62-63`           | „Der Sinn des Rice Cake als Abwechslung“                | „Als Abwechslung funktioniert der Rice Cake am besten, wenn…“ |
-| `rice-cake-bars.tsx:69`              | „Füge Rice Cake zu deinem Plan hinzu →“                 | „Füge Rice Cakes zu deinem Plan hinzu →“ (the `→` stays)      |
-| `sodium-electrolytes-cycling.tsx:34` | „was ohnehin schon in Gels oder Kohlenhydratmix steckt“ | „was ohnehin schon in Gels oder im Kohlenhydratmix steckt“    |
+| file:line                            | verbatim                                                | same meaning                                                        |
+| ------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------------------- |
+| `rice-cake-bars.tsx:16-17`           | „Rice Cake ist eine der klassischen Antworten“          | „Der Rice Cake ist eine der klassischen Antworten“                  |
+| `rice-cake-bars.tsx:61`              | „und nicht nur die Konsistenz von Gel“                  | „und nicht nur die Konsistenz der Gels“                             |
+| `rice-cake-bars.tsx:62-63`           | „Der Sinn des Rice Cake als Abwechslung“                | „Als Abwechslung funktioniert der Rice Cake am besten, wenn…“       |
+| `rice-cake-bars.tsx:69`              | „Füge Rice Cake zu deinem Plan hinzu →“                 | „Füge einen Rice Cake zu deinem Plan hinzu →“ (singular, `→` stays) |
+| `sodium-electrolytes-cycling.tsx:34` | „was ohnehin schon in Gels oder Kohlenhydratmix steckt“ | „was ohnehin schon in Gels oder im Kohlenhydratmix steckt“          |
 
 **DE-T3. _echt_ and _real_ for English "real" / Polish _realny_** · _weak alone_. 13 lines.
 

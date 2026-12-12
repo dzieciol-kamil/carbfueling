@@ -13,10 +13,10 @@ export default function RiceCakeBarsDe() {
           die Unterschiede zwischen Fueling auf 100 km und auf 300 km
         </a>{' '}
         schreiben wir, dass nach ein paar Stunden dasselbe Gel oder Getränk, das am Start noch gut
-        geschmeckt hat, kaum noch runtergehen will — das ist Geschmacksermüdung. Rice Cake ist eine
-        der klassischen Antworten auf dieses Problem: ein dichter, kompakter Reisriegel, beliebt bei
-        Langstrecken- und Ultrafahrern gerade weil er ganz anders schmeckt als ein süßes Gel oder
-        Iso-Getränk.
+        geschmeckt hat, kaum noch runtergehen will — das ist Geschmacksermüdung. Der Rice Cake ist
+        eine der klassischen Antworten auf dieses Problem: ein dichter, kompakter Reisriegel,
+        beliebt bei Langstrecken- und Ultrafahrern, gerade weil er ganz anders schmeckt als ein
+        süßes Gel oder Iso-Getränk.
       </p>
       <p style={articleTextStyle}>Rezept für 8 Portionen:</p>
       <ul style={{ ...articleTextStyle, paddingLeft: 20 }}>
@@ -32,10 +32,10 @@ export default function RiceCakeBarsDe() {
       <p style={articleTextStyle}>
         Den Reis wäschst du zweimal und kochst ihn etwa 20 Minuten in der 2,5-fachen Menge Wasser,
         dann rührst du den festen Teil der Kokosmilch, die Datteln, Zucker und Salz unter. Die Masse
-        formst du auf Backpapier zu einem gleichmäßigen, rechteckigen Block — Schneidebretter
-        seitlich angedrückt helfen, gerade Kanten hinzubekommen (du kannst auch einen Gefrierbeutel
+        formst du auf Backpapier zu einem gleichmäßigen, rechteckigen Block. Seitlich angedrückte
+        Schneidebretter helfen, gerade Kanten hinzubekommen (du kannst auch einen Gefrierbeutel
         benutzen, den du mit einem Brett flach drückst, sodass ein flacher Fladen entsteht, der den
-        ganzen Beutel ausfüllt) — und stellst ihn für ein paar Stunden in den Kühl- oder
+        ganzen Beutel ausfüllt). Den Block stellst du dann für ein paar Stunden in den Kühl- oder
         Gefrierschrank, bis er fest wird. Danach schneidest du ihn in 8 gleiche Stücke und wickelst
         sie einzeln ein. Im Kühlschrank hält er sich bis zu 3 Tage, im Gefrierschrank praktisch
         unbegrenzt.
@@ -51,22 +51,21 @@ export default function RiceCakeBarsDe() {
         Produkt, das du in einen Carb-Fueling-Plan einträgst.
       </p>
       <p style={articleTextStyle}>
-        Der Vorteil dieser Form ist die Textur: Sie hält ihre Form gut in der Trikottasche. Das Fett
-        aus der Kokosmilch sorgt außerdem für ein länger anhaltendes Sättigungsgefühl als reiner
-        Zucker, was in der ruhigeren Phase einer langen Strecke hilfreich sein kann, wenn es dir
-        nicht mehr nur um einen schnellen Energieschub geht.
+        Der Vorteil dieser Form ist die Textur: Der Rice Cake behält in der Trikottasche gut seine
+        Gestalt. Das Fett aus der Kokosmilch sorgt außerdem für ein länger anhaltendes
+        Sättigungsgefühl als reiner Zucker, was in der ruhigeren Phase einer langen Strecke
+        hilfreich sein kann, wenn es dir nicht mehr nur um einen schnellen Energieschub geht.
       </p>
       <p style={articleTextStyle}>
-        Eine Einschränkung: Dieses Rezept ist immer noch süß — Datteln und Zucker sorgen dafür. Wenn
-        dein Problem tatsächlich die Süße ist und nicht nur die Konsistenz von Gel, lohnt es sich,
-        den Zucker zu reduzieren oder die Datteln gegen etwas weniger Süßes zu tauschen. Der Sinn
-        des Rice Cake als Abwechslung funktioniert am besten, wenn der Geschmack wirklich mit dem
-        kontrastiert, was in deiner Flasche ist (manche geben gut ausgebratenen, gehackten Speck
-        dazu).
+        Dieses Rezept ist allerdings immer noch süß — Datteln und Zucker sorgen dafür. Wenn dein
+        Problem tatsächlich die Süße ist und nicht nur die Konsistenz der Gele, lohnt es sich, den
+        Zucker zu reduzieren oder die Datteln gegen etwas weniger Süßes zu tauschen. Als Abwechslung
+        funktioniert der Rice Cake am besten, wenn sein Geschmack wirklich mit dem kontrastiert, was
+        in deiner Flasche ist (manche geben gut ausgebratenen, gehackten Speck dazu).
       </p>
       <p>
         <a href={appHref('de')} style={articleLinkStyle}>
-          Füge Rice Cake zu deinem Plan hinzu →
+          Füge einen Rice Cake zu deinem Plan hinzu →
         </a>
       </p>
     </FaqLayout>
