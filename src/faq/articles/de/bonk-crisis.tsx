@@ -19,16 +19,15 @@ export default function BonkCrisisDe() {
         die du tatsächlich zuführst.
       </p>
       <p style={articleTextStyle}>
-        Deine Muskeln verbrennen Kohlenhydrate in einem Tempo, das von deiner Belastung abhängt:
-        härteres Tempo, schnellerer Verbrauch. Dein Darm kann Kohlenhydrate nur in seinem eigenen
-        Tempo liefern, begrenzt durch die Aufnahmeobergrenze (siehe{' '}
+        Die Muskeln verbrennen Kohlenhydrate umso schneller, je härter du fährst. Der Darm kann sie
+        nur in seinem eigenen Tempo liefern, begrenzt durch die Aufnahmeobergrenze (siehe{' '}
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           warum du nicht mehr als ca. 90 g/h aufnehmen kannst
         </a>
-        ). Bleibt der Verbrauch lange genug über der Zufuhr, gehen deine Glykogenspeicher — die
-        Kohlenhydratreserve in Muskeln und Leber — zur Neige. Sind diese Reserven fast leer, kann
-        dein Körper die Leistung nicht mehr halten: Das Tempo bricht schnell ein, zusammen mit
-        Konzentration und Koordination. Das ist der Hungerast.
+        ). Bleibt der Verbrauch lange genug über der Zufuhr, gehen die Glykogenspeicher (die
+        Kohlenhydratreserve in Muskeln und Leber) zur Neige. Sind diese Reserven fast leer, kommt
+        der Hungerast: Der Körper kann die Leistung nicht mehr halten, das Tempo bricht schnell ein,
+        zusammen mit Konzentration und Koordination.
       </p>
       <img
         src={assetHref('/faq/bonk-crisis/supply-demand-gap.png')}
@@ -38,13 +37,13 @@ export default function BonkCrisisDe() {
       <p style={articleTextStyle}>
         Das Warnsignal ist sichtbar, bevor es passiert: eine wachsende Lücke zwischen den Linien
         „Bedarf“ und „Aufgenommen“ auf der Zeitachse. Carb Fueling zeichnet beide Linien, während du
-        deine Route planst, sodass du die sich öffnende Lücke siehst und reagieren kannst — frühere
-        Mahlzeiten, ein konzentrierterer Kohlenhydratmix oder ein etwas leichteres Tempo — bevor
-        daraus eine Krise wird.
+        deine Route planst. So siehst du die sich öffnende Lücke und kannst reagieren, bevor daraus
+        eine Krise wird: mit früheren Mahlzeiten, einem konzentrierteren Kohlenhydratmix oder einem
+        etwas leichteren Tempo.
       </p>
       <p>
         <a href={appHref('de')} style={articleLinkStyle}>
-          Sieh dir dein eigenes Zufuhr-Bedarf-Diagramm an →
+          Sieh dir dein eigenes Diagramm für Zufuhr und Bedarf an →
         </a>
       </p>
     </FaqLayout>
