@@ -558,7 +558,7 @@ export const STR: Record<Lang, StringTable> = {
     tCap: 'Limit wchłaniania',
     tGutPeak: 'Max w żołądku',
     timelineHint:
-      'Podgląd — pozycję, zakres i zawartość każdej dolewki ustawiasz na wykresie powyżej.',
+      'Podgląd: pozycję, zakres i zawartość każdej dolewki ustawiasz na wykresie powyżej.',
     dragHint:
       'Paski nie nachodzą na siebie — w ciasnej luce przeciągany pasek się skraca. Kreski porcji żelu przesuwasz osobno.',
     addFuel: 'Dodaj jedzenie:',
@@ -573,7 +573,7 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Plan',
     needSum: 'Zapotrzebowanie',
     recipes: 'Skład bidonów',
-    recipesHint: 'Gramy do odmierzenia na każde napełnienie — osobno na bidon, flask czy słoiczek.',
+    recipesHint: 'Gramy do odmierzenia na każde napełnienie, osobno na bidon, flask czy słoiczek.',
     ratio: 'Maltodekstryna : Fruktoza',
     mixRatioHint:
       'Maltodekstryna i fruktoza wchłaniają się w jelicie dwoma osobnymi drogami. Łącząc je, przyswajasz więcej węglowodanów w ciągu godziny niż z samej maltodekstryny. Preset „Izo” to proporcja 2:1, ale podobny efekt daje zwykły cukier (naturalnie ok. 1:1 glukozy do fruktozy) albo miód (ok. 0,8:1) — to gotowe, naturalne odpowiedniki tej samej mieszanki. Przy dobrze wytrenowanym jelicie sprawdza się też mieszanka 1,2:1.',
@@ -731,19 +731,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Trasa i wynik',
     tourRouteBody:
-      'To przykładowa trasa 90 km. Podaj dystans i tempo albo wczytaj GPX, do tego warunki. Karty obok pokazują, czy plan pokrywa węgle i płyny.',
+      'To przykładowa trasa 90 km. Podaj dystans albo wczytaj GPX, do tego tempo i warunki. Karty obok pokazują, czy plan pokrywa węgle i płyny.',
     tourRouteBodyMobile:
       'To przykładowa trasa 90 km. Stuknij tutaj, żeby zmienić dystans i tempo, wczytać GPX albo zmienić warunki.',
     tourChartTitle: 'Wykres: podaż kontra potrzeby',
     tourChartBody:
-      'Linia ciągła: ile węgli wchłaniasz na godzinę. Przerywana: ile potrzebujesz. Trzymaj ciągłą blisko przerywanej i pod kropkowanym limitem. Więcej pod „?”.',
+      'Linia ciągła: ile węgli wchłaniasz na godzinę. Trzymaj ją blisko przerywanej (ile potrzebujesz) i pod kropkowanym limitem wchłaniania. Więcej pod „?”.',
     tourChartBodyMobile:
-      'Linia ciągła: ile węgli wchłaniasz na godzinę. Przerywana: ile potrzebujesz. Trzymaj się pod kropkowanym limitem. Przesuń palcem po wykresie, żeby odczytać wartości.',
+      'Linia ciągła: wchłonięte węgle na godzinę. Przerywana: zapotrzebowanie. Zostań pod kropkowanym limitem wchłaniania. Przesuń palcem po wykresie, by odczytać wartości.',
     tourFillTitle: 'Bidon na trasie',
     tourFillBody:
       'Przeciągnij pasek, żeby przesunąć bidon po trasie, a krawędź, żeby zmienić, jak długo z niego pijesz. Najedź kursorem, żeby zmienić zawartość.',
     tourFillBodyMobile:
-      'Stuknij bidon, żeby go otworzyć. „Od” i „do” przesuwają go po trasie, a przyciski obok zmieniają zawartość.',
+      'Stuknij bidon, żeby go otworzyć. „Od” i „do” ustawiają go na trasie, a przyciski obok zmieniają zawartość.',
     tourAutoplanTitle: 'Niech aplikacja to ułoży',
     tourAutoplanBody:
       'Kliknij „Zaproponuj plan”, a ułoży się z Twojej trasy, sprzętu i produktów. Potraktuj go jako punkt wyjścia i dopracuj na wykresie.',
@@ -886,7 +886,7 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Ile do którego bidonu',
     combineCrossTypeConfirmTitle: 'Połączyć izo i żel w jedną porcję?',
     combineCrossTypeConfirmBody:
-      'Ta wspólna porcja przejmie z ustawień izo: proporcję malto:fruktoza, sól oraz kwasek (ilość i rodzaj). Własne ustawienia żelu zostają zapisane, ale nie obowiązują, dopóki porcje są połączone — edytuj je w ustawieniach izo. Stężenie żelu (g/100 ml) nadal ustawiasz osobno.',
+      'Ta wspólna porcja przejmie z ustawień izo: proporcję malto:fruktoza, sól oraz kwasek (ilość i rodzaj). Własne ustawienia żelu zostają zapisane, ale w tej porcji nie obowiązują — edytuj je w ustawieniach izo. Stężenie żelu (g/100 ml) nadal ustawiasz osobno.',
     combineCrossTypeConfirmCancel: 'Anuluj',
     combineCrossTypeConfirmConfirm: 'Połącz',
     gelLockedNote:
@@ -912,11 +912,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Anuluj',
     importPlanConfirmConfirm: 'Importuj',
     importPlanError:
-      'Nie udało się wczytać pliku — sprawdź, czy to poprawny eksport planu z Carb Fueling.',
+      'Nie udało się wczytać pliku. Sprawdź, czy to poprawny eksport planu z Carb Fueling.',
     importPlanSuccess: 'Plan zaimportowany.',
     sharedPlanConfirmTitle: 'Otworzono udostępniony plan',
     sharedPlanConfirmBody:
-      'Wczytać go? Twój obecny plan — trasa, sprzęt, mieszanka, produkty i postoje — zostanie zastąpiony. Możesz to cofnąć strzałką ↶, dopóki nie odświeżysz strony.',
+      'Wczytać go? Twój obecny plan zostanie zastąpiony: trasa, sprzęt, mieszanka, produkty i postoje. Możesz to cofnąć strzałką ↶, dopóki nie odświeżysz strony.',
     sharedPlanConfirmCancel: 'Anuluj',
     sharedPlanConfirmConfirm: 'Wczytaj',
     sharePlanButton: 'Udostępnij',
@@ -927,22 +927,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Kopiuj obraz',
     shareDownloadPng: 'Pobierz PNG',
     shareCopied: 'Skopiowano do schowka.',
-    shareCopyError: 'Nie udało się skopiować — zaznacz i skopiuj ręcznie.',
-    shareCopyImageError: 'Nie udało się skopiować obrazu — użyj „Pobierz PNG”.',
+    shareCopyError: 'Nie udało się skopiować. Zaznacz i skopiuj ręcznie.',
+    shareCopyImageError: 'Nie udało się skopiować obrazu. Użyj „Pobierz PNG”.',
     shareDownloadError: 'Nie udało się zapisać pliku. Spróbuj ponownie.',
-    shareQrTooLarge: 'Ten plan jest za duży na kod QR — udostępnij sam link.',
+    shareQrTooLarge: 'Ten plan jest za duży na kod QR. Udostępnij sam link.',
     shareFileBadge: 'odznaka',
     shareFileQr: 'qr',
     shareFileChart: 'wykres',
     shareFormatLink: 'Sam link',
-    shareFormatLinkHint: 'Wklej gdziekolwiek — odbiorca otworzy ten sam plan.',
+    shareFormatLinkHint: 'Wklej gdziekolwiek, a odbiorca otworzy Twój plan.',
     shareFormatText: 'Link z opisem',
     shareFormatTextHint:
-      'Jedno zdanie podsumowania plus link — do postów i opisów bez podglądu linku.',
+      'Jedno zdanie podsumowania plus link, do postów i opisów bez podglądu linku.',
     shareFormatBadge: 'Odznaka',
-    shareFormatBadgeHint: 'Kluczowe liczby obok wykresów węglowodanów i nawodnienia.',
+    shareFormatBadgeHint: 'Główne liczby obok wykresów węglowodanów i nawodnienia.',
     shareFormatQr: 'Sam QR',
-    shareFormatQrHint: 'Zeskanuj na swój telefon — plan otworzy się od razu.',
+    shareFormatQrHint: 'Zeskanuj telefonem i potwierdź wczytanie.',
     shareFormatChart: 'Wykres + opis',
     shareFormatChartHint: 'Krzywa podaży i zapotrzebowania z jednym zdaniem podpisu.',
     shareBlurbTemplate: 'Carb fueling: {dist}km w {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -1011,19 +1011,19 @@ export const STR: Record<Lang, StringTable> = {
       'Usuniemy Twoje postoje i zaplanujemy trasę od zera, tak jakby żadnych nie było.',
     autoplanGearTitle: 'Sprzęt, który zabierasz',
     autoplanGearHint:
-      'Odznacz to, czego dziś nie bierzesz — tylko na ten plan, nie zmienia zapisanego sprzętu.',
+      'Odznacz to, czego dziś nie bierzesz. Dotyczy tylko tego planu i nie zmienia zapisanego sprzętu.',
     autoplanGearEditLink: 'Edytuj sprzęt',
     autoplanFoodEditLink: 'Edytuj produkty',
     autoplanFoodTitle: 'Produkty',
     autoplanDialogHint:
-      'Ustaw ile sztuk każdego produktu niesiesz i przeciągnij, żeby ułożyć kolejność użycia — góra to pierwszy wybór.',
+      'Ustaw, ile sztuk każdego produktu niesiesz, i przeciągnij, żeby ułożyć kolejność użycia. Na górze jest pierwszy wybór.',
     autoplanDialogCountLabel: 'Ile sztuk',
     autoplanDialogNeedsStop: 'Ten produkt wymaga postoju',
     autoplanDialogCancel: 'Anuluj',
     autoplanNeedsDuration: 'Najpierw podaj dystans i prędkość (albo czas jazdy).',
     autoplanShortRideNote:
-      'Ta trasa jest krótsza niż godzina — przy tak krótkim wysiłku węglowodany zwykle nie są potrzebne, więc zaplanowaliśmy tylko wodę.',
-    autoplanAppliedNote: 'To propozycja bazowa — dostosuj do własnych doświadczeń i preferencji.',
+      'Ta trasa zajmie mniej niż godzinę. Przy tak krótkim wysiłku węglowodany zwykle nie są potrzebne, więc zaplanowaliśmy tylko wodę.',
+    autoplanAppliedNote: 'To propozycja bazowa: dostosuj ją do swoich doświadczeń i preferencji.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Szukam lepszego planu…',
     autoplanThinkingCancel: 'Nie szukaj dalej',
@@ -1141,8 +1141,7 @@ export const STR: Record<Lang, StringTable> = {
     tAbsorbed: 'Absorbed',
     tCap: 'Absorption limit',
     tGutPeak: 'Peak in stomach',
-    timelineHint:
-      'Read-only view — set position, range and contents of each refill on the chart above.',
+    timelineHint: "Preview: you set each refill's position, range and contents on the chart above.",
     dragHint:
       'Bars never overlap — a dragged bar shortens to fit a tight gap. Gel portion marks drag on their own.',
     addFuel: 'Add food:',
@@ -1157,7 +1156,7 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Planned',
     needSum: 'Requirement',
     recipes: 'Bottle recipes',
-    recipesHint: 'Grams to measure out for each fill — per bottle, flask or jar.',
+    recipesHint: 'Grams to measure out for each fill (per bottle, flask or jar).',
     ratio: 'Maltodextrin : Fructose',
     mixRatioHint:
       "Maltodextrin and fructose are absorbed through two separate gut pathways. Combining them lets your body take in more carbs per hour than from maltodextrin alone. The ‘Izo’ preset is 2:1, but plain sugar (naturally about 1:1 glucose to fructose) or honey (about 0.8:1) gives a similar effect: they're ready-made, natural equivalents of the same blend. A well-trained gut can also work well with a 1.2:1 mix.",
@@ -1314,19 +1313,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Route & result',
     tourRouteBody:
-      'This is a sample 90 km ride. Set distance and pace or load a GPX file, plus conditions. The cards show whether carbs and fluids are covered.',
+      'This is a sample 90 km ride. Set distance or load a GPX file, plus pace and conditions. The cards show whether carbs and fluids are covered.',
     tourRouteBodyMobile:
       'This is a sample 90 km ride. Tap here to set distance and pace, load a GPX file or change the conditions.',
     tourChartTitle: 'The chart: supply vs. need',
     tourChartBody:
-      'Solid line: carbs you absorb per hour. Dashed: what you need. Keep solid near dashed and under the dotted gut limit. Click ‘?’ for more.',
+      'Solid line: carbs absorbed per hour; keep it near the dashed line (what you need) and under the dotted absorption limit. More under ‘?’.',
     tourChartBodyMobile:
-      'Solid line: carbs you absorb per hour. Dashed: what you need. Stay under the dotted gut limit. Drag a finger across to read values.',
+      'Solid line: carbs absorbed per hour. Dashed: what you need. Stay under the dotted absorption limit. Drag a finger to read values.',
     tourFillTitle: 'A bottle on the route',
     tourFillBody:
       'Drag the bar to move this bottle along the route; drag an edge to change how long it lasts. Hover it to change what’s inside.',
     tourFillBodyMobile:
-      'Tap a bottle to open it. ‘From’ and ‘to’ move it along the route; the buttons beside them change what’s inside.',
+      'Tap a bottle to open it. ‘From’ and ‘to’ place it on the route; the buttons beside them change what’s inside.',
     tourAutoplanTitle: 'Let the app plan it',
     tourAutoplanBody:
       'Click ‘Suggest a plan’ to build one from your route, gear and products. Treat it as a starting point and fine-tune it on the chart.',
@@ -1344,7 +1343,7 @@ export const STR: Record<Lang, StringTable> = {
     tourReplayButton: 'Show me around',
     tourConfirmTitle: 'Show you around?',
     tourConfirmBody:
-      'The tour swaps your plan and kit for a sample. ‘Restore my plan’ at the end brings yours back.',
+      'The tour swaps your plan and gear for sample ones. At the end, ‘Restore my plan’ brings yours back.',
     tourConfirmCancel: 'Cancel',
     tourConfirmStart: 'Start tour',
     tourRestore: 'Restore my plan',
@@ -1467,7 +1466,7 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'How much goes in each bottle',
     combineCrossTypeConfirmTitle: 'Combine izo and gel into one batch?',
     combineCrossTypeConfirmBody:
-      "This combined batch takes its malto:fructose ratio, salt, and citric (amount and source) from your izo settings. Gel's own values stay saved but won't apply while combined — edit them under izo instead. Gel's concentration (g/100 ml) is still set independently.",
+      "This combined batch takes its malto:fructose ratio, salt, and citric (amount and source) from your Izo settings. Gel's own values stay saved but don't apply to this batch; edit them under Izo instead. Gel's concentration (g/100 ml) is still set independently.",
     combineCrossTypeConfirmCancel: 'Cancel',
     combineCrossTypeConfirmConfirm: 'Combine',
     gelLockedNote:
@@ -1492,11 +1491,11 @@ export const STR: Record<Lang, StringTable> = {
       "Importing will overwrite your current route, gear, mix, products and stops with the file's data. You can undo this with ↶ until you reload the page.",
     importPlanConfirmCancel: 'Cancel',
     importPlanConfirmConfirm: 'Import',
-    importPlanError: "Could not read that file — check it's a valid Carb Fueling plan export.",
+    importPlanError: "Could not read that file. Check it's a valid Carb Fueling plan export.",
     importPlanSuccess: 'Plan imported.',
     sharedPlanConfirmTitle: 'A shared plan was opened',
     sharedPlanConfirmBody:
-      'Load it? Your current plan — route, gear, mix, products and stops — will be replaced. You can undo this with ↶ until you reload the page.',
+      'Load it? Your current plan will be replaced: route, gear, mix, products and stops. You can undo this with ↶ until you reload the page.',
     sharedPlanConfirmCancel: 'Cancel',
     sharedPlanConfirmConfirm: 'Load',
     sharePlanButton: 'Share',
@@ -1507,22 +1506,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Copy image',
     shareDownloadPng: 'Download PNG',
     shareCopied: 'Copied to clipboard.',
-    shareCopyError: 'Could not copy — select the text and copy it manually.',
-    shareCopyImageError: 'Could not copy the image — use "Download PNG" instead.',
+    shareCopyError: 'Could not copy. Select the text and copy it manually.',
+    shareCopyImageError: 'Could not copy the image. Use ‘Download PNG’ instead.',
     shareDownloadError: 'Could not save the file. Try again.',
-    shareQrTooLarge: 'This plan is too large for a QR code — share the link instead.',
+    shareQrTooLarge: 'This plan is too large for a QR code. Share the link instead.',
     shareFileBadge: 'badge',
     shareFileQr: 'qr',
     shareFileChart: 'chart',
     shareFormatLink: 'Link only',
-    shareFormatLinkHint: 'Paste it anywhere — it opens the same plan.',
+    shareFormatLinkHint: 'Paste it anywhere: it opens your plan.',
     shareFormatText: 'Link with a blurb',
     shareFormatTextHint:
-      'A one-sentence summary plus the link — for posts and descriptions with no link preview.',
+      'A one-sentence summary plus the link, for posts and descriptions with no link preview.',
     shareFormatBadge: 'Badge',
-    shareFormatBadgeHint: 'The key numbers beside the carb and hydration curves.',
+    shareFormatBadgeHint: 'Main numbers beside the carb and hydration curves.',
     shareFormatQr: 'QR only',
-    shareFormatQrHint: 'Scan it onto your phone — the plan opens straight away.',
+    shareFormatQrHint: 'Scan it with your phone, then confirm to load the plan.',
     shareFormatChart: 'Chart with a caption',
     shareFormatChartHint: 'The supply and demand curve with a one-line caption.',
     shareBlurbTemplate: 'Carb fueling: {dist}km in {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -1580,28 +1579,27 @@ export const STR: Record<Lang, StringTable> = {
     autoplanStopsNoneHint: 'No stopping: the plan makes the most of what you carry.',
     autoplanStopsKeepAndAdd: 'Add more',
     autoplanStopsKeepAndAddHint:
-      'Your stops stay, and new ones only appear where the ride genuinely needs them.',
+      'Your stops stay, and new ones appear only where the route really needs them.',
     autoplanStopsKeepOnly: 'Only mine',
     autoplanStopsKeepOnlyHint: 'No new stops: we make the most of the ones you have.',
     autoplanStopsClear: 'From scratch',
-    autoplanStopsClearHint:
-      "We'll clear your stops and plan the route from zero, as if none existed.",
+    autoplanStopsClearHint: "We'll clear your stops and plan the route afresh, as if none existed.",
     autoplanGearTitle: "Gear you're taking",
     autoplanGearHint:
-      "Uncheck anything you're not carrying today — for this plan only, it won't change your saved gear.",
+      "Uncheck anything you're not carrying today. It only affects this plan, not your saved gear.",
     autoplanGearEditLink: 'Edit gear',
     autoplanFoodEditLink: 'Edit products',
     autoplanFoodTitle: 'Food',
     autoplanDialogHint:
-      "Set how many of each you're carrying and drag to set the order you'd reach for them — top is first choice.",
+      "Set how many of each you're carrying and drag them into the order you'd use them. The top one is first choice.",
     autoplanDialogCountLabel: 'Count',
     autoplanDialogNeedsStop: 'This product needs a stop',
     autoplanDialogCancel: 'Cancel',
     autoplanNeedsDuration: 'Set a distance and speed first (or a ride time).',
     autoplanShortRideNote:
-      "This ride is under an hour — efforts this short usually don't need carb fueling, so we only planned water.",
+      "This ride is under an hour. Efforts this short usually don't need carbs, so we only planned water.",
     autoplanAppliedNote:
-      'This is a starting suggestion — adjust it to your own experience and preferences.',
+      'This is a starting suggestion: adjust it to your own experience and preferences.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Looking for a better plan…',
     autoplanThinkingCancel: 'Stop looking',
@@ -1721,7 +1719,7 @@ export const STR: Record<Lang, StringTable> = {
     tCap: 'Aufnahmeobergrenze',
     tGutPeak: 'Max. im Magen',
     timelineHint:
-      'Nur zur Ansicht — Position, Bereich und Inhalt jeder Nachfüllung stellst du oben im Diagramm ein.',
+      'Vorschau: Position, Bereich und Inhalt jeder Nachfüllung stellst du oben im Diagramm ein.',
     dragHint:
       'Balken überlappen nie — ein gezogener Balken verkürzt sich, wenn die Lücke eng wird. Gel-Portionsmarken lassen sich einzeln verschieben.',
     addFuel: 'Essen hinzufügen:',
@@ -1736,7 +1734,7 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Geplant',
     needSum: 'Bedarf',
     recipes: 'Flaschenrezepte',
-    recipesHint: 'Gramm zum Abmessen für jede Füllung — pro Flasche, Flask oder Glas.',
+    recipesHint: 'Gramm zum Abmessen für jede Füllung (pro Flasche, Flask oder Glas).',
     ratio: 'Maltodextrin : Fruktose',
     mixRatioHint:
       'Maltodextrin und Fruktose werden über zwei getrennte Wege im Darm aufgenommen. Kombiniert nimmt dein Körper dadurch mehr Kohlenhydrate pro Stunde auf als mit Maltodextrin allein. Das Preset „Izo“ hat das Verhältnis 2:1, aber normaler Zucker (natürlich etwa 1:1 Glukose zu Fruktose) oder Honig (etwa 0,8:1) erzielen einen ähnlichen Effekt — sie sind fertige, natürliche Entsprechungen derselben Mischung. Bei einem gut trainierten Darm funktioniert auch ein Verhältnis von 1,2:1 gut.',
@@ -1894,19 +1892,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · Open Source',
     tourRouteTitle: 'Strecke & Ergebnis',
     tourRouteBody:
-      'Das ist eine Beispielfahrt über 90 km. Gib Distanz und Tempo ein oder lade eine GPX-Datei, dazu die Bedingungen. Die Karten zeigen, ob Kohlenhydrate und Flüssigkeit gedeckt sind.',
+      'Das ist eine Beispielfahrt über 90 km. Gib die Distanz ein oder lade eine GPX-Datei, dazu Tempo und Bedingungen. Die Karten zeigen, ob Kohlenhydrate und Flüssigkeit gedeckt sind.',
     tourRouteBodyMobile:
       'Das ist eine Beispielfahrt über 90 km. Tippe hier, um Distanz und Tempo einzugeben, eine GPX-Datei zu laden oder die Bedingungen zu ändern.',
     tourChartTitle: 'Das Diagramm: Zufuhr vs. Bedarf',
     tourChartBody:
-      'Durchgezogene Linie: aufgenommene Kohlenhydrate pro Stunde. Gestrichelt: dein Bedarf. Halte sie nah beieinander und unter dem gepunkteten Magenlimit. Mehr unter „?“.',
+      'Durchgezogene Linie: aufgenommene Kohlenhydrate pro Stunde. Halte sie nah am Bedarf (gestrichelt) und unter der gepunkteten Aufnahmeobergrenze. Mehr unter „?“.',
     tourChartBodyMobile:
-      'Durchgezogene Linie: aufgenommene Kohlenhydrate pro Stunde. Gestrichelt: dein Bedarf. Bleib unter dem gepunkteten Magenlimit. Wisch mit dem Finger darüber, um Werte abzulesen.',
+      'Durchgezogen: aufgenommene Kohlenhydrate pro Stunde. Gestrichelt: Bedarf. Bleib unter der gepunkteten Aufnahmeobergrenze. Wisch mit dem Finger darüber, um Werte abzulesen.',
     tourFillTitle: 'Eine Flasche auf der Strecke',
     tourFillBody:
       'Zieh den Balken, um die Flasche entlang der Strecke zu verschieben, oder eine Kante, um die Trinkstrecke zu ändern. Mit der Maus darüber änderst du den Inhalt.',
     tourFillBodyMobile:
-      'Tippe auf eine Flasche, um sie zu öffnen. „Von“ und „bis“ verschieben sie entlang der Strecke, die Knöpfe daneben ändern den Inhalt.',
+      'Tippe auf eine Flasche, um sie zu öffnen. „Von“ und „bis“ platzieren sie auf der Strecke, die Knöpfe daneben ändern den Inhalt.',
     tourAutoplanTitle: 'Lass die App planen',
     tourAutoplanBody:
       'Klick auf „Plan vorschlagen“, um einen Plan aus Strecke, Ausrüstung und Produkten zu erstellen. Nimm ihn als Ausgangspunkt und verfeinere ihn im Diagramm.',
@@ -2038,20 +2036,20 @@ export const STR: Record<Lang, StringTable> = {
       'Wir entfernen deine Stopps und planen die Strecke von null, als gäbe es keine.',
     autoplanGearTitle: 'Ausrüstung, die du mitnimmst',
     autoplanGearHint:
-      'Entferne das Häkchen bei allem, was du heute nicht mitnimmst — nur für diesen Plan, deine gespeicherte Ausrüstung bleibt unverändert.',
+      'Entferne das Häkchen bei allem, was du heute nicht mitnimmst. Das gilt nur für diesen Plan, deine gespeicherte Ausrüstung bleibt unverändert.',
     autoplanGearEditLink: 'Ausrüstung bearbeiten',
     autoplanFoodEditLink: 'Produkte bearbeiten',
     autoplanFoodTitle: 'Essen',
     autoplanDialogHint:
-      'Lege fest, wie viel du von jedem mitnimmst, und ziehe die Einträge in die Reihenfolge, in der du danach greifst — oben ist die erste Wahl.',
+      'Lege fest, wie viel du von jedem mitnimmst, und ziehe die Einträge in die Reihenfolge, in der du danach greifst. Oben steht die erste Wahl.',
     autoplanDialogCountLabel: 'Anzahl',
     autoplanDialogNeedsStop: 'Dieses Produkt braucht einen Stopp',
     autoplanDialogCancel: 'Abbrechen',
     autoplanShortRideNote:
-      'Diese Fahrt dauert unter einer Stunde — so kurze Belastungen brauchen meist keine Kohlenhydrate, daher haben wir nur Wasser eingeplant.',
+      'Diese Fahrt dauert unter einer Stunde. So kurze Belastungen brauchen meist keine Kohlenhydrate, daher haben wir nur Wasser eingeplant.',
     autoplanNeedsDuration: 'Gib zuerst Distanz und Tempo ein (oder eine Fahrzeit).',
     autoplanAppliedNote:
-      'Das ist ein Vorschlag zum Start — passe ihn an deine eigene Erfahrung und Vorlieben an.',
+      'Das ist ein Basisvorschlag: Passe ihn an deine eigenen Erfahrungen und Vorlieben an.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Ich suche einen besseren Plan…',
     autoplanThinkingCancel: 'Nicht weiter suchen',
@@ -2139,7 +2137,7 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Wie viel kommt in welche Flasche',
     combineCrossTypeConfirmTitle: 'Izo und Gel zu einer Portion zusammenfassen?',
     combineCrossTypeConfirmBody:
-      'Diese gemeinsame Portion übernimmt das Malto:Fruktose-Verhältnis, das Salz und den Zitronensäure-Anteil (Menge und Quelle) aus deinen Izo-Einstellungen. Die eigenen Gel-Werte bleiben gespeichert, gelten aber nicht, solange kombiniert ist — bearbeite sie stattdessen unter Izo. Die Gel-Konzentration (g/100 ml) wird weiterhin separat eingestellt.',
+      'Diese gemeinsame Portion übernimmt das Malto:Fruktose-Verhältnis, das Salz und den Zitronensäure-Anteil (Menge und Quelle) aus deinen Izo-Einstellungen. Die eigenen Gel-Werte bleiben gespeichert, gelten aber nicht für diese Portion — bearbeite sie stattdessen unter Izo. Die Gel-Konzentration (g/100 ml) wird weiterhin separat eingestellt.',
     combineCrossTypeConfirmCancel: 'Abbrechen',
     gelLockedNote:
       'Du hast eine gemeinsame Portion: Verhältnis, Salz und Zitronensäure des Gels werden von Izo übernommen. Bearbeite sie dort.',
@@ -2165,11 +2163,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Abbrechen',
     importPlanConfirmConfirm: 'Importieren',
     importPlanError:
-      'Datei konnte nicht gelesen werden — prüfe, ob es sich um einen gültigen Carb-Fueling-Planexport handelt.',
+      'Datei konnte nicht gelesen werden. Prüfe, ob es ein gültiger Planexport aus Carb Fueling ist.',
     importPlanSuccess: 'Plan importiert.',
     sharedPlanConfirmTitle: 'Ein geteilter Plan wurde geöffnet',
     sharedPlanConfirmBody:
-      'Laden? Dein aktueller Plan — Strecke, Ausrüstung, Mischung, Produkte und Stopps — wird ersetzt. Du kannst das mit ↶ rückgängig machen, bis du die Seite neu lädst.',
+      'Laden? Dein aktueller Plan wird ersetzt: Strecke, Ausrüstung, Mix, Produkte und Stopps. Du kannst das mit ↶ rückgängig machen, bis du die Seite neu lädst.',
     sharedPlanConfirmCancel: 'Abbrechen',
     sharedPlanConfirmConfirm: 'Laden',
     sharePlanButton: 'Teilen',
@@ -2180,22 +2178,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Bild kopieren',
     shareDownloadPng: 'PNG herunterladen',
     shareCopied: 'In die Zwischenablage kopiert.',
-    shareCopyError: 'Kopieren fehlgeschlagen — Text markieren und manuell kopieren.',
-    shareCopyImageError: 'Bild konnte nicht kopiert werden — nutze „PNG herunterladen“.',
+    shareCopyError: 'Kopieren fehlgeschlagen. Text markieren und manuell kopieren.',
+    shareCopyImageError: 'Bild konnte nicht kopiert werden. Nutze „PNG herunterladen“.',
     shareDownloadError: 'Datei konnte nicht gespeichert werden. Versuch es noch einmal.',
-    shareQrTooLarge: 'Dieser Plan ist zu groß für einen QR-Code — teile stattdessen den Link.',
+    shareQrTooLarge: 'Dieser Plan ist zu groß für einen QR-Code. Teile stattdessen den Link.',
     shareFileBadge: 'abzeichen',
     shareFileQr: 'qr',
     shareFileChart: 'diagramm',
     shareFormatLink: 'Nur Link',
-    shareFormatLinkHint: 'Überall einfügen — es öffnet denselben Plan.',
+    shareFormatLinkHint: 'Überall einfügen: Er öffnet deinen Plan.',
     shareFormatText: 'Link mit Kurztext',
     shareFormatTextHint:
-      'Ein Satz Zusammenfassung plus Link — für Beiträge und Beschreibungen ohne Linkvorschau.',
+      'Ein Satz Zusammenfassung plus Link, für Beiträge und Beschreibungen ohne Linkvorschau.',
     shareFormatBadge: 'Badge',
     shareFormatBadgeHint: 'Die wichtigsten Zahlen neben den Kurven für Kohlenhydrate und Trinken.',
     shareFormatQr: 'Nur QR',
-    shareFormatQrHint: 'Scan ihn aufs Handy — der Plan öffnet sich sofort.',
+    shareFormatQrHint: 'Scanne ihn mit dem Handy und bestätige das Laden.',
     shareFormatChart: 'Diagramm mit Bildunterschrift',
     shareFormatChartHint: 'Die Angebots- und Bedarfskurve mit einer Zeile Text.',
     shareBlurbTemplate: 'Carb fueling: {dist}km in {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -2307,7 +2305,7 @@ export const STR: Record<Lang, StringTable> = {
     tCap: 'Limite di assorbimento',
     tGutPeak: 'Picco nello stomaco',
     timelineHint:
-      'Solo visualizzazione — posizione, estensione e contenuto di ogni ricarica si impostano sul grafico sopra.',
+      'Anteprima: posizione, estensione e contenuto di ogni ricarica si impostano sul grafico sopra.',
     dragHint:
       'Le barre non si sovrappongono mai — una barra trascinata si accorcia per stare in uno spazio stretto. I trattini delle porzioni di gel si spostano separatamente.',
     addFuel: 'Aggiungi cibo:',
@@ -2322,7 +2320,7 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Pianificato',
     needSum: 'Fabbisogno',
     recipes: 'Ricette per borraccia',
-    recipesHint: 'Grammi da misurare per ogni ricarica — per borraccia, flask o barattolo.',
+    recipesHint: 'Grammi da misurare per ogni ricarica (per borraccia, flask o barattolo).',
     ratio: 'Maltodestrine : Fruttosio',
     mixRatioHint:
       "Maltodestrine e fruttosio vengono assorbiti attraverso due vie intestinali separate. Se li combini, il corpo assimila più carboidrati all'ora che con la sola maltodestrina. Il preset «Izo» ha un rapporto 2:1, ma lo zucchero comune (naturalmente circa 1:1 glucosio-fruttosio) o il miele (circa 0,8:1) danno un effetto simile — sono equivalenti naturali già pronti della stessa miscela. Con un intestino ben allenato funziona bene anche un rapporto 1,2:1.",
@@ -2480,29 +2478,29 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Percorso e risultato',
     tourRouteBody:
-      'Questa è un’uscita di esempio di 90 km. Imposta distanza e ritmo o carica un file GPX, più le condizioni. Le schede mostrano se carboidrati e liquidi sono coperti.',
+      'Questa è un’uscita di esempio di 90 km. Imposta la distanza o carica un file GPX, poi ritmo e condizioni. Le schede mostrano se carboidrati e liquidi sono coperti.',
     tourRouteBodyMobile:
       'Questa è un’uscita di esempio di 90 km. Tocca qui per impostare distanza e ritmo, caricare un file GPX o cambiare le condizioni.',
     tourChartTitle: 'Il grafico: apporto e fabbisogno',
     tourChartBody:
-      'Linea continua: carboidrati assorbiti all’ora. Tratteggiata: il tuo fabbisogno. Tienile vicine e sotto il limite punteggiato dello stomaco. Altro sotto ‘?’.',
+      'Linea continua: carboidrati assorbiti all’ora. Tienila vicino al fabbisogno (tratteggiata) e sotto il limite di assorbimento punteggiato. Altro sotto «?».',
     tourChartBodyMobile:
-      'Linea continua: carboidrati assorbiti all’ora. Tratteggiata: il tuo fabbisogno. Resta sotto il limite punteggiato. Scorri col dito sul grafico per leggere i valori.',
+      'Linea continua: carboidrati assorbiti all’ora. Tratteggiata: fabbisogno. Resta sotto il limite di assorbimento punteggiato. Scorri col dito per leggere i valori.',
     tourFillTitle: 'Una borraccia sul percorso',
     tourFillBody:
       'Trascina la barra per spostare la borraccia lungo il percorso, o un bordo per cambiare quanto dura. Passaci sopra col mouse per cambiarne il contenuto.',
     tourFillBodyMobile:
-      'Tocca una borraccia per aprirla. ‘Da’ e ‘a’ la spostano lungo il percorso; i pulsanti accanto ne cambiano il contenuto.',
+      'Tocca una borraccia per aprirla. «Da» e «a» la collocano sul percorso; i pulsanti accanto ne cambiano il contenuto.',
     tourAutoplanTitle: 'Lascia fare all’app',
     tourAutoplanBody:
-      'Clicca ‘Suggerisci un piano’ per crearne uno da percorso, attrezzatura e prodotti. Usalo come punto di partenza e rifiniscilo sul grafico.',
+      'Clicca «Suggerisci un piano» per crearne uno da percorso, attrezzatura e prodotti. Usalo come punto di partenza e rifiniscilo sul grafico.',
     tourAutoplanBodyMobile:
-      'Apri il menu ‘Piano’ e scegli ‘Suggerisci un piano’. Nasce da percorso, attrezzatura e prodotti; poi lo rifinisci tu.',
+      'Apri il menu «Piano» e scegli «Suggerisci un piano». Nasce da percorso, attrezzatura e prodotti; poi lo rifinisci tu.',
     tourRecipesTitle: 'Ricette e stampa',
     tourRecipesBody:
-      'Le ricette qui dicono cosa mettere in ogni borraccia. Stampa il piano dal menu ‘Altro’ sopra il grafico e portalo con te.',
+      'Le ricette qui dicono cosa mettere in ogni borraccia. Stampa il piano dal menu «Altro» sopra il grafico e portalo con te.',
     tourRecipesBodyMobile:
-      '‘Ricette per borraccia’ dice cosa mettere in ogni borraccia. Stampa o condividi il piano dal menu ‘Piano’ in alto.',
+      '«Ricette per borraccia» dice cosa mettere in ogni borraccia. Stampa o condividi il piano dal menu «Piano» in alto.',
     tourNext: 'Avanti',
     tourBack: 'Indietro',
     tourSkip: 'Salta',
@@ -2510,7 +2508,7 @@ export const STR: Record<Lang, StringTable> = {
     tourReplayButton: 'Fammi fare un giro',
     tourConfirmTitle: 'Fare un giro guidato?',
     tourConfirmBody:
-      'Il tour sostituisce piano e attrezzatura con un esempio. ‘Ripristina il mio piano’ alla fine te li restituisce.',
+      'Il tour sostituisce piano e attrezzatura con un esempio. «Ripristina il mio piano» alla fine te li restituisce.',
     tourConfirmCancel: 'Annulla',
     tourConfirmStart: 'Avvia il tour',
     tourRestore: 'Ripristina il mio piano',
@@ -2624,20 +2622,20 @@ export const STR: Record<Lang, StringTable> = {
       'Eliminiamo le tue soste e pianifichiamo il percorso da zero, come se non ce ne fossero.',
     autoplanGearTitle: 'Attrezzatura che porti',
     autoplanGearHint:
-      "Togli la spunta a ciò che oggi non porti — solo per questo piano, l'attrezzatura salvata non cambia.",
+      "Togli la spunta a ciò che oggi non porti: vale solo per questo piano e l'attrezzatura salvata non cambia.",
     autoplanGearEditLink: 'Modifica attrezzatura',
     autoplanFoodEditLink: 'Modifica prodotti',
     autoplanFoodTitle: 'Cibo',
     autoplanDialogHint:
-      "Indica quanti ne porti di ciascuno e trascinali nell'ordine in cui li useresti — in alto la prima scelta.",
+      "Indica quanti ne porti di ciascuno e trascinali nell'ordine in cui li useresti: in alto la prima scelta.",
     autoplanDialogCountLabel: 'Quantità',
     autoplanDialogNeedsStop: 'Questo prodotto richiede una sosta',
     autoplanDialogCancel: 'Annulla',
     autoplanShortRideNote:
-      "Questa uscita dura meno di un'ora — sforzi così brevi di solito non richiedono carboidrati, quindi abbiamo pianificato solo acqua.",
+      "Questa uscita dura meno di un'ora. Sforzi così brevi di solito non richiedono carboidrati, quindi abbiamo pianificato solo acqua.",
     autoplanNeedsDuration: 'Imposta prima distanza e velocità (oppure un tempo).',
     autoplanAppliedNote:
-      'Questo è un suggerimento di partenza — adattalo alla tua esperienza e alle tue preferenze.',
+      'Questo è un suggerimento di partenza: adattalo alla tua esperienza e alle tue preferenze.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Sto cercando un piano migliore…',
     autoplanThinkingCancel: 'Smetti di cercare',
@@ -2725,7 +2723,7 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Quanto va in ciascuna borraccia',
     combineCrossTypeConfirmTitle: "Combinare izo e gel in un'unica porzione?",
     combineCrossTypeConfirmBody:
-      "Questa porzione combinata eredita dalle impostazioni dell'izo il rapporto malto:fruttosio, il sale e l'acido citrico (quantità e fonte). I valori propri del gel restano salvati ma non si applicano finché sono combinati — modificali invece nelle impostazioni dell'izo. La concentrazione del gel (g/100 ml) resta comunque impostata separatamente.",
+      "Questa porzione combinata eredita dalle impostazioni dell'izo il rapporto malto:fruttosio, il sale e l'acido citrico (quantità e fonte). I valori propri del gel restano salvati ma non si applicano a questa porzione — modificali invece nelle impostazioni dell'izo. La concentrazione del gel (g/100 ml) resta comunque impostata separatamente.",
     combineCrossTypeConfirmCancel: 'Annulla',
     combineCrossTypeConfirmConfirm: 'Combina',
     gelLockedNote:
@@ -2751,11 +2749,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Annulla',
     importPlanConfirmConfirm: 'Importa',
     importPlanError:
-      "Impossibile leggere il file — controlla che sia un'esportazione valida di un piano Carb Fueling.",
+      "Impossibile leggere il file. Controlla che sia un'esportazione valida di un piano Carb Fueling.",
     importPlanSuccess: 'Piano importato.',
     sharedPlanConfirmTitle: 'È stato aperto un piano condiviso',
     sharedPlanConfirmBody:
-      'Caricarlo? Il tuo piano attuale — percorso, attrezzatura, miscela, prodotti e soste — verrà sostituito. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
+      'Caricarlo? Il tuo piano attuale verrà sostituito: percorso, attrezzatura, miscela, prodotti e soste. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
     sharedPlanConfirmCancel: 'Annulla',
     sharedPlanConfirmConfirm: 'Carica',
     sharePlanButton: 'Condividi',
@@ -2766,22 +2764,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Copia immagine',
     shareDownloadPng: 'Scarica PNG',
     shareCopied: 'Copiato negli appunti.',
-    shareCopyError: 'Copia non riuscita — seleziona il testo e copialo a mano.',
-    shareCopyImageError: 'Impossibile copiare l’immagine — usa «Scarica PNG».',
+    shareCopyError: 'Copia non riuscita. Seleziona il testo e copialo a mano.',
+    shareCopyImageError: 'Impossibile copiare l’immagine. Usa «Scarica PNG».',
     shareDownloadError: 'Impossibile salvare il file. Riprova.',
-    shareQrTooLarge: 'Questo piano è troppo grande per un codice QR — condividi il link.',
+    shareQrTooLarge: 'Questo piano è troppo grande per un codice QR. Condividi il link.',
     shareFileBadge: 'distintivo',
     shareFileQr: 'qr',
     shareFileChart: 'grafico',
     shareFormatLink: 'Solo link',
-    shareFormatLinkHint: 'Incollalo ovunque — apre lo stesso piano.',
+    shareFormatLinkHint: 'Incollalo ovunque: apre il tuo piano.',
     shareFormatText: 'Link con descrizione',
     shareFormatTextHint:
-      'Una frase di riepilogo più il link — per post e descrizioni senza anteprima del link.',
+      'Una frase di riepilogo più il link, per post e descrizioni senza anteprima del link.',
     shareFormatBadge: 'Badge',
     shareFormatBadgeHint: 'I numeri chiave accanto alle curve di carboidrati e liquidi.',
     shareFormatQr: 'Solo QR',
-    shareFormatQrHint: 'Scansionalo sul telefono — il piano si apre subito.',
+    shareFormatQrHint: 'Scansionalo col telefono e conferma il caricamento.',
     shareFormatChart: 'Grafico con didascalia',
     shareFormatChartHint: 'La curva di offerta e fabbisogno con una riga di didascalia.',
     shareBlurbTemplate: 'Carb fueling: {dist}km in {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -2809,7 +2807,7 @@ export const STR: Record<Lang, StringTable> = {
     printCutHint: 'Ritaglia e attacca al tubo orizzontale',
     clearPlanConfirmTitle: 'Ricominciare?',
     clearPlanConfirmBody:
-      'Questo rimuove ricariche, cibo e tappe dal percorso. Percorso, attrezzatura e miscela restano invariati. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
+      'Questo rimuove ricariche, cibo e soste dal percorso. Percorso, attrezzatura e miscela restano invariati. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
     clearPlanConfirmCancel: 'Annulla',
     clearPlanConfirmConfirm: 'Ricomincia',
     recoveryLabel: 'Recupero',
@@ -2892,7 +2890,7 @@ export const STR: Record<Lang, StringTable> = {
     tCap: 'Límite de absorción',
     tGutPeak: 'Pico en el estómago',
     timelineHint:
-      'Vista de solo lectura — la posición, el tramo y el contenido de cada recarga se ajustan en el gráfico de arriba.',
+      'Vista previa: la posición, el tramo y el contenido de cada recarga se ajustan en el gráfico de arriba.',
     dragHint:
       'Las barras nunca se solapan — una barra arrastrada se acorta para caber en un hueco estrecho. Las marcas de porciones de gel se arrastran por separado.',
     addFuel: 'Añadir comida:',
@@ -2907,7 +2905,7 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Planificado',
     needSum: 'Necesidad',
     recipes: 'Recetas de bidones',
-    recipesHint: 'Gramos que debes pesar para cada llenado — por bidón, flask o bote.',
+    recipesHint: 'Gramos que debes pesar para cada llenado (por bidón, flask o bote).',
     ratio: 'Maltodextrina : Fructosa',
     mixRatioHint:
       'La maltodextrina y la fructosa se absorben por dos vías intestinales distintas. Combinarlas permite a tu cuerpo asimilar más carbohidratos por hora que solo con maltodextrina. El ajuste predefinido «Izo» tiene una proporción 2:1, pero el azúcar común (de forma natural, aproximadamente 1:1 glucosa y fructosa) o la miel (aproximadamente 0,8:1) dan un efecto parecido — son equivalentes naturales ya hechos de la misma mezcla. Un intestino bien entrenado también puede funcionar bien con una mezcla 1,2:1.',
@@ -3066,19 +3064,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · código abierto',
     tourRouteTitle: 'Ruta y resultado',
     tourRouteBody:
-      'Esta es una salida de ejemplo de 90 km. Define la distancia y el ritmo o carga un GPX, y las condiciones. Las tarjetas muestran si cubres carbohidratos y líquidos.',
+      'Esta es una salida de ejemplo de 90 km. Define la distancia o carga un GPX, y luego ritmo y condiciones. Las tarjetas muestran si cubres carbohidratos y líquidos.',
     tourRouteBodyMobile:
       'Esta es una salida de ejemplo de 90 km. Toca aquí para definir la distancia y el ritmo, cargar un GPX o cambiar las condiciones.',
     tourChartTitle: 'El gráfico: aporte frente a necesidad',
     tourChartBody:
-      'Línea continua: carbohidratos que absorbes por hora. Discontinua: lo que necesitas. Mantén la continua cerca de la discontinua y bajo el límite punteado. Pulsa «?» para más.',
+      'Línea continua: carbohidratos absorbidos por hora. Discontinua: necesidad. Mantén la continua cerca de la discontinua y bajo el límite de absorción punteado. Más en «?».',
     tourChartBodyMobile:
-      'Línea continua: carbohidratos que absorbes por hora. Discontinua: lo que necesitas. Quédate bajo el límite punteado. Desliza el dedo para leer los valores.',
+      'Línea continua: carbohidratos absorbidos por hora. Discontinua: necesidad. Quédate bajo el límite de absorción punteado. Desliza el dedo para leer valores.',
     tourFillTitle: 'Un bidón en la ruta',
     tourFillBody:
       'Arrastra la barra para mover este bidón por la ruta; arrastra un borde para cambiar cuánto dura. Pasa el ratón por encima para cambiar su contenido.',
     tourFillBodyMobile:
-      'Toca un bidón para abrirlo. «Desde» y «hasta» lo mueven por la ruta; los botones de al lado cambian su contenido.',
+      'Toca un bidón para abrirlo. «Desde» y «hasta» lo sitúan en la ruta; los botones de al lado cambian su contenido.',
     tourAutoplanTitle: 'Deja que la app lo planifique',
     tourAutoplanBody:
       'Pulsa «Sugerir un plan» para crear uno a partir de tu ruta, tu equipo y tus productos. Tómalo como punto de partida y ajústalo en el gráfico.',
@@ -3224,7 +3222,7 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Cuánto va en cada bidón',
     combineCrossTypeConfirmTitle: '¿Combinar izo y gel en una sola tanda?',
     combineCrossTypeConfirmBody:
-      'Esta tanda combinada toma la proporción malto:fructosa, la sal y el cítrico (cantidad y origen) de tus ajustes de izo. Los valores propios del gel se quedan guardados, pero no se aplican mientras estén combinados — edítalos en el izo. La concentración del gel (g/100 ml) se sigue ajustando por separado.',
+      'Esta tanda combinada toma la proporción malto:fructosa, la sal y el cítrico (cantidad y origen) de tus ajustes de izo. Los valores propios del gel se quedan guardados, pero no se aplican a esta tanda; edítalos en el izo. La concentración del gel (g/100 ml) se sigue ajustando por separado.',
     combineCrossTypeConfirmCancel: 'Cancelar',
     combineCrossTypeConfirmConfirm: 'Combinar',
     gelLockedNote:
@@ -3250,11 +3248,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Cancelar',
     importPlanConfirmConfirm: 'Importar',
     importPlanError:
-      'No se ha podido leer ese archivo — comprueba que sea un plan exportado de Carb Fueling válido.',
+      'No se ha podido leer ese archivo. Comprueba que sea un plan exportado de Carb Fueling válido.',
     importPlanSuccess: 'Plan importado.',
     sharedPlanConfirmTitle: 'Se ha abierto un plan compartido',
     sharedPlanConfirmBody:
-      '¿Cargarlo? Tu plan actual — ruta, equipo, mezcla, productos y paradas — se sustituirá. Puedes deshacerlo con ↶ hasta que recargues la página.',
+      '¿Cargarlo? Se sustituirá tu plan actual: ruta, equipo, mezcla, productos y paradas. Puedes deshacerlo con ↶ hasta que recargues la página.',
     sharedPlanConfirmCancel: 'Cancelar',
     sharedPlanConfirmConfirm: 'Cargar',
     sharePlanButton: 'Compartir',
@@ -3265,22 +3263,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Copiar imagen',
     shareDownloadPng: 'Descargar PNG',
     shareCopied: 'Copiado al portapapeles.',
-    shareCopyError: 'No se ha podido copiar — selecciona el texto y cópialo a mano.',
-    shareCopyImageError: 'No se ha podido copiar la imagen — usa «Descargar PNG».',
+    shareCopyError: 'No se ha podido copiar. Selecciona el texto y cópialo a mano.',
+    shareCopyImageError: 'No se ha podido copiar la imagen. Usa «Descargar PNG».',
     shareDownloadError: 'No se ha podido guardar el archivo. Inténtalo de nuevo.',
-    shareQrTooLarge: 'Este plan es demasiado grande para un código QR — comparte el enlace.',
+    shareQrTooLarge: 'Este plan es demasiado grande para un código QR. Comparte el enlace.',
     shareFileBadge: 'insignia',
     shareFileQr: 'qr',
     shareFileChart: 'grafico',
     shareFormatLink: 'Solo enlace',
-    shareFormatLinkHint: 'Pégalo donde quieras — abre el mismo plan.',
+    shareFormatLinkHint: 'Pégalo donde quieras: abre tu plan.',
     shareFormatText: 'Enlace con resumen',
     shareFormatTextHint:
-      'Un resumen de una frase más el enlace — para publicaciones y descripciones sin vista previa del enlace.',
+      'Un resumen de una frase más el enlace, para publicaciones y descripciones sin vista previa del enlace.',
     shareFormatBadge: 'Insignia',
     shareFormatBadgeHint: 'Las cifras clave junto a las curvas de carbohidratos e hidratación.',
     shareFormatQr: 'Solo QR',
-    shareFormatQrHint: 'Escanéalo con el móvil — el plan se abre directamente.',
+    shareFormatQrHint: 'Escanéalo con el móvil y confirma la carga del plan.',
     shareFormatChart: 'Gráfico con pie',
     shareFormatChartHint: 'La curva de aporte y necesidad con un pie de una línea.',
     shareBlurbTemplate: 'Carb fueling: {dist}km en {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -3338,7 +3336,7 @@ export const STR: Record<Lang, StringTable> = {
     autoplanStopsNoneHint: 'Sin parar: el plan saca el máximo de lo que llevas encima.',
     autoplanStopsKeepAndAdd: 'Añadir más',
     autoplanStopsKeepAndAddHint:
-      'Tus paradas se mantienen, y solo aparecen nuevas donde la salida de verdad las necesita.',
+      'Tus paradas se mantienen, y solo aparecen nuevas donde la ruta de verdad las necesita.',
     autoplanStopsKeepOnly: 'Solo las mías',
     autoplanStopsKeepOnlyHint: 'Sin paradas nuevas: sacamos el máximo de las que tienes.',
     autoplanStopsClear: 'Desde cero',
@@ -3346,20 +3344,20 @@ export const STR: Record<Lang, StringTable> = {
       'Borraremos tus paradas y planificaremos la ruta desde cero, como si no existieran.',
     autoplanGearTitle: 'El equipo que llevas',
     autoplanGearHint:
-      'Desmarca lo que no lleves hoy — solo para este plan, no cambia tu equipo guardado.',
+      'Desmarca lo que no lleves hoy. Solo vale para este plan y no cambia tu equipo guardado.',
     autoplanGearEditLink: 'Editar equipo',
     autoplanFoodEditLink: 'Editar productos',
     autoplanFoodTitle: 'Comida',
     autoplanDialogHint:
-      'Indica cuántas unidades de cada uno llevas y arrástralos para fijar el orden en que los usarás — el de arriba es la primera opción.',
+      'Indica cuántas unidades de cada uno llevas y arrástralos para fijar el orden en que los usarás: el de arriba es la primera opción.',
     autoplanDialogCountLabel: 'Cantidad',
     autoplanDialogNeedsStop: 'Este producto necesita una parada',
     autoplanDialogCancel: 'Cancelar',
     autoplanNeedsDuration: 'Primero indica una distancia y una velocidad (o un tiempo).',
     autoplanShortRideNote:
-      'Esta salida dura menos de una hora — los esfuerzos tan cortos no suelen necesitar carbohidratos, así que solo hemos planificado agua.',
+      'Esta salida dura menos de una hora. Los esfuerzos tan cortos no suelen necesitar carbohidratos, así que solo hemos planificado agua.',
     autoplanAppliedNote:
-      'Esto es una sugerencia de partida — ajústala a tu propia experiencia y preferencias.',
+      'Esto es una sugerencia de partida: ajústala a tu propia experiencia y preferencias.',
     autoplanAppliedDismiss: 'Vale',
     autoplanThinkingTitle: 'Buscando un plan mejor…',
     autoplanThinkingCancel: 'Dejar de buscar',

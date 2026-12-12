@@ -75,37 +75,37 @@ const MT_NOTICE: Partial<Record<Lang, ReactNode>> = {
   en: (
     <>
       This page was machine-translated and hasn't been checked by a native English speaker yet. The
-      numbers are verified — the wording might not be. Something sound off?{' '}
+      numbers are verified; the wording might not be. Something sound off?{' '}
       <a href="mailto:carbfueling@gmail.com">Email me</a> or{' '}
-      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">open an issue</a> — even
-      two fixed sentences help.
+      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">open an issue</a>. Even two
+      fixed sentences help.
     </>
   ),
   de: (
     <>
       Diese Seite wurde maschinell übersetzt und noch nicht von einem Muttersprachler geprüft. Die
-      Zahlen sind geprüft — der Wortlaut vielleicht nicht. Klingt etwas seltsam?{' '}
+      Zahlen sind geprüft, der Wortlaut vielleicht nicht. Klingt etwas seltsam?{' '}
       <a href="mailto:carbfueling@gmail.com">Schreib mir</a> oder{' '}
-      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">öffne ein Issue</a> — schon
+      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">öffne ein Issue</a>. Schon
       zwei korrigierte Sätze helfen.
     </>
   ),
   es: (
     <>
       Esta página se ha traducido automáticamente y todavía no la ha revisado un hablante nativo de
-      español. Las cifras están verificadas — la redacción, quizá no. ¿Algo suena raro?{' '}
+      español. Las cifras están verificadas; la redacción, quizá no. ¿Algo suena raro?{' '}
       <a href="mailto:carbfueling@gmail.com">Escríbeme</a> o{' '}
-      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">abre una issue</a> —
-      incluso dos frases corregidas ayudan.
+      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">abre una incidencia</a>.
+      Incluso dos frases corregidas ayudan.
     </>
   ),
   it: (
     <>
       Questa pagina è stata tradotta automaticamente e non è ancora stata controllata da un
-      madrelingua italiano. I numeri sono verificati — il testo forse no. C'è qualcosa che suona
+      madrelingua italiano. I numeri sono verificati, il testo forse no. C'è qualcosa che suona
       strano? <a href="mailto:carbfueling@gmail.com">Scrivimi</a> oppure{' '}
-      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">apri una issue</a> —
-      bastano anche due frasi corrette.
+      <a href="https://github.com/dzieciol-kamil/carbfueling/issues/new">apri una segnalazione</a>.
+      Bastano anche due frasi corrette.
     </>
   ),
 };
