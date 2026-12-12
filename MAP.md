@@ -13,7 +13,9 @@ moved, trust the filesystem over this file and update it.
 - `en/`, `pl/`, `de/`, `es/`, `it/` — prerendered static output (e.g. `en/planner/index.html`) committed by
   `scripts/build-static.mjs`, per ADR 0001 (language-prefixed static routing). Generated, but tracked in git.
 - `public/` — static assets served as-is by Vite.
-- `scripts/` — `dev.sh` (start dev server), `build-static.mjs` (prerender `en/`/`pl/`/`de/`/`es/`/`it/`), `renderPage.mjs`.
+- `scripts/` — `dev.sh` (start dev server), `build-static.mjs` (prerender `en/`/`pl/`/`de/`/`es/`/`it/`), `renderPage.mjs`,
+  `content-diff.mjs` (fact-preservation check for copy edits: numbers, links, images, URLs and sources
+  lines of each changed content file vs a base ref; usage in its header).
 - `.github/` — CI workflows.
 
 ## src/
@@ -84,6 +86,12 @@ moved, trust the filesystem over this file and update it.
     opens a short action menu, `planIcons.tsx` — the Planning row's shared icons, etc.).
   - `Header.tsx`, `Footer.tsx`, `SummaryCards.tsx`, `FoodLibraryChips.tsx`, `RoutePanel.tsx`,
     `SharedPlanPrompt.tsx`, `usePlanFileTransfer.ts` — top-level shared components.
+- `content/` — **content checks over the site copy** (issue #152), framework-free and loadable by plain Node:
+  `extract.ts` (visible text, numbers, links, images, sources lines from a TSX content file),
+  `policy.ts` (per-language quote/dash/form-of-address rules), `glossary.ts` (canonical UI terms from
+  `strings.ts` and their banned variants), `checks.ts` (runs every check, one case per file),
+  `knownIssues.ts` (failures that predate the checks, skipped with a #152 reference), `content.test.ts`
+  (the tests over FAQ, registry, landing and footer); unit tests in `extract.test.ts`, `policy.test.ts`.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
 - `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
@@ -99,5 +107,7 @@ moved, trust the filesystem over this file and update it.
   `docs/autoplan-rules.md` (local, gitignored).
 - App state / persistence → `src/store/appStore.ts`.
 - Any user-visible text → `src/i18n/strings.ts`.
+- Content checks (cross-language numbers/links, quotes, dashes, address, glossary) → `src/content/`;
+  fact diff for copy edits → `scripts/content-diff.mjs`.
 - Mobile UI → `src/components/mobile/`.
 - Desktop UI → `src/components/panels/` + `src/components/chart/` + `src/components/lanes/`.
