@@ -10,8 +10,8 @@ export default function RiceCakeBarsEn() {
         <a href={faqHref('en', 'fueling-100km-vs-300km')} style={articleLinkStyle}>
           fueling a 100 km ride vs. a 300+ km ride
         </a>{' '}
-        notes that after enough hours, the same gel or drink that tasted fine at the start can
-        become hard to stomach (flavor fatigue). Rice cakes are a classic answer to that problem: a
+        notes that after a few hours, the same gel or drink that tasted fine at the start can become
+        impossible to stomach (flavor fatigue). Rice cakes are a classic answer to that problem: a
         dense, compact rice bar popular among long-distance riders and ultra-distance athletes
         precisely because it tastes nothing like a sweet gel or an isotonic drink.
       </p>
@@ -40,13 +40,14 @@ export default function RiceCakeBarsEn() {
           60-90 g of carbohydrate per hour
         </a>{' '}
         target, one bar covers roughly half an hour, so it is easy to work out how many pieces a
-        given stretch of your ride needs, the same way you would with any other product entered into
-        a Carb Fueling plan.
+        given stretch of your ride needs, exactly the same way you would with any other product you
+        enter into a Carb Fueling plan.
       </p>
       <p style={articleTextStyle}>
-        The advantage of this format is texture: it holds its shape in a jersey pocket. The fat from
-        the coconut milk also gives a longer feeling of fullness than sugar alone, which can help
-        during the calmer stretch of a long ride when you no longer just need a quick energy spike.
+        The advantage of this format is texture: it holds its shape well in a jersey pocket. The fat
+        from the coconut milk also gives a longer feeling of fullness than sugar alone, which can
+        help during the calmer stretch of a long ride when you no longer just need a quick energy
+        spike.
       </p>
       <p style={articleTextStyle}>
         This particular recipe is still sweet, though: the dates and sugar see to that. If your

@@ -38,10 +38,10 @@ export default function PacePowerAbsorptionEs() {
         aumenta lo que necesitas, pero no aumenta automáticamente lo que puedes asimilar.
       </p>
       <p style={articleTextStyle}>
-        Eso cambia en el extremo de la escala de esfuerzo. Por encima de aproximadamente el 80-90 %
-        de tu esfuerzo máximo (sprints duros, o competir en el umbral o más fuerte), el cuerpo
-        desvía flujo sanguíneo del intestino hacia los músculos que trabajan y la piel. Con menos
-        sangre en el intestino, el vaciado gástrico y la absorción se vuelven más lentos. En
+        Eso solo cambia en el extremo mismo de la escala de esfuerzo. Por encima de aproximadamente
+        el 80-90 % de tu esfuerzo máximo (sprints duros, o competir en el umbral o más fuerte), el
+        cuerpo desvía flujo sanguíneo del intestino hacia los músculos que trabajan y la piel. Con
+        menos sangre en el intestino, el vaciado gástrico y la absorción se vuelven más lentos. En
         esfuerzos realmente máximos, tu límite de absorción puede bajar justo cuando la demanda está
         en lo más alto. Ese desajuste explica en buena parte por qué los esfuerzos muy duros acaban
         tan a menudo en problemas de estómago.

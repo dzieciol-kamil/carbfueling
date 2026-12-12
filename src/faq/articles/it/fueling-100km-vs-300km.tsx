@@ -6,9 +6,9 @@ export default function Fueling100kmVs300kmIt() {
     <FaqLayout lang="it" slug="fueling-100km-vs-300km">
       <h1 style={articleH1Style}>Fueling per 100 km vs. 300+ km: cosa cambia davvero</h1>
       <p style={articleTextStyle}>
-        Un giro di 100 km e uno di 300 km non sono «la stessa cosa, tre volte più lunga». Il fattore
-        limitante cambia man mano che le ore si accumulano, e un piano di fueling che funziona bene
-        per una distanza può fallire clamorosamente sull'altra.
+        Un giro di 100 km e uno di 300 km non sono «la stessa cosa, tre volte più lunga». Ciò che
+        limita davvero il tuo ritmo cambia man mano che le ore si accumulano, e un piano di fueling
+        che funziona bene per una distanza può fallire clamorosamente sull'altra.
       </p>
       <p style={articleTextStyle}>
         Su un giro più breve (diciamo 2-4 ore, più o meno quanto richiede un giro di 100 km a ritmo
@@ -58,9 +58,9 @@ export default function Fueling100kmVs300kmIt() {
       </p>
       <p style={articleTextStyle}>
         Per sforzi davvero lunghi (eventi di ultra-endurance, giornate di bikepacking che arrivano
-        fino a notte) entrano in gioco anche sonno e buio. La disciplina nel mangiare e bere tende a
-        cedere quando arriva la stanchezza, ed è facile dimenticare uno spuntino programmato quando
-        in bici ti si chiudono gli occhi. Conviene pianificare con cura e in anticipo
+        fino a notte) entrano in gioco anche sonno e buio. La disciplina nel mangiare e bere cede
+        facilmente quando arriva la stanchezza, ed è facile dimenticare uno spuntino programmato
+        quando in bici ti si chiudono gli occhi. Conviene pianificare con cura e in anticipo
         l'alimentazione notturna, invece di contare di ricordartene sul momento.
       </p>
       <p style={articleTextStyle}>

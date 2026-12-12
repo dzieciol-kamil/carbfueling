@@ -19,10 +19,10 @@ export default function CarbTransporterMixEn() {
         limit.
       </p>
       <p style={articleTextStyle}>
-        SGLT1 can move about 60g of glucose per hour, no matter how much glucose you drink. It's an
-        active, sodium-linked carrier that saturates at that rate. Drink only glucose gels or plain
-        maltodextrin, and 60g/h is your hard ceiling. Extra sugar sits in your stomach and causes
-        bloating or cramps.
+        SGLT1 can move at most about 60g of glucose per hour, no matter how much glucose you drink.
+        It's an active, sodium-linked carrier that saturates at that rate. Drink only glucose gels
+        or plain maltodextrin, and 60g/h is your hard ceiling. Extra sugar sits in your stomach and
+        causes bloating or cramps.
       </p>
       <p style={articleTextStyle}>
         GLUT5 handles fructose on a separate route, good for about another 30g per hour (see{' '}
@@ -38,7 +38,7 @@ export default function CarbTransporterMixEn() {
         up as fuel being burned (exogenous carbohydrate oxidation). Research on combined
         glucose-fructose feeding (Jeukendrup, 2010) found that pairing carb sources that use
         different transporters (what he called "multiple transportable carbohydrates") lets riders
-        oxidize carbs roughly 50% faster than glucose alone. That's the ~60g/h vs ~90g/h gap
+        oxidize carbs roughly 50% faster than glucose alone. That's exactly the ~60g/h vs ~90g/h gap
         described above (lab studies have measured up to ~105g/h).
       </p>
       <img

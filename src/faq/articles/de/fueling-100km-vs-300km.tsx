@@ -33,7 +33,7 @@ export default function Fueling100kmVs300kmDe() {
         vorher, was das Problem der Aufnahmeobergrenze selbst etwas entschärft. Größer werden
         stattdessen andere Herausforderungen: Stunden ununterbrochenen Essens und Trinkens ermüden
         den Magen, und dasselbe Gel oder Getränk, das in der zweiten Stunde noch gut geschmeckt hat,
-        kann in der achten Stunde kaum noch runtergehen (manchmal Geschmacksermüdung genannt).
+        kann in der achten Stunde gar nicht mehr runtergehen (manchmal Geschmacksermüdung genannt).
         Richtiges Essen und salzige Snacks wie{' '}
         <a href={faqHref('de', 'rice-cake-bars')} style={articleLinkStyle}>
           Rice Cakes

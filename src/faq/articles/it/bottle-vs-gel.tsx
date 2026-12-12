@@ -24,28 +24,28 @@ export default function BottleVsGelIt() {
         .
       </p>
       <p style={articleTextStyle}>
-        I gel risolvono il problema dell'ingombro. Una singola bustina di gel è piccola e densa,
-        così puoi portare diverse ore di carboidrati in una tasca della maglia senza molto peso o
-        volume. Il dosaggio è preciso: ogni bustina ha una quantità di carboidrati fissa e nota,
-        quindi non devi indovinare quanto hai appena assunto. Lo svantaggio è che un gel è
-        concentrato. Preso da solo, senza acqua, può appesantire lo stomaco o attraversare
-        l'intestino più velocemente di quanto vorresti. La maggior parte dei gel funziona meglio
-        seguita da un sorso d'acqua. E ogni bustina lascia un involucro da tenere da qualche parte
-        finché non lo puoi buttare.
+        I gel risolvono il problema dell'ingombro. Una singola bustina di gel è piccola e ad alta
+        densità energetica, così puoi portare diverse ore di carboidrati in una tasca della maglia
+        praticamente senza peso né volume. Il dosaggio è preciso: ogni bustina ha una quantità di
+        carboidrati fissa e nota, quindi non devi indovinare quanto hai appena assunto. Lo
+        svantaggio è che un gel è concentrato. Preso da solo, senza acqua, può appesantire lo
+        stomaco o attraversare l'intestino più velocemente di quanto vorresti. La maggior parte dei
+        gel funziona meglio seguita da un sorso d'acqua. E ogni bustina lascia un involucro da
+        tenere da qualche parte finché non lo puoi buttare.
       </p>
       <p style={articleTextStyle}>
-        Il cibo solido è il formato che spesso ci si dimentica di pianificare, ma trova il suo
-        spazio nei tratti più lunghi e regolari. Masticare e digerire più lentamente non sono un
-        problema quando l'intensità è abbastanza bassa, e il cibo vero aggiunge gusto e consistenza
-        che i soli gel dolci e la bevanda sportiva non possono dare. Nelle giornate molto lunghe,
-        quella varietà conta molto, perché neutralizza il gusto dolce in bocca e ti permette di
-        continuare ad assumere carboidrati anche quando non hai più voglia di dolci. Possono creare
-        problemi l'intensità e il terreno: è difficile masticare e deglutire mentre spingi forte, ed
-        è scomodo mangiare qualsiasi cosa su terreno tecnico e sconnesso, dove ti servono entrambe
-        le mani sul manubrio.
+        Il cibo solido è il formato che spesso ci si dimentica di pianificare, ma funziona benissimo
+        nei tratti più lunghi e regolari. Masticare e digerire più lentamente non sono un problema
+        quando l'intensità è abbastanza bassa, e il cibo vero aggiunge gusto e consistenza che i
+        soli gel dolci e la bevanda sportiva non possono dare. Nelle giornate molto lunghe, quella
+        varietà conta molto, perché neutralizza il gusto dolce in bocca e ti permette di continuare
+        ad assumere carboidrati anche quando non hai più voglia di dolci. Possono creare problemi
+        l'intensità e il terreno: è difficile masticare e deglutire mentre spingi forte, ed è
+        scomodo mangiare qualsiasi cosa su terreno tecnico e sconnesso, dove ti servono entrambe le
+        mani sul manubrio.
       </p>
       <p style={articleTextStyle}>
-        Nella pratica, la maggior parte degli atleti combina i formati anziché sceglierne uno solo
+        Nella pratica, la maggior parte dei ciclisti combina i formati anziché sceglierne uno solo
         per tutta la gara. La borraccia è la base costante, che sorseggi per tutto il tempo. Il gel
         è la ricarica veloce prima di uno sforzo duro, come una salita lunga o uno scatto, quando
         vuoi carboidrati subito senza fermarti a bere dalla borraccia. Il cibo solido riempie i

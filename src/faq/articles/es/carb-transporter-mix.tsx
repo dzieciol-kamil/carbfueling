@@ -21,10 +21,10 @@ export default function CarbTransporterMixEs() {
         límite de velocidad, independiente del otro.
       </p>
       <p style={articleTextStyle}>
-        El SGLT1 puede mover unos 60 g de glucosa por hora, da igual cuánta glucosa bebas. Es un
-        transportador activo, ligado al sodio, que se satura a ese ritmo. Si tomas solo geles de
-        glucosa o maltodextrina pura, 60 g/h es tu techo infranqueable: el azúcar extra se queda en
-        el estómago y provoca hinchazón o retortijones.
+        El SGLT1 puede mover como máximo unos 60 g de glucosa por hora, da igual cuánta glucosa
+        bebas. Es un transportador activo, ligado al sodio, que se satura a ese ritmo. Si tomas solo
+        geles de glucosa o maltodextrina pura, 60 g/h es tu techo infranqueable: el azúcar extra se
+        queda en el estómago y provoca hinchazón o retortijones.
       </p>
       <p style={articleTextStyle}>
         El GLUT5 se encarga de la fructosa por una vía aparte, que da para unos 30 g más por hora
@@ -42,9 +42,9 @@ export default function CarbTransporterMixEs() {
         carbohidratos exógenos). La investigación sobre la ingesta combinada de glucosa y fructosa
         (Jeukendrup, 2010) comprobó que combinar fuentes de carbohidratos que usan transportadores
         distintos (lo que él llamó «carbohidratos transportables múltiples») permite a los ciclistas
-        oxidar carbohidratos aproximadamente un 50 % más rápido que solo con glucosa. Esa es la
-        diferencia entre unos 60 g/h y unos 90 g/h descrita arriba (en laboratorio se han medido
-        hasta unos 105 g/h).
+        oxidar carbohidratos aproximadamente un 50 % más rápido que solo con glucosa. Esa es
+        exactamente la diferencia entre unos 60 g/h y unos 90 g/h descrita arriba (en laboratorio se
+        han medido hasta unos 105 g/h).
       </p>
       <img
         src={assetHref('/faq/carb-transporter-mix/absorption-cap.png')}

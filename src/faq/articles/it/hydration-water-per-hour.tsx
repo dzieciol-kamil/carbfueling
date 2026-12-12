@@ -14,10 +14,10 @@ export default function HydrationWaterPerHourIt() {
         Quanta acqua all'ora? Idratazione, caldo e tasso di sudorazione
       </h1>
       <p style={articleTextStyle}>
-        Non esiste un unico numero «bevi X ml all'ora» che vada bene per ogni atleta. Il tasso di
+        Non esiste un unico numero «bevi X ml all'ora» che vada bene per ogni ciclista. Il tasso di
         sudorazione varia enormemente da persona a persona — circa da 0,5 a 2,5 litri all'ora, a
         volte di più. Dipende dalla tua corporatura, dalla tua forma fisica e acclimatazione al
-        caldo, dalla temperatura dell'aria e dall'umidità, e da quanto stai spingendo. Due atleti
+        caldo, dalla temperatura dell'aria e dall'umidità, e da quanto stai spingendo. Due persone
         sullo stesso percorso, allo stesso ritmo, possono perdere quantità di liquidi molto diverse.
       </p>
       <p style={articleTextStyle}>
@@ -41,7 +41,7 @@ export default function HydrationWaterPerHourIt() {
         Da qui nasce un vero compromesso con il mix di carboidrati. Se prepari la borraccia molto
         concentrata per raggiungere un obiettivo alto di carboidrati, quella borraccia può contenere
         meno liquido semplice. Con il caldo, quel mix concentrato potrebbe non darti abbastanza
-        acqua per stare al passo con le perdite di sudore. Molti atleti risolvono il problema
+        acqua per stare al passo con le perdite di sudore. Molti ciclisti risolvono il problema
         portando una borraccia separata di sola acqua accanto al mix di carboidrati nelle giornate
         calde, invece di aspettarsi che una sola borraccia copra sia idratazione sia carburante.
       </p>
@@ -80,10 +80,10 @@ export default function HydrationWaterPerHourIt() {
           il sodio nel sangue
         </a>{' '}
         e porta all'iponatriemia associata all'esercizio. È l'unico problema acuto di tutto questo
-        tema che, come è documentato, può finire in ospedale, e tipicamente colpisce gli atleti più
-        lenti delle gare lunghe che bevono a ogni ristoro «per sicurezza». Per questo la barra di
-        idratazione diventa rossa anche per un surplus marcato: non c'è nessun premio per chi beve
-        più di quanto perde.
+        tema che, come è documentato, può finire in ospedale, e tipicamente colpisce i partecipanti
+        più lenti delle gare lunghe che bevono a ogni ristoro «per sicurezza». Per questo la barra
+        di idratazione diventa rossa anche per un surplus marcato: non c'è nessun premio per chi
+        beve più di quanto perde.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling prende la temperatura che imposti per il tuo percorso e il tuo sforzo, e li usa

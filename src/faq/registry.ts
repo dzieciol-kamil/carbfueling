@@ -76,8 +76,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     },
     de: {
       title: 'Flaschen auf einer langen Fahrt nachfüllen: so planst du es',
-      description:
-        'Wie du Verpflegungspunkte setzt, bevor die Lücke zwischen Bedarf und Vorrat zur Krise wird.',
+      description: 'Wo du Verpflegungspunkte setzt, damit dir nie der Treibstoff ausgeht.',
     },
     it: {
       title: 'Pianificare le ricariche delle borracce su un giro lungo',
@@ -94,7 +93,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Maltodextrin + fructose: why a transport blend beats glucose alone',
       description:
-        "Plain maltodextrin is still just glucose to your gut — here's why adding fructose changes what you can actually absorb.",
+        "Plain maltodextrin is still just glucose to your gut: here's why adding fructose changes how much you actually absorb.",
     },
     pl: {
       title: 'Malto + fruktoza: dlaczego mieszanka transportowa działa lepiej niż sama glukoza',
@@ -115,7 +114,7 @@ export const ARTICLES: FaqArticleMeta[] = [
       title:
         'Maltodextrina + fructosa: por qué una mezcla de transportadores supera a la glucosa sola',
       description:
-        'Para tu intestino, la maltodextrina sigue siendo solo glucosa — por qué añadir fructosa cambia lo que realmente puedes absorber.',
+        'Para tu intestino, la maltodextrina sigue siendo solo glucosa — por qué añadir fructosa cambia cuánto absorbes realmente.',
     },
   },
   {
@@ -163,7 +162,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Darmtraining: wie du deine Kohlenhydrattoleranz sicher steigerst',
       description:
-        'Wie du deinen Darm über Wochen an höhere Kohlenhydratmengen gewöhnst, statt es am Renntag zu riskieren.',
+        'Ein schrittweiser Plan, um mehr Kohlenhydrate pro Stunde ohne Blähungen und Krämpfe aufzunehmen.',
     },
     it: {
       title: "Allenare l'intestino: come alzare in sicurezza la tolleranza ai carboidrati",
@@ -189,7 +188,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     },
     de: {
       title: 'Flasche oder Gel? Wann was wählen',
-      description: 'Wann Flasche, Gel und feste Nahrung im Rennen jeweils ihre Stärken ausspielen.',
+      description: 'Flasche, Gel und feste Nahrung als Kohlenhydratquellen unterwegs im Vergleich.',
     },
     it: {
       title: 'Borraccia o gel? Quando e cosa scegliere',
@@ -217,7 +216,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Wie viel Wasser pro Stunde? Flüssigkeit, Hitze und Schweißrate',
       description:
-        'Warum es keine feste ml-Zahl gibt und wie Temperatur deinen echten Flüssigkeitsbedarf bestimmt.',
+        'Warum der Flüssigkeitsbedarf zwischen Radfahrern so stark schwankt und wie du deinen eigenen abschätzt.',
     },
     it: {
       title: "Quanta acqua all'ora? Idratazione, caldo e tasso di sudorazione",
@@ -246,7 +245,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Natrium auf dem Rad: wann zusätzliche Elektrolyte wirklich einen Unterschied machen',
       description:
-        'Wie du erkennst, ob du zu den „Salty Sweaters“ gehörst, und wann sich zusätzliches Natrium lohnt.',
+        'Natriumverluste über den Schweiß unterscheiden sich stark von Person zu Person: wann es sich lohnt, sie auszugleichen.',
     },
     it: {
       title: 'Sodio in bici: quando gli elettroliti extra fanno davvero la differenza',
@@ -275,7 +274,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Honig oder Haushaltszucker statt fertigem Pulver: Funktioniert das genauso gut?',
       description:
-        'Warum eine Glukose-Fruktose-Mischung aus Honig oder Zucker fast identisch wirkt wie ein Fertigprodukt.',
+        'Worauf selbstgemachte Kohlenhydratmischungen wissenschaftlich beruhen und wie sie im Vergleich zu fertigen isotonischen Pulvern abschneiden.',
     },
     it: {
       title:
@@ -305,7 +304,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur „mehr trinken“)',
       description:
-        'Warum Hitze nicht nur mehr Schweiß bedeutet, sondern auch die Kohlenhydrataufnahme deines Darms bremst.',
+        'Warum das Fahren in der Hitze verändert, was und wie viel du zu dir nehmen solltest, nicht nur, wie viel du trinkst.',
     },
     it: {
       title: 'Come il caldo cambia il tuo piano di carboidrati (non basta «bevi di più»)',
@@ -331,7 +330,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Fueling bei 100 km vs. 300 km: was sich an der Strategie ändert',
       description:
-        'Wie sich Limitierung, Geschmacksermüdung und Logistik zwischen kurzen und Ultra-Distanzen verschieben.',
+        'Warum sich die Strategie ändert, wenn eine Fahrt nicht mehr ein paar Stunden, sondern einen ganzen Tag oder länger dauert.',
     },
     it: {
       title: 'Fueling per 100 km vs. 300+ km: cosa cambia davvero',
@@ -391,7 +390,7 @@ export const ARTICLES: FaqArticleMeta[] = [
       title:
         'Selbstgemachte Geschmackszusätze: einfache Wege, um Flasche oder Gel besser schmecken zu lassen',
       description:
-        'Wie Zitrusaromen, Fruchtpulver, Hibiskus und Salz gegen Geschmacksermüdung auf langen Fahrten helfen.',
+        'Aromatropfen, gefriergetrocknete Früchte, Hibiskus und andere einfache Wege gegen eine langweilige Flasche.',
     },
     it: {
       title:
@@ -411,7 +410,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'What the chart actually shows: from bottle to bloodstream',
       description:
-        'A line-by-line walkthrough of the simulation: intake, gut, absorption limit, and deficit.',
+        'A line-by-line walkthrough of the chart: intake, stomach, absorption limit, and deficit.',
     },
     pl: {
       title: 'Co właściwie pokazuje wykres: od bidonu do krwiobiegu',
@@ -419,8 +418,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     },
     de: {
       title: 'Was das Diagramm eigentlich zeigt: von der Flasche in den Blutkreislauf',
-      description:
-        'Wie Carb Fueling Essen, Verdauung, Aufnahmeobergrenze und Defizit über die ganze Strecke sichtbar macht.',
+      description: 'Das Diagramm Linie für Linie: Zufuhr, Magen, Aufnahmeobergrenze und Defizit.',
     },
     it: {
       title: 'Cosa mostra davvero il grafico: dalla borraccia al flusso sanguigno',
@@ -449,7 +447,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Laufen vs. Rad: wie sich Kohlenhydratbedarf und -aufnahme wirklich unterscheiden',
       description:
-        'Warum dieselbe Aufnahmeobergrenze beim Laufen wegen der mechanischen Belastung trotzdem öfter Probleme macht.',
+        'Die Aufnahmeobergrenze des Darms ändert sich zwischen Laufen und Radfahren nicht, dein praktisches Ziel sollte sich aber ändern. Hier erfährst du, warum.',
     },
     it: {
       title: "Corsa vs bici: come cambiano davvero il fabbisogno e l'assorbimento dei carboidrati",
@@ -479,7 +477,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Rice Cake selbst gemacht: Verpflegung für den Moment, wenn Gele nicht mehr gehen',
       description:
-        'Ein Reisriegel-Rezept mit Nährwerten gegen Geschmacksermüdung auf sehr langen Strecken.',
+        'Ein einfacher Riegel aus Reis, Kokosmilch und Datteln: wie viele Kohlenhydrate eine Portion hat und warum echtes Essen am Ende einer langen Strecke besser ist als noch ein Gel.',
     },
     it: {
       title: 'Rice cake fatti in casa: una ricetta di cibo vero per quando i gel stancano',

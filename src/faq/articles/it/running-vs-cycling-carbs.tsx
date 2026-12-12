@@ -50,9 +50,10 @@ export default function RunningVsCyclingCarbsIt() {
         l'esito è molto diverso, perché lo sport stesso fa parte dello stress, non solo lo sforzo.
       </p>
       <p style={articleTextStyle}>
-        La conclusione pratica non è «mangia meno perché il tuo intestino è più debole». È «mangia
-        con meno margine d'errore, perché lo stesso piano grammo per grammo ha meno spazio per
-        andare storto». Gli intervalli di carboidrati all'ora per intensità e durata nell'articolo{' '}
+        La conclusione pratica non è «mangia meno perché il tuo intestino è più debole». È piuttosto
+        «mangia con meno margine d'errore, perché lo stesso piano grammo per grammo ha meno spazio
+        per andare storto». Gli intervalli di carboidrati all'ora per intensità e durata
+        nell'articolo{' '}
         <a href={faqHref('it', 'carbs-per-hour-by-intensity')} style={articleLinkStyle}>
           quanti carboidrati all'ora servono davvero
         </a>{' '}

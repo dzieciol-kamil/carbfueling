@@ -18,9 +18,9 @@ export default function BottleRefillPlanningEn() {
       </p>
       <p style={articleTextStyle}>
         Start with your total carb and fluid demand for the full distance (Carb Fueling calculates
-        both from your route and conditions). Compare that to what your bottles and flasks can
-        actually hold. Any shortfall has to come from somewhere along the way: a shop, a support
-        stop, or a water fountain.
+        both from your route and conditions). Compare that to what your containers can actually
+        hold. Any shortfall has to come from somewhere along the way: a shop, a support stop, or a
+        water fountain.
       </p>
       <img
         src={assetHref('/faq/bottle-refill-planning/shop-stops.png')}

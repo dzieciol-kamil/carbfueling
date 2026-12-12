@@ -15,8 +15,8 @@ export default function RunningVsCyclingCarbsEs() {
         carbohidratos
       </h1>
       <p style={articleTextStyle}>
-        Los corredores suelen dar por hecho que su intestino tolera peor los carbohidratos que el de
-        un ciclista. La investigación dice algo más concreto: el mecanismo de absorción no cambia
+        Los corredores a menudo dan por hecho que su intestino tolera peor los carbohidratos que el
+        de un ciclista. La investigación dice algo más concreto: el mecanismo de absorción no cambia
         entre los dos deportes. Lo que cambia es cuánta carga mecánica soporta el corredor al mismo
         tiempo, y por eso las mismas cifras sobre el papel pueden dar resultados muy distintos en la
         práctica.
@@ -53,9 +53,10 @@ export default function RunningVsCyclingCarbsEs() {
         solo el esfuerzo.
       </p>
       <p style={articleTextStyle}>
-        La conclusión práctica no es «come menos porque tu intestino es más débil». Es «come con
-        menos margen de error, porque el mismo plan, gramo a gramo, tiene menos holgura». Los rangos
-        de carbohidratos por hora según intensidad y duración del artículo{' '}
+        La conclusión práctica no es «come menos porque tu intestino es más débil». Es más bien
+        «come con menos margen de error, porque el mismo plan, gramo a gramo, tiene menos holgura
+        para que algo salga mal». Los rangos de carbohidratos por hora según intensidad y duración
+        del artículo{' '}
         <a href={faqHref('es', 'carbs-per-hour-by-intensity')} style={articleLinkStyle}>
           cuántos carbohidratos por hora necesitas de verdad
         </a>{' '}

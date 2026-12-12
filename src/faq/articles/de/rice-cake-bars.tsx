@@ -13,8 +13,8 @@ export default function RiceCakeBarsDe() {
           die Unterschiede zwischen Fueling auf 100 km und auf 300 km
         </a>{' '}
         schreiben wir, dass nach ein paar Stunden dasselbe Gel oder Getränk, das am Start noch gut
-        geschmeckt hat, kaum noch runtergehen will — das ist Geschmacksermüdung. Der Rice Cake ist
-        eine der klassischen Antworten auf dieses Problem: ein dichter, kompakter Reisriegel,
+        geschmeckt hat, gar nicht mehr runtergehen kann — das ist Geschmacksermüdung. Der Rice Cake
+        ist eine der klassischen Antworten auf dieses Problem: ein dichter, kompakter Reisriegel,
         beliebt bei Langstrecken- und Ultrafahrern, gerade weil er ganz anders schmeckt als ein
         süßes Gel oder Iso-Getränk.
       </p>

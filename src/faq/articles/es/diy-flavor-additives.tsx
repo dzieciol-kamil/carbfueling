@@ -9,11 +9,10 @@ export default function DiyFlavorAdditivesEs() {
       </h1>
       <p style={articleTextStyle}>
         En una salida larga, el sabor es más que un simple extra. Al cabo de unas horas, el mismo
-        sabor dulce se hace cada vez más difícil de tolerar (es lo que se conoce como «fatiga del
-        sabor» o saturación del paladar). Tu mezcla no ha cambiado, pero tu tolerancia hacia ella
-        sí. Si tienes una forma de variar o mejorar el sabor, es más probable que sigas bebiendo y
-        comiendo según lo previsto, y eso importa mucho más de lo que parece: un plan de
-        carbohidratos solo funciona si lo sigues.
+        sabor dulce se hace cada vez más difícil de tolerar (a veces se le llama «fatiga del
+        sabor»). Tu mezcla no ha cambiado, pero tu tolerancia hacia ella sí. Si tienes una forma de
+        variar o mejorar el sabor, es mucho más fácil ceñirte a tu plan de bebida y comida, y eso
+        importa mucho más de lo que parece: un plan de carbohidratos solo funciona si lo sigues.
       </p>
       <p style={articleTextStyle}>
         Las esencias o extractos de sabor son la solución más sencilla. Unas gotas de zumo de limón,
@@ -22,11 +21,11 @@ export default function DiyFlavorAdditivesEs() {
       </p>
       <p style={articleTextStyle}>
         La fruta liofilizada en polvo es otra opción. Te da sabor a fruta de verdad, y además una
-        pequeña cantidad de carbohidratos extra, lo que es una ventaja y no un problema. El único
+        pequeña cantidad de carbohidratos extra, lo que es más una ventaja que un problema. El único
         inconveniente es que puede formar grumos si la echas directamente en un bidón lleno. Es
         fácil evitarlo: mezcla primero el polvo con un poco de agua hasta obtener una pasta o
-        papilla homogénea, y luego añade el resto del líquido. Funciona mejor en un bidón o en un
-        gel casero.
+        papilla homogénea, y luego añade el resto del líquido. Es más bien una solución para un
+        bidón o un gel que preparas en casa.
       </p>
       <p style={articleTextStyle}>
         El hibisco, o una infusión suave, merece la pena si quieres un toque ácido natural. El

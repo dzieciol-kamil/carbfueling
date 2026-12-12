@@ -8,9 +8,9 @@ export default function Fueling100kmVs300kmEn() {
         Fueling a 100 km ride vs. a 300+ km ride: what actually changes
       </h1>
       <p style={articleTextStyle}>
-        A 100 km ride and a 300 km ride are not just "the same thing, three times longer." The
-        limiting factor changes as the hours add up, and a fueling plan that works well for one
-        distance can fail badly at the other.
+        A 100 km ride and a 300 km ride are not just "the same thing, three times longer." What
+        actually limits your pace changes as the hours add up, and a fueling plan that works well
+        for one distance can fail completely at the other.
       </p>
       <p style={articleTextStyle}>
         On a shorter ride (say 2 to 4 hours, roughly what a 100 km ride takes at a moderate pace),
@@ -31,8 +31,8 @@ export default function Fueling100kmVs300kmEn() {
         less carbohydrate per hour than it did earlier, which slightly eases the problem of the
         absorption limit itself. Other things become the bigger challenge: hours of continuous
         eating and drinking wear down your stomach, and the same gel or drink mix that tasted fine
-        at hour two can become hard to get down by hour eight (sometimes called flavor fatigue).
-        Real food and savory options such as{' '}
+        at hour two can become impossible to get down by hour eight (sometimes called flavor
+        fatigue). Real food and savory options such as{' '}
         <a href={faqHref('en', 'rice-cake-bars')} style={articleLinkStyle}>
           rice cakes
         </a>
@@ -56,10 +56,10 @@ export default function Fueling100kmVs300kmEn() {
       </p>
       <p style={articleTextStyle}>
         For truly long efforts (ultra-endurance events, bikepacking days that run into the night),
-        sleep and darkness add another layer. Eating and drinking discipline tends to slip when you
-        are tired, and it is easy to forget a scheduled feed when you are half-asleep on the bike.
-        It helps to plan overnight fueling deliberately in advance, rather than trusting yourself to
-        remember in the moment.
+        sleep and darkness add another layer. Eating and drinking discipline easily falls apart when
+        you are tired, and it is easy to forget a scheduled feed when you are half-asleep on the
+        bike. It helps to plan overnight fueling deliberately in advance, rather than trusting
+        yourself to remember in the moment.
       </p>
       <p style={articleTextStyle}>
         In Carb Fueling, you can plan a ride either by duration or by distance and pace, so the same

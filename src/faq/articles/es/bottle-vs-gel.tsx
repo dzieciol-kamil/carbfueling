@@ -34,14 +34,14 @@ export default function BottleVsGelEs() {
         hasta que puedas tirarlo a una papelera.
       </p>
       <p style={articleTextStyle}>
-        La comida sólida es el formato que la gente olvida planificar, pero se gana su sitio en
-        tramos más largos y regulares. Masticar y una digestión más lenta no son un problema cuando
-        la intensidad es lo bastante baja, y la comida de verdad aporta un sabor y una textura que
-        no dan por sí solos los geles dulces y la bebida isotónica. En jornadas muy largas, esa
-        variedad importa mucho, porque neutraliza el sabor dulce en la boca y te permite seguir
-        tomando carbohidratos incluso cuando ya no te apetece nada azucarado. La intensidad y el
-        terreno pueden complicarlo: cuesta masticar y tragar mientras aprietas, y es incómodo comer
-        en terreno técnico y bacheado, donde necesitas las dos manos en el manillar.
+        La comida sólida es el formato que la gente a menudo olvida planificar, pero funciona de
+        maravilla en tramos más largos y regulares. Masticar y una digestión más lenta no son un
+        problema cuando la intensidad es lo bastante baja, y la comida de verdad aporta un sabor y
+        una textura que no dan por sí solos los geles dulces y la bebida isotónica. En jornadas muy
+        largas, esa variedad importa mucho, porque neutraliza el sabor dulce en la boca y te permite
+        seguir tomando carbohidratos incluso cuando ya no te apetece nada azucarado. La intensidad y
+        el terreno pueden complicarlo: cuesta masticar y tragar mientras aprietas, y es incómodo
+        comer en terreno técnico y bacheado, donde necesitas las dos manos en el manillar.
       </p>
       <p style={articleTextStyle}>
         En la práctica, la mayoría de los ciclistas combinan los formatos en lugar de elegir uno

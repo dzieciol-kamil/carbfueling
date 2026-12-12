@@ -9,9 +9,9 @@ export default function DiyFlavorAdditivesEn() {
       </h1>
       <p style={articleTextStyle}>
         On a long ride, flavor is more than a nice extra. After a few hours, the same sweet taste
-        gets harder to stomach (riders call this flavor fatigue or palate fatigue). Your mix has not
-        changed, but your tolerance for it has. If you have a way to vary or improve the flavor, you
-        are more likely to keep drinking and eating on schedule, and that matters a lot more than it
+        gets harder to stomach (this is sometimes called flavor fatigue). Your mix has not changed,
+        but your tolerance for it has. If you have a way to vary or improve the flavor, it is much
+        easier to stick to your drinking and eating plan, and that matters a lot more than it
         sounds: a carb plan only works if you follow it.
       </p>
       <p style={articleTextStyle}>
@@ -21,10 +21,10 @@ export default function DiyFlavorAdditivesEn() {
       </p>
       <p style={articleTextStyle}>
         Freeze-dried fruit powder is another option. It gives you real fruit flavor, plus a small
-        amount of extra carbs, which is a bonus rather than a problem. The one issue is that it can
+        amount of extra carbs, which is more of a bonus than a problem. The one issue is that it can
         clump if you tip it straight into a full bottle. That is easy to avoid: mix the powder into
         a small amount of water first, until it forms a smooth paste or slurry, then pour in the
-        rest of the liquid. This works best for a bottle or a homemade gel.
+        rest of the liquid. This is more of a fix for a bottle or gel you prepare at home.
       </p>
       <p style={articleTextStyle}>
         Hibiscus, or a light tea infusion, is worth trying if you want a natural sour edge. Hibiscus

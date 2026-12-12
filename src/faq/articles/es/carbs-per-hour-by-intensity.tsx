@@ -14,8 +14,7 @@ export default function CarbsPerHourByIntensityEs() {
       <p style={articleTextStyle}>
         No existe un único número correcto de gramos por hora. La cantidad adecuada depende sobre
         todo de cuánto tiempo pedaleas y a qué intensidad. Lo que sigue es un rango práctico para la
-        mayoría de los ciclistas, no una regla estricta. Tómalo como un punto de partida que ajustar
-        según cómo te sientas.
+        mayoría de los ciclistas. Es solo un punto de partida que ajustar según cómo te sientas.
       </p>
       <p style={articleTextStyle}>
         En una salida suave de menos de una hora, los carbohidratos apenas cuentan. Las reservas de
@@ -25,8 +24,9 @@ export default function CarbsPerHourByIntensityEs() {
       </p>
       <p style={articleTextStyle}>
         Cuando la salida se alarga a 1–2,5 horas, los carbohidratos empiezan a ganarse su sitio. El
-        rango útil aquí suele ser de 30–60 g por hora. El objetivo es ahorrar tus reservas de
-        glucógeno y rendir bien en la parte final de la salida, no reponer cada caloría que quemas.
+        rango útil aquí suele ser de 30–60 g por hora. El objetivo es sobre todo ahorrar tus
+        reservas de glucógeno y rendir bien en la parte final de la salida, no reponer cada caloría
+        que quemas.
       </p>
       <p style={articleTextStyle}>
         A partir de unas 2,5–3 horas, sobre todo si el ritmo es de moderado a alto, vale la pena

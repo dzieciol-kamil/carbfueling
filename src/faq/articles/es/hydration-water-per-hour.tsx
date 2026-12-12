@@ -36,11 +36,11 @@ export default function HydrationWaterPerHourEs() {
       </p>
       <p style={articleTextStyle}>
         Esto plantea un verdadero dilema al preparar la mezcla de carbohidratos. Si preparas el
-        bidón muy concentrado para alcanzar un objetivo alto de carbohidratos, ese bidón no puede
-        llevar a la vez tanta agua. En una salida con calor, esa mezcla concentrada puede no darte
-        suficiente agua para compensar lo que sudas. Muchos ciclistas lo resuelven llevando, los
-        días de calor, un bidón aparte de agua sola junto al de la mezcla de carbohidratos, en lugar
-        de esperar que un solo bidón cubra hidratación y combustible.
+        bidón muy concentrado para alcanzar un objetivo alto de carbohidratos, ese mismo bidón puede
+        llevar menos agua. En una salida con calor, esa mezcla concentrada puede no darte suficiente
+        agua para compensar lo que sudas. Muchos ciclistas lo resuelven llevando, los días de calor,
+        un bidón aparte de agua sola junto al de la mezcla de carbohidratos, en lugar de esperar que
+        un solo bidón cubra hidratación y combustible.
       </p>
       <p style={articleTextStyle}>
         No necesitas reponer cada gramo de sudor en tiempo real — arrastrar un pequeño déficit de

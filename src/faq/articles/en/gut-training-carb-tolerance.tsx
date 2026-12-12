@@ -12,10 +12,11 @@ export default function GutTrainingCarbToleranceEn() {
     <FaqLayout lang="en" slug="gut-training-carb-tolerance">
       <h1 style={articleH1Style}>Training your gut: how to safely raise your carb tolerance</h1>
       <p style={articleTextStyle}>
-        Your gut's ability to absorb carbs during exercise is not fixed. It works a bit like a
-        muscle: repeated exposure to carbs while you ride trains your intestine to move sugar
-        faster, with less bloating and fewer cramps. This adaptation takes weeks of consistent
-        practice, and you can't switch it on the morning of a race by simply drinking more.
+        Your gut's ability to absorb carbs during exercise is not fixed. It can be trained, much
+        like a muscle: repeated exposure to carbs in training teaches your intestine to move sugar
+        faster, with less bloating and a lower risk of cramps. This adaptation takes weeks of
+        consistent practice, and you can't switch it on the morning of a race by simply drinking
+        more.
       </p>
       <p style={articleTextStyle}>
         It is safest to build this tolerance gradually. Start well below your eventual target:
