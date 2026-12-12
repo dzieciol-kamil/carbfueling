@@ -411,11 +411,11 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'What the chart actually shows: from bottle to bloodstream',
       description:
-        'A line-by-line walkthrough of the simulation — intake, gut, absorption limit, and deficit.',
+        'A line-by-line walkthrough of the simulation: intake, gut, absorption limit, and deficit.',
     },
     pl: {
       title: 'Co właściwie pokazuje wykres: od bidonu do krwiobiegu',
-      description: 'Wykres linia po linii — spożycie, żołądek, limit wchłaniania i niedobór.',
+      description: 'Wykres linia po linii: spożycie, żołądek, limit wchłaniania i niedobór.',
     },
     de: {
       title: 'Was das Diagramm eigentlich zeigt: von der Flasche in den Blutkreislauf',

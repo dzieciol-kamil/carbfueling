@@ -14,10 +14,10 @@ export default function WhatTheChartShowsDe() {
         Was das Diagramm eigentlich zeigt: von der Flasche in den Blutkreislauf
       </h1>
       <p style={articleTextStyle}>
-        Jeder Punkt im Diagramm entspricht dem, was du an einer bestimmten Stelle der Strecke essen
-        oder trinken willst. Ein Gel, ein Schluck Wasser oder Iso-Getränk aus der Flasche, eine
-        Banane an einem Stopp. Das Diagramm erfasst das genau dort, wo es auf der Strecke passieren
-        soll, nicht als eine einzige Summe für die gesamte Fahrt.
+        Das Diagramm zeigt, was du an einer bestimmten Stelle der Strecke essen oder trinken willst:
+        ein Gel, ein Schluck Wasser oder Iso-Getränk aus der Flasche, eine Banane an einem Stopp.
+        Das Diagramm erfasst das genau dort, wo es auf der Strecke passieren soll, nicht als eine
+        einzige Summe für die gesamte Fahrt.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/intake-vessels.jpg')}
@@ -27,9 +27,9 @@ export default function WhatTheChartShowsDe() {
       <p style={articleTextStyle}>
         Essen und Trinken werden nicht in dem Moment zu nutzbarem Treibstoff, in dem sie deinen Mund
         erreichen. Sie landen zuerst in Magen und Darm, wo sie allmählich verdaut werden. Zwischen
-        dem Essen von etwas und der Fähigkeit deines Körpers, es zu nutzen, vergeht echte Zeit. Das
-        Diagramm zeigt diesen gesamten Prozess — Kohlenhydrate warten eine Weile im Magen, statt
-        sofort nach dem Schlucken verfügbar zu werden.
+        dem Essen und dem Zeitpunkt, an dem dein Körper es nutzen kann, liegt eine echte
+        Verzögerung. Das Diagramm zeigt diesen gesamten Prozess: Kohlenhydrate warten eine Weile im
+        Magen, statt sofort nach dem Schlucken verfügbar zu werden.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/gut-strip.jpg')}
@@ -40,11 +40,11 @@ export default function WhatTheChartShowsDe() {
         Egal wie viel du isst, dein Darm lässt pro Stunde nur eine begrenzte Menge Kohlenhydrate in
         den Blutkreislauf. Das ist die Aufnahmeobergrenze, und im Diagramm erscheint sie als
         waagerechte Begrenzungslinie. Bei einer guten Glukose-Fruktose-Mischung liegt diese
-        Obergrenze für die meisten Fahrer bei ca. 90 g pro Stunde — sieh dir an,{' '}
+        Obergrenze für die meisten Fahrer bei ca. 90 g pro Stunde. Sieh dir an,{' '}
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           warum diese Obergrenze existiert und wie das Mischen von Zuckerarten sie anhebt
         </a>
-        . Mehr zu essen als die Obergrenze bringt nichts — der Überschuss bleibt einfach länger im
+        . Mehr zu essen, als die Obergrenze erlaubt, bringt nichts: Der Überschuss bleibt länger im
         Magen liegen.
       </p>
       <img
@@ -54,17 +54,18 @@ export default function WhatTheChartShowsDe() {
       />
       <p style={articleTextStyle}>
         Die gestrichelte Linie „Bedarf“ ist die Nachfrageseite. Sie zeigt, wie viele Kohlenhydrate
-        die Strecke zu einer bestimmten Stunde von dir verlangt, abhängig von der
-        Belastungsintensität — fährst du einen steilen Anstieg hoch, steigt die Linie, rollst du auf
-        der anderen Seite hinunter, fällt sie.
+        die Strecke in einer bestimmten Stunde von dir verlangt, abhängig von der
+        Belastungsintensität. Ist eine GPX-Datei geladen und das GPX-Profil eingeschaltet, steigt
+        die Linie, wenn du einen steilen Anstieg hochfährst, und fällt, wenn du auf der anderen
+        Seite hinunterrollst.
       </p>
       <p style={articleTextStyle}>
         Ihr gegenüber steht „aufgenommen“: wie viele Kohlenhydrate der Körper tatsächlich
-        aufgenommen hat und nutzen kann, begrenzt gleichzeitig durch zwei Dinge — wie viel du
-        gegessen hast, und die Aufnahmeobergrenze. Selbst ein gut versorgter Fahrer bringt die Linie
-        der aufgenommenen Kohlenhydrate nicht über die Obergrenze hinaus. Beide Linien (Bedarf und
-        Aufgenommenes) Stunde für Stunde nebeneinander zu beobachten, ist der Kern des Lesens dieses
-        Diagramms.
+        aufgenommen hat und nutzen kann. Diese Menge begrenzen zwei Dinge gleichzeitig: wie viel du
+        gegessen hast und die Aufnahmeobergrenze. Selbst ein gut versorgter Fahrer bringt die Linie
+        der aufgenommenen Kohlenhydrate nicht über die Aufnahmeobergrenze hinaus. Beim Lesen dieses
+        Diagramms geht es vor allem darum, beide Linien (Bedarf und Aufgenommenes) Stunde für Stunde
+        nebeneinander zu beobachten.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/need-absorbed.jpg')}
@@ -72,9 +73,10 @@ export default function WhatTheChartShowsDe() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Wenn das Aufgenommene auf einem Streckenabschnitt unter den Bedarf fällt, wird diese Lücke
-        als Defizit markiert. Genau hier baut sich still das Risiko eines Hungerasts auf — nicht in
-        einem dramatischen Moment, sondern Minute für Minute, Kilometer für Kilometer. Sieh dir an,{' '}
+        Wenn das Aufgenommene auf einem Streckenabschnitt unter den Bedarf fällt, wird die Lücke
+        zwischen beiden Linien als Defizit markiert. Hier baut sich das Risiko eines Hungerasts
+        still auf, Minute für Minute, Kilometer für Kilometer statt in einem dramatischen Moment.
+        Sieh dir an,{' '}
         <a href={faqHref('de', 'bonk-crisis')} style={articleLinkStyle}>
           was passiert, wenn diese Lücke zu lange anhält
         </a>{' '}
@@ -86,9 +88,10 @@ export default function WhatTheChartShowsDe() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Flüssigkeit funktioniert genau gleich, mit ihrem eigenen Linienpaar: getrunkene Flüssigkeit
-        gegen Schweißverlust — du verfolgst es auf dieselbe Weise, nur für die Flüssigkeitszufuhr
-        statt für Kohlenhydrate.
+        Flüssigkeit hat ein eigenes Linienpaar: getrunkene Flüssigkeit gegen Schweißverlust. Du
+        liest es wie die Kohlenhydratlinien, aber in der Flüssigkeitsansicht gibt es keinen
+        Magenfüllstand-Streifen, und die Aufnahmeobergrenze ist kein harter Grenzwert. Die
+        Flüssigkeitslinie kann darüber steigen und wird dann gelb, danach orange und rot.
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/fluid-lines.png')}
@@ -96,10 +99,9 @@ export default function WhatTheChartShowsDe() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Diesen gesamten Prozess direkt sichtbar zu machen, statt einer einzigen Zahl, ist der
-        eigentliche Sinn dieses Diagramms. Es verwandelt die Frage „Habe ich heute genug gegessen?“,
-        die du sonst erst nach der Fahrt beantwortest, in etwas, das du im Voraus siehst — Stunden
-        im Voraus — und noch korrigieren kannst.
+        Das Diagramm macht den gesamten Prozess direkt sichtbar statt einer einzigen Zahl, damit du
+        die Frage, ob du heute genug gegessen hast, nicht erst nach der Fahrt beantwortest: Du
+        siehst es Stunden im Voraus und kannst es noch korrigieren.
       </p>
       <p>
         <a href={appHref('de')} style={articleLinkStyle}>
