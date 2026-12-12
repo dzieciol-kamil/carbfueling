@@ -480,12 +480,12 @@ export default function LandingDe() {
               <img
                 className="is-light"
                 src={assetHref('/landing/hero.png')}
-                alt="Carb Fueling App: Strecke, Abdeckungskarten und das Diagramm des Fueling-Plans"
+                alt="Carb-Fueling-App: Strecke, Abdeckungskarten und das Diagramm des Fueling-Plans"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/hero-dark.png')}
-                alt="Carb Fueling App: Strecke, Abdeckungskarten und das Diagramm des Fueling-Plans"
+                alt="Carb-Fueling-App: Strecke, Abdeckungskarten und das Diagramm des Fueling-Plans"
               />
             </figure>
           </div>
@@ -504,7 +504,7 @@ export default function LandingDe() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h2 className="landing-q">
-              Saugen Gele und Iso-Getränke leise <br />
+              Saugen Gele und Iso-Getränke <br />
               dein Portemonnaie leer, obwohl du <br />
               nicht auf sie verzichten <br />
               willst?
@@ -517,12 +517,12 @@ export default function LandingDe() {
               <img
                 className="is-light"
                 src={assetHref('/landing/mix.png')}
-                alt="Mix- und Flaschen-Panel: das Iso-Rezept, abgemessen in Honig, Salz und Zitrone"
+                alt="Mix-Panel: das Iso-Rezept mit abgemessenen Mengen Honig, Salz und Zitrone"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/mix-dark.png')}
-                alt="Mix- und Flaschen-Panel: das Iso-Rezept, abgemessen in Honig, Salz und Zitrone"
+                alt="Mix-Panel: das Iso-Rezept mit abgemessenen Mengen Honig, Salz und Zitrone"
               />
             </figure>
           </div>
@@ -542,8 +542,8 @@ export default function LandingDe() {
           <div className="landing-cluster">
             <h2 className="landing-q">
               Schon mal bei einer Fahrt oder einem <br />
-              langen Lauf eingebrochen — und dir <br />
-              gewünscht, du hättest es kommen <br />
+              langen Lauf einen Hungerast gehabt und dir <br />
+              gewünscht, du hättest ihn kommen <br />
               sehen?
             </h2>
             <figure className="landing-shot">
@@ -554,12 +554,12 @@ export default function LandingDe() {
               <img
                 className="is-light"
                 src={assetHref('/landing/chart.png')}
-                alt="Das Plan-Diagramm zeigt die Lücke zwischen aufgenommenen und verbrannten Kohlenhydraten"
+                alt="Das Plan-Diagramm zeigt die Lücke zwischen den aufgenommenen Kohlenhydraten und dem Bedarf"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/chart-dark.png')}
-                alt="Das Plan-Diagramm zeigt die Lücke zwischen aufgenommenen und verbrannten Kohlenhydraten"
+                alt="Das Plan-Diagramm zeigt die Lücke zwischen den aufgenommenen Kohlenhydraten und dem Bedarf"
               />
             </figure>
           </div>

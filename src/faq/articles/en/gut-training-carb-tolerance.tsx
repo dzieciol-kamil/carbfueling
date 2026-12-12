@@ -12,29 +12,29 @@ export default function GutTrainingCarbToleranceEn() {
     <FaqLayout lang="en" slug="gut-training-carb-tolerance">
       <h1 style={articleH1Style}>Training your gut: how to safely raise your carb tolerance</h1>
       <p style={articleTextStyle}>
-        Your gut's ability to absorb carbs during exercise is not fixed. It works a bit like a
-        muscle: repeated exposure to carbs while you ride trains your intestine to move sugar
-        faster, with less bloating and fewer cramps. This adaptation takes weeks of consistent
-        practice. It is not something you can switch on the morning of a race by simply drinking
+        Your gut's ability to absorb carbs during exercise is not fixed. It can be trained, much
+        like a muscle: repeated exposure to carbs in training teaches your intestine to move sugar
+        faster, with less bloating and a lower risk of cramps. This adaptation takes weeks of
+        consistent practice, and you can't switch it on the morning of a race by simply drinking
         more.
       </p>
       <p style={articleTextStyle}>
-        The safest way to build this tolerance is gradual. Start well below your eventual target —
+        It is safest to build this tolerance gradually. Start well below your eventual target:
         around 30g of carbs per hour is a reasonable starting point for most riders. Then increase
         the amount slowly, by roughly 5-10g per hour every week or two. Give your gut time to adapt
         at each step before pushing higher. Riders who jump straight to{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           ~90g/h
         </a>{' '}
-        without this buildup often end up with stomach pain, bloating, or diarrhea instead of extra
-        energy.
+        without this buildup more often end up with stomach pain, bloating, or diarrhea instead of
+        extra energy.
       </p>
       <p style={articleTextStyle}>
-        Practice at the intensity and duration you expect to race at, not just on easy rides. Gut
-        comfort at a relaxed pace does not predict gut comfort under hard effort. As your effort
-        rises, your body sends more blood to your working muscles and less to your digestive system,
-        so the same amount of carbs can feel much harder to absorb late in a hard race than during
-        an easy training spin.
+        Practice at the intensity and for the duration you expect in the race, not just on easy
+        rides. Gut comfort at a relaxed pace does not predict how your gut will cope with hard
+        effort. As your effort rises, your body sends more blood to your working muscles and less to
+        your digestive system, so the same amount of carbs can be much harder to absorb late in a
+        hard race than during an easy training spin.
       </p>
       <p style={articleTextStyle}>
         Also practice with the exact products and mix (the maltodextrin-fructose ratio) you plan to
@@ -43,7 +43,7 @@ export default function GutTrainingCarbToleranceEn() {
         your practice.
       </p>
       <p style={articleTextStyle}>
-        Flavor fatigue is real too — a flavor that tastes fine for one hour can become hard to
+        Flavor fatigue is a problem too: a flavor that tastes fine for one hour can become hard to
         stomach after three or four, so it helps to test that during long training rides as well.
         You could try mixing things up, e.g.{' '}
         <a href={faqHref('en', 'diy-flavor-additives')} style={articleLinkStyle}>
@@ -57,21 +57,21 @@ export default function GutTrainingCarbToleranceEn() {
       </p>
       <p style={articleTextStyle}>
         A few common causes of stomach trouble are worth ruling out before you blame the carbs
-        themselves. Bottles that are mixed too concentrated raise the osmolality of the drink, which
+        themselves. Mixing your bottles too concentrated raises the osmolality of the drink, which
         pulls water into the gut and can cause cramping. Eating a lot of fat, fiber, or protein
         right before or during hard exercise slows digestion and competes for the same limited blood
         flow. Being dehydrated makes carb absorption worse on top of that. And simply taking in more
-        carbs per hour than your gut is currently trained for will cause problems no matter how
-        well-formulated the product is.
+        carbs per hour than your gut is currently trained for will cause problems no matter how well
+        formulated the product is.
       </p>
       <p style={articleTextStyle}>
-        Once you know your current trained ceiling, plan around it instead of guessing. Carb Fueling
-        shows your absorption cap live as you dial in your bottle and gel mix ratio, so you can
-        match it to what your gut has actually practiced, then build a fueling schedule that stays
-        under it instead of overshooting on race day. One caveat: no matter how you dial in your
-        bottle and gel mix ratio, Carb Fueling's absorption cap tops out around 92g/h. That's a
-        deliberate safe default, not a hard physiological wall — a small number of very well-trained
-        guts can push past it — but it's a sensible ceiling for the vast majority of riders.
+        Once you know your current trained limit, plan around it rather than guessing. Carb Fueling
+        shows your absorption limit live as you dial in your bottle and gel mix ratio. Match the
+        ratio to what your gut has actually practiced, then build a fueling schedule that stays
+        under that limit instead of overshooting on race day. Whatever ratio you set, though, Carb
+        Fueling's absorption limit tops out around 92g/h. That's a deliberate, safe, fixed ceiling
+        built into the app, not a hard physiological wall. A small number of very well-trained guts
+        can push past it, but for the vast majority of riders it's a sensible limit.
       </p>
       <p style={articleSourcesStyle}>
         Sources:{' '}
@@ -87,7 +87,7 @@ export default function GutTrainingCarbToleranceEn() {
       </p>
       <p>
         <a href={appHref('en')} style={articleLinkStyle}>
-          Check your absorption cap →
+          Check your absorption limit →
         </a>
       </p>
     </FaqLayout>

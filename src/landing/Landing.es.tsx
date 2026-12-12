@@ -504,9 +504,9 @@ export default function LandingEs() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h2 className="landing-q">
-              ¿Los geles y los isotónicos <br />
-              te vacían el bolsillo sin <br />
-              que lo notes, pero no <br />
+              ¿Notas cómo los geles y <br />
+              los isotónicos te vacían <br />
+              el bolsillo, pero no <br />
               quieres dejarlos?
             </h2>
             <figure className="landing-shot">
@@ -517,12 +517,12 @@ export default function LandingEs() {
               <img
                 className="is-light"
                 src={assetHref('/landing/mix.png')}
-                alt="Panel de mezcla y bidones: la receta isotónica, medida en miel, sal y limón"
+                alt="Panel de mezcla: la receta de la bebida isotónica, con cantidades medidas de miel, sal y limón"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/mix-dark.png')}
-                alt="Panel de mezcla y bidones: la receta isotónica, medida en miel, sal y limón"
+                alt="Panel de mezcla: la receta de la bebida isotónica, con cantidades medidas de miel, sal y limón"
               />
             </figure>
           </div>
@@ -554,12 +554,12 @@ export default function LandingEs() {
               <img
                 className="is-light"
                 src={assetHref('/landing/chart.png')}
-                alt="El gráfico de planificación, con el déficit entre los carbohidratos absorbidos y los quemados"
+                alt="El gráfico de planificación, con el déficit de carbohidratos absorbidos frente a la necesidad"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/chart-dark.png')}
-                alt="El gráfico de planificación, con el déficit entre los carbohidratos absorbidos y los quemados"
+                alt="El gráfico de planificación, con el déficit de carbohidratos absorbidos frente a la necesidad"
               />
             </figure>
           </div>
@@ -617,7 +617,7 @@ export default function LandingEs() {
               href={faqHref('es')}
               style={{ fontSize: 13, fontWeight: 600, color: 'var(--muted-2)', marginTop: 4 }}
             >
-              ¿Te preguntas por qué funciona? Lee las FAQ →
+              ¿Te da curiosidad saber por qué funciona? Lee las preguntas frecuentes →
             </a>
           </div>
         </section>

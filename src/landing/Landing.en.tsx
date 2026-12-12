@@ -473,8 +473,8 @@ export default function LandingEn() {
             </h1>
             <figure className="landing-shot">
               <figcaption className="landing-cap">
-                Plan how many carbs and how much fluid to take on your route — and how to spread
-                them out over time.
+                Plan how many carbs and how much fluid to take on your route, and how to spread them
+                out over time.
               </figcaption>
               <img
                 className="is-light"
@@ -503,25 +503,25 @@ export default function LandingEn() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h2 className="landing-q">
-              Do gels and isotonic drinks quietly drain <br />
+              Do gels and isotonic drinks drain <br />
               your wallet, even though you <br />
               don't want to give <br />
               them up?
             </h2>
             <figure className="landing-shot">
               <figcaption className="landing-cap">
-                Mix your own drink from what you have in your kitchen — the planner gives you the
+                Mix your own drink from what you have in your kitchen. The planner gives you the
                 proportions.
               </figcaption>
               <img
                 className="is-light"
                 src={assetHref('/landing/mix.png')}
-                alt="Mix & bottles panel: the isotonic recipe, measured out in honey, salt and lemon"
+                alt="Mix panel: the isotonic drink recipe, with measured amounts of honey, salt, and lemon"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/mix-dark.png')}
-                alt="Mix & bottles panel: the isotonic recipe, measured out in honey, salt and lemon"
+                alt="Mix panel: the isotonic drink recipe, with measured amounts of honey, salt, and lemon"
               />
             </figure>
           </div>
@@ -540,23 +540,24 @@ export default function LandingEn() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h2 className="landing-q">
-              Ever bonked out on a ride or a long run <br />— and wished you'd seen <br />
+              Ever bonked on a ride or a long run <br />
+              and wished you'd seen <br />
               it coming?
             </h2>
             <figure className="landing-shot">
               <figcaption className="landing-cap">
-                Enter your route and what you carry — the chart shows the gap before it turns
+                Enter your route and what you carry. The chart shows the gap before it turns
                 critical.
               </figcaption>
               <img
                 className="is-light"
                 src={assetHref('/landing/chart.png')}
-                alt="The planning chart, showing the gap between the carbs absorbed and the carbs burned"
+                alt="The planning chart, showing the gap between the Absorbed line and the Requirement line"
               />
               <img
                 className="is-dark"
                 src={assetHref('/landing/chart-dark.png')}
-                alt="The planning chart, showing the gap between the carbs absorbed and the carbs burned"
+                alt="The planning chart, showing the gap between the Absorbed line and the Requirement line"
               />
             </figure>
           </div>

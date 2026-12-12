@@ -8,11 +8,11 @@ export default function DiyFlavorAdditivesEn() {
         DIY flavor additives: simple ways to make the contents of your bottle or gel taste better
       </h1>
       <p style={articleTextStyle}>
-        Flavor is not just a nice extra on a long ride. After a few hours, the same sweet taste gets
-        genuinely harder to stomach — riders call this "flavor fatigue" or palate fatigue. Your mix
-        has not changed, but your tolerance for it has. If you have a way to vary or improve the
-        flavor, you are more likely to keep drinking and eating on schedule, which matters a lot
-        more than it sounds. A carb plan only works if you actually follow it.
+        On a long ride, flavor is more than a nice extra. After a few hours, the same sweet taste
+        gets harder to stomach (this is sometimes called flavor fatigue). Your mix has not changed,
+        but your tolerance for it has. If you have a way to vary or improve the flavor, it is much
+        easier to stick to your drinking and eating plan, and that matters a lot more than it
+        sounds: a carb plan only works if you follow it.
       </p>
       <p style={articleTextStyle}>
         Flavor essences or extracts are the simplest fix. A few drops of lemon, lime, or orange
@@ -21,32 +21,32 @@ export default function DiyFlavorAdditivesEn() {
       </p>
       <p style={articleTextStyle}>
         Freeze-dried fruit powder is another option. It gives you real fruit flavor, plus a small
-        amount of extra carbs, which is a bonus rather than a problem. The one issue is that it can
-        clump if you just tip it straight into a full bottle. A simple fix: mix the powder into a
-        small amount of water first, until it forms a smooth paste or slurry, then add that to the
-        rest of your bottle. This works best for a bottle, or a homemade gel.
+        amount of extra carbs, which is more of a bonus than a problem. The one issue is that it can
+        clump if you tip it straight into a full bottle. That is easy to avoid: mix the powder into
+        a small amount of water first, until it forms a smooth paste or slurry, then pour in the
+        rest of the liquid. This is more of a fix for a bottle or gel you prepare at home.
       </p>
       <p style={articleTextStyle}>
         Hibiscus, or a light tea infusion, is worth trying if you want a natural sour edge. Hibiscus
-        is naturally tart, so adding a small amount can let you cut back on added citric acid or
-        lemon while still getting a pleasant sharpness in the mix. It is a good way to vary the sour
-        side of your recipe beyond plain citric acid — and in Carb Fueling, you can already choose
-        lemon or lime instead of plain citric acid for that part of the mix, so hibiscus is simply
-        one more option to rotate in.
+        is naturally tart, so adding it lets you cut back on added citric acid or lemon while still
+        getting a pleasant sharpness in the mix. It is a good way to vary the sour side of your
+        recipe beyond plain citric acid. In Carb Fueling, you can already choose lemon or lime
+        instead of citric acid for that part of the mix, so hibiscus is simply one more option to
+        rotate in.
       </p>
       <p style={articleTextStyle}>
-        Do not overlook salt itself. A small pinch does more than supply sodium — it also works as a
-        flavor enhancer, the same way a pinch of salt rounds out a dish that tastes flat. If your
-        mix tastes dull or one-dimensional, a little extra salt is often the fix, separate from
-        whatever your overall sodium target is (see{' '}
+        Do not overlook salt itself. A small pinch supplies sodium, and it also works as a flavor
+        enhancer, the same way a pinch of salt rounds out a dish that tastes flat. If your mix
+        tastes dull or one-dimensional, a little extra salt is often the fix, separate from whatever
+        your overall sodium target is (see{' '}
         <a href={faqHref('en', 'sodium-electrolytes-cycling')} style={articleLinkStyle}>
           how much sodium you actually need on the bike
         </a>
         ).
       </p>
       <p style={articleTextStyle}>
-        For the sweetener side of your mix — sugar, honey, or a formulated glucose-fructose blend —
-        see{' '}
+        For the sweetener side of your mix (sugar, honey, or a formulated maltodextrin-fructose
+        blend), see{' '}
         <a href={faqHref('en', 'honey-sugar-diy-mix')} style={articleLinkStyle}>
           honey or table sugar instead of a store-bought mix
         </a>

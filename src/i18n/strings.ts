@@ -516,7 +516,7 @@ export const STR: Record<Lang, StringTable> = {
     preMealMinutes: 'Czas od zjedzenia do startu',
     intensity: 'Intensywność',
     intensityHint:
-      'Niska = swobodnie rozmawiasz pełnymi zdaniami. Średnia = rozmawiasz, ale pojedynczymi zdaniami. Wysoka = ledwo mówisz, skupiony na oddechu. Od tego zależy, ile węglowodanów na godzinę zaplanuje Carb Fueling — a przy Wysokiej dodatkowo obniża to, ile Twoje jelito faktycznie jest w stanie wchłonąć.',
+      'Niska = swobodnie rozmawiasz pełnymi zdaniami. Średnia = rozmawiasz, ale pojedynczymi zdaniami. Wysoka = ledwo mówisz, bo skupiasz się na oddechu. Od tego zależy, ile węglowodanów na godzinę zaplanuje Carb Fueling, a Wysoka dodatkowo obniża limit wchłaniania.',
     intensityInfoBtnLabel: 'Wyjaśnij intensywność',
     low: 'Niska',
     medium: 'Średnia',
@@ -538,7 +538,7 @@ export const STR: Record<Lang, StringTable> = {
     gutHint:
       'To Twój żołądek: górny pasek pokazuje, co w nim zalega i jak szybko się trawi, aż do górnego limitu pojemności.',
     curveHint:
-      'Gruba ciągła linia to tempo, w jakim realnie wchłaniasz węglowodany — rdzawe pola to godziny, w których wchłaniasz mniej, niż potrzebujesz.',
+      'Gruba ciągła linia to tempo, w jakim wchłaniasz węglowodany. Rdzawe pola to godziny, w których wchłaniasz mniej, niż potrzebujesz.',
     absorbed: 'Wchłonięte',
     gutLane: 'W żołądku',
     need: 'Zapotrzebowanie',
@@ -558,14 +558,14 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Limit wchłaniania',
     capNote: 'Limit wchłaniania: ',
     capNote2:
-      ' — tyle maksymalnie na godzinę wchłonie Twoje jelito, obojętnie ile zjesz; nadwyżka nie znika, tylko czeka w żołądku. Rośnie, gdy mieszasz glukozę z fruktozą, bo mają osobne drogi wchłaniania (glukoza ok. 60 g/h, fruktoza dokłada do tego ok. 30 g/h) — dlatego liczę go z Twojej proporcji maltodekstryna:fruktoza (Jeukendrup, przegląd 2010–2014).',
+      ' — tyle maksymalnie na godzinę wchłonie jelito, obojętnie ile zjesz; nadwyżka nie znika, tylko czeka w żołądku. Limit rośnie, gdy mieszasz glukozę z fruktozą, bo mają osobne drogi wchłaniania (glukoza ok. 60 g/h, fruktoza dokłada do tego ok. 30 g/h), dlatego liczę go z Twojej proporcji maltodekstryna:fruktoza (Jeukendrup, przegląd 2010–2014).',
     capNoteFluid:
       'Limit wchłaniania: ok. 900 ml/h — tyle żołądek średnio oddaje do jelita w wysiłku (przerywana linia); u konkretnej osoby to realnie ±kilkaset ml, zależnie od intensywności i wytrenowania jelita. Powyżej tego tempa linia robi się coraz bardziej żółta, potem pomarańczowa i czerwona — to sygnał rosnącego ryzyka zalegania i dyskomfortu, nie twardy limit. Do sumy nawodnienia i tak liczy się tylko tyle, ile żołądek zdążył przepuścić, zanim trasa się skończyła.',
     tAbsorbed: 'Wchłonięte',
     tCap: 'Limit wchłaniania',
     tGutPeak: 'Max w żołądku',
     timelineHint:
-      'Podgląd — pozycję, zakres i zawartość każdej dolewki ustawiasz na wykresie powyżej.',
+      'Podgląd: pozycję, zakres i zawartość każdej dolewki ustawiasz na wykresie powyżej.',
     dragHint:
       'Paski nie nachodzą na siebie — w ciasnej luce przeciągany pasek się skraca. Kreski porcji żelu przesuwasz osobno.',
     addFuel: 'Dodaj jedzenie:',
@@ -580,10 +580,10 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Plan',
     needSum: 'Zapotrzebowanie',
     recipes: 'Skład bidonów',
-    recipesHint: 'Gramy do odmierzenia na każde napełnienie — osobno na bidon, flask czy słoiczek.',
+    recipesHint: 'Gramy do odmierzenia na każde napełnienie, osobno na bidon, flask czy słoiczek.',
     ratio: 'Maltodekstryna : Fruktoza',
     mixRatioHint:
-      'Maltodekstryna i fruktoza wchłaniają się w jelicie dwoma osobnymi drogami — łącząc je, organizm przyswaja więcej węglowodanów w ciągu godziny niż z samej maltodekstryny. Domyślna proporcja to 2:1, ale podobny efekt daje zwykły cukier (naturalnie ok. 1:1 glukozy do fruktozy) albo miód (ok. 0,8:1) — to gotowe, naturalne odpowiedniki tej samej mieszanki. Przy dobrze wytrenowanym jelicie sprawdza się też mieszanka 1,2:1.',
+      'Maltodekstryna i fruktoza wchłaniają się w jelicie dwoma osobnymi drogami. Łącząc je, przyswajasz więcej węglowodanów w ciągu godziny niż z samej maltodekstryny. Preset „Izo” to proporcja 2:1, ale podobny efekt daje zwykły cukier (naturalnie ok. 1:1 glukozy do fruktozy) albo miód (ok. 0,8:1) — to gotowe, naturalne odpowiedniki tej samej mieszanki. Przy dobrze wytrenowanym jelicie sprawdza się też mieszanka 1,2:1.',
     mixSugarBlendHeader: 'Mieszanka cukrów — stosunek Maltodekstryny do Fruktozy',
     mixSugarAmountIzo: 'Ile cukru (łącznie) ma być w napoju',
     mixSugarAmountGel: 'Ile cukru (łącznie) ma być w żelu',
@@ -595,7 +595,7 @@ export const STR: Record<Lang, StringTable> = {
     citricLabel: 'kwasek',
     citricSourceLabel: 'Kwasek',
     mixFlavorHeader: 'Dodatek smakowy redukujący słodki smak',
-    mixCitricHint: 'Kwasek to tylko smak — nie wpływa na tempo wchłaniania węglowodanów.',
+    mixCitricHint: 'Kwasek to tylko smak: nie wpływa na tempo wchłaniania węglowodanów.',
     citricSourceCitric: 'Kwasek cytrynowy',
     citricSourceLemon: 'Cytryna',
     citricSourceLime: 'Limonka',
@@ -689,10 +689,10 @@ export const STR: Record<Lang, StringTable> = {
     fNeedsStop: 'na postoju',
     fContHeader: 'uwalnianie',
     foodSectionHint:
-      'Twoja lista produktów — te przyciski pojawiają się pod wykresem. Podaj same węglowodany w porcji (nie wagę batona) i ewentualny płyn.',
+      'Produkty z Twojej listy pojawiają się jako przyciski pod wykresem. Podaj same węglowodany w porcji (nie wagę batona) i ewentualny płyn.',
     foodContHint:
-      'Zaznaczenie „stopniowo” sprawia, że produkt trafia na wykres powoli, rozłożony na kilku kilometrach — banana zjesz od razu, ale żelki podjadasz po drodze.',
-    mixHintPre: 'Tu ustalisz, z czego będzie się składać Twój napój i żel — ',
+      'Zaznaczenie „stopniowo” sprawia, że produkt trafia na wykres powoli, rozłożony na kilku kilometrach: banana zjesz od razu, ale żelki podjadasz po drodze.',
+    mixHintPre: 'Tu ustalisz, z czego będzie się składać Twój napój i żel: ',
     mixHintLink1: 'proporcja cukrów',
     mixHintMid1: ' (możesz też użyć zwykłego ',
     mixHintLink2: 'cukru albo miodu',
@@ -701,7 +701,7 @@ export const STR: Record<Lang, StringTable> = {
     mixHintMid3: ' i ',
     mixHintLink4: 'dodatek smakowy',
     mixHintPost:
-      '. Wartości podajesz na 100 ml, więc stąd liczone są gramy dla każdego napełnienia w planie.',
+      '. Wartości podajesz na 100 ml, więc z nich liczone są gramy dla każdego napełnienia w planie.',
     notes: [
       {
         title: 'Linia na każdy bidon',
@@ -721,7 +721,7 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling liczy, ile węglowodanów i płynów zabrać na trasę — z dystansu, tempa, wagi, intensywności i temperatury — a potem rozkłada je na bidony, flaski i jedzenie w czasie. Plan, sprzęt i lista produktów zapisują się w tej przeglądarce.',
+      'Carb Fueling liczy, ile węglowodanów i płynów zabrać na trasę (z dystansu, tempa i intensywności, a płyny także z wagi i temperatury), a potem rozkłada je na bidony, flaski i jedzenie w czasie. Plan, sprzęt i lista produktów zapisują się w tej przeglądarce.',
     ftPrivacy:
       'Bez konta, bez serwera, bez cookies. Anonimowe liczniki odwiedzin (GoatCounter) — bez śledzenia Cię między stronami.',
     ftLegal: 'Zastrzeżenie prawne',
@@ -738,19 +738,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Trasa i wynik',
     tourRouteBody:
-      'To przykładowa trasa 90 km. Podaj dystans i tempo albo wczytaj GPX, do tego warunki. Karty obok pokazują, czy plan pokrywa węgle i płyny.',
+      'To przykładowa trasa 90 km. Podaj dystans albo wczytaj GPX, do tego tempo i warunki. Karty obok pokazują, czy plan pokrywa węgle i płyny.',
     tourRouteBodyMobile:
       'To przykładowa trasa 90 km. Stuknij tutaj, żeby zmienić dystans i tempo, wczytać GPX albo zmienić warunki.',
     tourChartTitle: 'Wykres: podaż kontra potrzeby',
     tourChartBody:
-      'Linia ciągła: ile węgli wchłaniasz na godzinę. Przerywana: ile potrzebujesz. Trzymaj ciągłą blisko przerywanej i pod kropkowanym limitem. Więcej pod „?”.',
+      'Linia ciągła: ile węgli wchłaniasz na godzinę. Trzymaj ją blisko przerywanej (ile potrzebujesz) i pod kropkowanym limitem wchłaniania. Więcej pod „?”.',
     tourChartBodyMobile:
-      'Linia ciągła: ile węgli wchłaniasz na godzinę. Przerywana: ile potrzebujesz. Trzymaj się pod kropkowanym limitem. Przesuń palcem po wykresie, żeby odczytać wartości.',
+      'Linia ciągła: wchłonięte węgle na godzinę. Przerywana: zapotrzebowanie. Zostań pod kropkowanym limitem wchłaniania. Przesuń palcem po wykresie, by odczytać wartości.',
     tourFillTitle: 'Bidon na trasie',
     tourFillBody:
       'Przeciągnij pasek, żeby przesunąć bidon po trasie, a krawędź, żeby zmienić, jak długo z niego pijesz. Najedź kursorem, żeby zmienić zawartość.',
     tourFillBodyMobile:
-      'Stuknij bidon, żeby go otworzyć. „Od” i „do” przesuwają go po trasie, a przyciski obok zmieniają zawartość.',
+      'Stuknij bidon, żeby go otworzyć. „Od” i „do” ustawiają go na trasie, a przyciski obok zmieniają zawartość.',
     tourAutoplanTitle: 'Niech aplikacja to ułoży',
     tourAutoplanBody:
       'Kliknij „Zaproponuj plan”, a ułoży się z Twojej trasy, sprzętu i produktów. Potraktuj go jako punkt wyjścia i dopracuj na wykresie.',
@@ -822,7 +822,7 @@ export const STR: Record<Lang, StringTable> = {
     narrationFluid:
       'Ile płynu pijesz na godzinę (linia) wobec tego, ile tracisz z potem (przerywana).',
     narrationProfile:
-      'Profil trasy — wysokość nad poziomem morza. Podjazdy podnoszą zapotrzebowanie.',
+      'Profil trasy: wysokość nad poziomem morza. Podjazdy podnoszą zapotrzebowanie.',
     scrubHint: 'przesuń palcem, by odczytać',
     legendGpx: 'cel',
     chartHelpBtnLabel: 'Wyjaśnij wykres',
@@ -830,9 +830,9 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpFullTour: 'Pokaż mi cały samouczek',
     chartHelpEditTitle: 'Dodawanie do planu',
     chartHelpAddFillBody:
-      '„+” na końcu toru bidonu dodaje dolewkę w pierwszej wolnej luce. Przyciski produktów pod wykresem dodają jedzenie.',
+      '„+” na końcu toru bidonu dodaje dolewkę w największej wolnej luce. Przyciski produktów pod wykresem dodają jedzenie.',
     chartHelpAddFillBodyMobile:
-      '„+ dolewka” pod bidonem dodaje kolejne napełnienie w pierwszej wolnej luce. Przyciski produktów niżej dodają jedzenie.',
+      '„Dodaj dolewkę do …” dodaje kolejne napełnienie w największej wolnej luce. Przyciski produktów niżej dodają jedzenie.',
     chartHelpAddStopBody:
       '„+” obok wykresu dodaje postój, np. sklep. Przeciągnij go na kilometr, na którym kupisz jedzenie albo picie.',
     chartHelpAddStopBodyMobile:
@@ -841,18 +841,18 @@ export const STR: Record<Lang, StringTable> = {
       'Przeciągnij palcem po wykresie, żeby zobaczyć dokładne liczby w danym miejscu trasy.',
     chartHelpAxisNote: 'Dokładne wartości pokazują liczby przy osiach po lewej i na dole wykresu.',
     chartHelpAbsorbedBody:
-      'Powoli zwiększa to ilość węglowodanów dostępnych w Twoim organizmie. Planując trasę, starasz się utrzymać tę linię jak najbliżej zapotrzebowania. Kolor linii zmienia się zależnie od tego, co zjadłeś.',
+      'Powoli zwiększa to ilość węglowodanów dostępnych w organizmie. Planując trasę, starasz się utrzymać tę linię jak najbliżej zapotrzebowania. Kolor linii zmienia się zależnie od tego, co zjesz.',
     chartHelpNeedBody:
-      'Tyle węglowodanów wymaga od Ciebie trasa w tej godzinie — w czasie wysiłku powinieneś przyjąć tyle węglowodanów.',
+      'Tyle węglowodanów wymaga od Ciebie trasa w tej godzinie i tyle należy przyjąć w czasie wysiłku.',
     chartHelpCapBody:
-      'Maksimum, jakie Twoje jelito wchłonie w ciągu godziny, niezależnie od tego, ile zjesz lub wypijesz.',
+      'Maksimum, jakie jelito wchłonie w ciągu godziny, nawet jeśli zjesz lub wypijesz więcej.',
     chartHelpGutBody: 'To, co zjesz lub wypijesz, trafia do żołądka i tam się powoli trawi.',
     chartHelpDeficitLabel: 'Niedobór',
-    chartHelpDeficitBody: 'Tu wchłaniasz mniej, niż potrzebujesz — ryzyko spadku formy.',
+    chartHelpDeficitBody: 'Tu wchłaniasz mniej, niż potrzebujesz, co grozi spadkiem formy.',
     chartHelpFluidAbsorbedBody: 'Ile faktycznie pijesz w tej godzinie.',
     chartHelpFluidCapBody:
-      'Orientacyjne tempo, z jakim żołądek oddaje płyn do jelita. Powyżej niego linia robi się coraz bardziej żółta, potem pomarańczowa i czerwona — to rosnące ryzyko zalegania, nie twardy limit.',
-    chartHelpSweatBody: 'Ile tracisz z potem — Twoje zapotrzebowanie na płyny.',
+      'Orientacyjne tempo, z jakim żołądek oddaje płyn do jelita. Powyżej niego linia robi się coraz bardziej żółta, potem pomarańczowa i czerwona: to rosnące ryzyko zalegania, a nie twardy limit.',
+    chartHelpSweatBody: 'Ile tracisz z potem, czyli Twoje zapotrzebowanie na płyny.',
     foodSection2: 'Jedzenie',
     gearHintMobile:
       'Co masz na rowerze. Objętość i dozwolona zawartość decydują o tym, ile węgli wchodzi w jedno napełnienie.',
@@ -901,11 +901,11 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Ile do którego bidonu',
     combineCrossTypeConfirmTitle: 'Połączyć izo i żel w jedną porcję?',
     combineCrossTypeConfirmBody:
-      'Ta wspólna porcja przejmie z ustawień izo: proporcję malto:fruktoza, sól oraz kwasek (ilość i rodzaj). Własne ustawienia żelu zostają zapisane, ale nie obowiązują, dopóki porcje są połączone — edytuj je w ustawieniach izo. Stężenie żelu (g/100 ml) nadal ustawiasz osobno.',
+      'Ta wspólna porcja przejmie z ustawień izo: proporcję malto:fruktoza, sól oraz kwasek (ilość i rodzaj). Własne ustawienia żelu zostają zapisane, ale w tej porcji nie obowiązują — edytuj je w ustawieniach izo. Stężenie żelu (g/100 ml) nadal ustawiasz osobno.',
     combineCrossTypeConfirmCancel: 'Anuluj',
     combineCrossTypeConfirmConfirm: 'Połącz',
     gelLockedNote:
-      'Masz połączone porcje — proporcja, sól i kwasek żelu są przejęte z ustawień izo, edytuj je tam.',
+      'Masz połączone porcje: proporcja, sól i kwasek żelu są przejęte z ustawień izo. Edytuj je tam.',
     unlockGelButton: 'Odblokuj',
     bidonComposition: 'SKŁAD BIDONÓW',
     perFillGrams: 'gramatura na napełnienie ›',
@@ -927,11 +927,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Anuluj',
     importPlanConfirmConfirm: 'Importuj',
     importPlanError:
-      'Nie udało się wczytać pliku — sprawdź, czy to poprawny eksport planu z Carb Fueling.',
+      'Nie udało się wczytać pliku. Sprawdź, czy to poprawny eksport planu z Carb Fueling.',
     importPlanSuccess: 'Plan zaimportowany.',
     sharedPlanConfirmTitle: 'Otworzono udostępniony plan',
     sharedPlanConfirmBody:
-      'Wczytać go? Twój obecny plan — trasa, sprzęt, mieszanka, produkty i postoje — zostanie zastąpiony. Możesz to cofnąć strzałką ↶, dopóki nie odświeżysz strony.',
+      'Wczytać go? Twój obecny plan zostanie zastąpiony: trasa, sprzęt, mieszanka, produkty i postoje. Możesz to cofnąć strzałką ↶, dopóki nie odświeżysz strony.',
     sharedPlanConfirmCancel: 'Anuluj',
     sharedPlanConfirmConfirm: 'Wczytaj',
     sharePlanButton: 'Udostępnij',
@@ -942,22 +942,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Kopiuj obraz',
     shareDownloadPng: 'Pobierz PNG',
     shareCopied: 'Skopiowano do schowka.',
-    shareCopyError: 'Nie udało się skopiować — zaznacz i skopiuj ręcznie.',
-    shareCopyImageError: 'Nie udało się skopiować obrazu — użyj „Pobierz PNG”.',
+    shareCopyError: 'Nie udało się skopiować. Zaznacz i skopiuj ręcznie.',
+    shareCopyImageError: 'Nie udało się skopiować obrazu. Użyj „Pobierz PNG”.',
     shareDownloadError: 'Nie udało się zapisać pliku. Spróbuj ponownie.',
-    shareQrTooLarge: 'Ten plan jest za duży na kod QR — udostępnij sam link.',
+    shareQrTooLarge: 'Ten plan jest za duży na kod QR. Udostępnij sam link.',
     shareFileBadge: 'odznaka',
     shareFileQr: 'qr',
     shareFileChart: 'wykres',
     shareFormatLink: 'Sam link',
-    shareFormatLinkHint: 'Wklej gdziekolwiek — odbiorca otworzy ten sam plan.',
+    shareFormatLinkHint: 'Wklej gdziekolwiek, a odbiorca otworzy Twój plan.',
     shareFormatText: 'Link z opisem',
     shareFormatTextHint:
-      'Jedno zdanie podsumowania plus link — do postów i opisów bez podglądu linku.',
+      'Jedno zdanie podsumowania plus link, do postów i opisów bez podglądu linku.',
     shareFormatBadge: 'Odznaka',
-    shareFormatBadgeHint: 'Kluczowe liczby obok wykresów węglowodanów i nawodnienia.',
+    shareFormatBadgeHint: 'Główne liczby obok wykresów węglowodanów i nawodnienia.',
     shareFormatQr: 'Sam QR',
-    shareFormatQrHint: 'Zeskanuj na swój telefon — plan otworzy się od razu.',
+    shareFormatQrHint: 'Zeskanuj telefonem i potwierdź wczytanie.',
     shareFormatChart: 'Wykres + opis',
     shareFormatChartHint: 'Krzywa podaży i zapotrzebowania z jednym zdaniem podpisu.',
     shareBlurbTemplate: 'Carb fueling: {dist}km w {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -992,7 +992,7 @@ export const STR: Record<Lang, StringTable> = {
     recoveryHint:
       'Ilość węglowodanów, którą należy spożyć po jeździe, aby uzupełnić glikogen mięśniowy.',
     carbRateHint:
-      'Kolor paska pokazuje realne tempo dowozu węgli (g/h) względem tego, ile faktycznie potrzebuje ta trasa — nie procentu wyżej. Zielono jest, gdy dowozisz tyle, ile trzeba; jeśli potrzeba przekracza ok. 40 g/h, wystarczy dobić do 40 g/h (przy niskiej intensywności do 30 g/h), bo powyżej tego dokładanie węgli daje już bardzo mało. Poniżej 1h jazdy/biegu pasek jest szary, bo w tak krótkim czasie węgle i tak nie mają większego znaczenia. Bordowy oznacza, że zaplanowane tempo przekracza to, co Twoje jelito realnie wchłonie — nadmiar zostaje w żołądku i ciągnie wodę, stąd nudności czy wzdęcia przy przejedzeniu.',
+      'Kolor paska pokazuje realne tempo dowozu węgli (g/h) względem potrzeb tej trasy, a nie procent wyżej. Zielono jest, gdy dowozisz tyle, ile trzeba; jeśli potrzeba przekracza ok. 40 g/h, wystarczy dobić do 40 g/h (przy niskiej intensywności do 30 g/h), bo powyżej tego dokładanie węgli daje już bardzo mało. Bordowy oznacza, że zaplanowane tempo przekracza limit wchłaniania: nadmiar zostaje w żołądku i ciągnie wodę, stąd nudności czy wzdęcia przy przejedzeniu. Jeśli limit nie jest przekroczony, poniżej 1h jazdy/biegu pasek jest szary, bo w tak krótkim czasie węgle i tak nie mają większego znaczenia.',
     waterBalanceHint:
       'Minus to niedobór wobec strat potu, plus to picie ponad nie. Dopuszczalny niedobór maleje wraz z temperaturą; nadmiar to ryzyko hiponatremii.',
     waterBalanceHintLink: 'Jak to czytać →',
@@ -1026,19 +1026,19 @@ export const STR: Record<Lang, StringTable> = {
       'Usuniemy Twoje postoje i zaplanujemy trasę od zera, tak jakby żadnych nie było.',
     autoplanGearTitle: 'Sprzęt, który zabierasz',
     autoplanGearHint:
-      'Odznacz to, czego dziś nie bierzesz — tylko na ten plan, nie zmienia zapisanego sprzętu.',
+      'Odznacz to, czego dziś nie bierzesz. Dotyczy tylko tego planu i nie zmienia zapisanego sprzętu.',
     autoplanGearEditLink: 'Edytuj sprzęt',
     autoplanFoodEditLink: 'Edytuj produkty',
     autoplanFoodTitle: 'Produkty',
     autoplanDialogHint:
-      'Ustaw ile sztuk każdego produktu niesiesz i przeciągnij, żeby ułożyć kolejność użycia — góra to pierwszy wybór.',
+      'Ustaw, ile sztuk każdego produktu niesiesz, i przeciągnij, żeby ułożyć kolejność użycia. Na górze jest pierwszy wybór.',
     autoplanDialogCountLabel: 'Ile sztuk',
     autoplanDialogNeedsStop: 'Ten produkt wymaga postoju',
     autoplanDialogCancel: 'Anuluj',
     autoplanNeedsDuration: 'Najpierw podaj dystans i prędkość (albo czas jazdy).',
     autoplanShortRideNote:
-      'Ta trasa jest krótsza niż godzina — przy tak krótkim wysiłku węglowodany zwykle nie są potrzebne, więc zaplanowaliśmy tylko wodę.',
-    autoplanAppliedNote: 'To propozycja bazowa — dostosuj do własnych doświadczeń i preferencji.',
+      'Ta trasa zajmie mniej niż godzinę. Przy tak krótkim wysiłku węglowodany zwykle nie są potrzebne, więc zaplanowaliśmy tylko wodę.',
+    autoplanAppliedNote: 'To propozycja bazowa: dostosuj ją do swoich doświadczeń i preferencji.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Szukam lepszego planu…',
     autoplanThinkingCancel: 'Nie szukaj dalej',
@@ -1109,7 +1109,7 @@ export const STR: Record<Lang, StringTable> = {
     preMealMinutes: 'Time from eating to start',
     intensity: 'Intensity',
     intensityHint:
-      'Low = you can chat comfortably in full sentences. Medium = you talk, but in short sentences. High = you can barely speak, focused on breathing. This drives how many carbs per hour the app plans for — and at High, it also lowers how much your gut can actually absorb.',
+      'Low = you can chat comfortably in full sentences. Medium = you talk, but in short sentences. High = you can barely speak, focused on breathing. This drives how many carbs per hour the app plans for, and High also lowers the absorption limit.',
     intensityInfoBtnLabel: 'Explain intensity',
     low: 'Low',
     medium: 'Medium',
@@ -1130,9 +1130,9 @@ export const STR: Record<Lang, StringTable> = {
     gutHint:
       "This is your stomach: the top strip shows what's sitting in it and how fast it's digesting, up to its capacity limit.",
     curveHint:
-      "The thick solid line is the rate you're actually absorbing carbs at — rust areas are the hours you're absorbing less than you need.",
+      "The thick solid line is the rate you're absorbing carbs at. Rust areas are the hours you're absorbing less than you need.",
     absorbed: 'Absorbed',
-    gutLane: 'In the gut',
+    gutLane: 'In the stomach',
     need: 'Requirement',
     timeline: 'Schedule',
     axisTime: 'hours',
@@ -1150,14 +1150,13 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Absorption limit',
     capNote: 'Absorption limit: ',
     capNote2:
-      " — that's the most your gut can absorb per hour no matter how much you eat; anything above it doesn't vanish, it just waits in the stomach. It goes up when you mix glucose and fructose, since they're absorbed through separate routes (glucose ~60 g/h, fructose adds ~30 g/h on top) — that's why it's derived from your maltodextrin:fructose ratio (Jeukendrup, 2010–2014 reviews).",
+      ". That's the most your gut can absorb per hour no matter how much you eat; anything above it doesn't vanish but waits in the stomach. The limit goes up when you mix glucose and fructose, since they're absorbed through separate routes (glucose ~60 g/h, fructose adds ~30 g/h on top), which is why it's derived from your maltodextrin:fructose ratio (Jeukendrup, 2010–2014 reviews).",
     capNoteFluid:
       'Absorption limit: ~900 ml/h — roughly how fast the stomach passes fluid on to the gut under load (dashed line); the real number varies by a few hundred ml either way depending on intensity and gut training. Above that pace the line shifts from yellow to orange to red — a comfort-risk signal, not a hard cutoff. Your hydration total still only counts what the stomach had time to clear before the ride ended.',
     tAbsorbed: 'Absorbed',
     tCap: 'Absorption limit',
     tGutPeak: 'Peak in stomach',
-    timelineHint:
-      'Read-only view — set position, range and contents of each refill on the chart above.',
+    timelineHint: "Preview: you set each refill's position, range and contents on the chart above.",
     dragHint:
       'Bars never overlap — a dragged bar shortens to fit a tight gap. Gel portion marks drag on their own.',
     addFuel: 'Add food:',
@@ -1172,10 +1171,10 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Planned',
     needSum: 'Requirement',
     recipes: 'Bottle recipes',
-    recipesHint: 'Grams to measure out for each fill — per bottle, flask or jar.',
+    recipesHint: 'Grams to measure out for each fill (per bottle, flask or jar).',
     ratio: 'Maltodextrin : Fructose',
     mixRatioHint:
-      "Maltodextrin and fructose are absorbed through two separate gut pathways — combining them lets your body take in more carbs per hour than from maltodextrin alone. The default ratio is 2:1, but plain sugar (naturally about 1:1 glucose to fructose) or honey (about 0.8:1) give a similar effect — they're ready-made, natural equivalents of the same blend. A well-trained gut can also work well with a 1.2:1 mix.",
+      "Maltodextrin and fructose are absorbed through two separate gut pathways. Combining them lets your body take in more carbs per hour than from maltodextrin alone. The ‘Izo’ preset is 2:1, but plain sugar (naturally about 1:1 glucose to fructose) or honey (about 0.8:1) gives a similar effect: they're ready-made, natural equivalents of the same blend. A well-trained gut can also work well with a 1.2:1 mix.",
     mixSugarBlendHeader: 'Sugar blend — Maltodextrin to Fructose ratio',
     mixSugarAmountIzo: 'How much sugar (total) should be in the drink',
     mixSugarAmountGel: 'How much sugar (total) should be in the gel',
@@ -1187,7 +1186,7 @@ export const STR: Record<Lang, StringTable> = {
     citricLabel: 'citric',
     citricSourceLabel: 'Acid',
     mixFlavorHeader: 'Flavor additive to reduce sweetness',
-    mixCitricHint: "Citric is purely about taste — it doesn't affect carb absorption speed.",
+    mixCitricHint: "Citric is purely about taste: it doesn't affect carb absorption speed.",
     citricSourceCitric: 'Citric acid',
     citricSourceLemon: 'Lemon',
     citricSourceLime: 'Lime',
@@ -1281,18 +1280,18 @@ export const STR: Record<Lang, StringTable> = {
     fNeedsStop: 'at a stop',
     fContHeader: 'release',
     foodSectionHint:
-      'Your product list — these buttons show up under the chart. Enter carbs per serving (not the bar weight) and any fluid.',
+      'Products on your list show up as buttons under the chart. Enter carbs per serving (not the bar weight) and any fluid.',
     foodContHint:
-      'Turning on "over time" spreads the product on the chart gradually over a few kilometers — you eat a banana right away, but you nibble gummies along the way.',
-    mixHintPre: "Here you'll set the composition of your drink and gel — ",
+      'Turning on "over time" spreads the product on the chart gradually over a few kilometers: you eat a banana right away, but you nibble gummies along the way.',
+    mixHintPre: "Here you'll set the composition of your drink and gel: ",
     mixHintLink1: 'sugar ratio',
     mixHintMid1: ' (plain ',
     mixHintLink2: 'sugar or honey',
     mixHintMid2: ' work too), ',
     mixHintLink3: 'salt',
-    mixHintMid3: ' and a ',
+    mixHintMid3: ', and a ',
     mixHintLink4: 'flavor additive',
-    mixHintPost: '. Values are per 100 ml, so per-fill grams in the plan are derived from this.',
+    mixHintPost: '. Values are per 100 ml, so per-fill grams in the plan are derived from them.',
     notes: [
       {
         title: 'A lane per bottle',
@@ -1312,9 +1311,9 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling works out how many carbs and how much fluid to take on a ride — from distance, pace, weight, intensity and temperature — then spreads them across bottles, flasks and food over time. Your plan, gear and product list stay in this browser.',
+      'Carb Fueling works out how many carbs and how much fluid to take on a ride (from distance, pace and intensity, plus weight and temperature for fluid), then spreads them across bottles, flasks and food over time. Your plan, gear and product list are saved in this browser.',
     ftPrivacy:
-      'No account, no server, no cookies. Anonymous, cookieless visit counts (GoatCounter) — no cross-site tracking.',
+      'No account, no server, no cookies. Anonymous visit counts (GoatCounter), no cross-site tracking.',
     ftLegal: 'Disclaimer',
     ftLegalBody:
       'This is an educational planning aid — not medical, dietary or coaching advice, and no substitute for a professional. All figures are estimates based on averaged models; your real requirement, gut tolerance, hydration status and response to effort may differ significantly. You use the app on your own responsibility and entirely at your own risk. The author accepts no liability for any health consequences, injury, damage, loss or decisions made on the basis of these results — and specifically takes no responsibility for your health or life. If you have a medical condition (including diabetes, kidney, heart or gastrointestinal disease), take medication, are pregnant, or are preparing for a long or very hard event, discuss your fuelling plan with a doctor or sports dietitian. Never ignore symptoms: if you feel dizzy, nauseous, disoriented, cramping, or suspect hyponatraemia, stop and seek help. The app is provided "as is", without warranty of any kind.',
@@ -1329,19 +1328,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Route & result',
     tourRouteBody:
-      'This is a sample 90 km ride. Set distance and pace or load a GPX file, plus conditions. The cards show whether carbs and fluids are covered.',
+      'This is a sample 90 km ride. Set distance or load a GPX file, plus pace and conditions. The cards show whether carbs and fluids are covered.',
     tourRouteBodyMobile:
       'This is a sample 90 km ride. Tap here to set distance and pace, load a GPX file or change the conditions.',
     tourChartTitle: 'The chart: supply vs. need',
     tourChartBody:
-      'Solid line: carbs you absorb per hour. Dashed: what you need. Keep solid near dashed and under the dotted gut limit. Click ‘?’ for more.',
+      'Solid line: carbs absorbed per hour; keep it near the dashed line (what you need) and under the dotted absorption limit. More under ‘?’.',
     tourChartBodyMobile:
-      'Solid line: carbs you absorb per hour. Dashed: what you need. Stay under the dotted gut limit. Drag a finger across to read values.',
+      'Solid line: carbs absorbed per hour. Dashed: what you need. Stay under the dotted absorption limit. Drag a finger to read values.',
     tourFillTitle: 'A bottle on the route',
     tourFillBody:
       'Drag the bar to move this bottle along the route; drag an edge to change how long it lasts. Hover it to change what’s inside.',
     tourFillBodyMobile:
-      'Tap a bottle to open it. ‘From’ and ‘to’ move it along the route; the buttons beside them change what’s inside.',
+      'Tap a bottle to open it. ‘From’ and ‘to’ place it on the route; the buttons beside them change what’s inside.',
     tourAutoplanTitle: 'Let the app plan it',
     tourAutoplanBody:
       'Click ‘Suggest a plan’ to build one from your route, gear and products. Treat it as a starting point and fine-tune it on the chart.',
@@ -1359,7 +1358,7 @@ export const STR: Record<Lang, StringTable> = {
     tourReplayButton: 'Show me around',
     tourConfirmTitle: 'Show you around?',
     tourConfirmBody:
-      'The tour swaps your plan and kit for a sample. ‘Restore my plan’ at the end brings yours back.',
+      'The tour swaps your plan and gear for sample ones. At the end, ‘Restore my plan’ brings yours back.',
     tourConfirmCancel: 'Cancel',
     tourConfirmStart: 'Start tour',
     tourRestore: 'Restore my plan',
@@ -1413,7 +1412,7 @@ export const STR: Record<Lang, StringTable> = {
       "How many carbs per hour you're actually absorbing (line) vs. requirement (dashed). Dotted is the absorption limit.",
     narrationFluid:
       "How much fluid you're drinking per hour (line) vs. how much you lose to sweat (dashed).",
-    narrationProfile: 'Route profile — elevation above sea level. Climbs raise the requirement.',
+    narrationProfile: 'Route profile: elevation above sea level. Climbs raise the requirement.',
     scrubHint: 'drag to read',
     legendGpx: 'target',
     chartHelpBtnLabel: 'Explain the chart',
@@ -1421,28 +1420,28 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpFullTour: 'Show me the full tour',
     chartHelpEditTitle: 'Adding to the plan',
     chartHelpAddFillBody:
-      'The ‘+’ at the end of a bottle’s lane adds a refill in its first free gap. The product buttons under the chart add food.',
+      "The ‘+’ at the end of a bottle's lane adds a refill in its largest free gap. The product buttons under the chart add food.",
     chartHelpAddFillBodyMobile:
-      '‘+ refill’ under a bottle adds another fill in its first free gap. The product buttons further down add food.',
+      "‘Add a fill to …’ puts another fill in that bottle's largest free gap. The product buttons further down add food.",
     chartHelpAddStopBody:
-      'The ‘+’ beside the chart adds a stop, e.g. a shop. Drag it to the kilometre where you’ll buy food or drink.',
+      "The ‘+’ beside the chart adds a stop, e.g. a shop. Drag it to the kilometer where you'll buy food or drink.",
     chartHelpAddStopBodyMobile:
-      'The add-stop button in the plan list marks where you’ll buy food or drink: enter the kilometre and a name.',
+      'The add-stop button in the plan list marks where you’ll buy food or drink: enter the kilometer and a name.',
     chartHelpScrubNote:
       'Drag your finger across the chart to see exact numbers at any point on the route.',
     chartHelpAxisNote: 'Exact values are shown by the numbers along the left and bottom axes.',
     chartHelpAbsorbedBody:
       "This slowly increases the amount of carbs available in your body. When planning the route, you try to keep this line as close as possible to what you need. The line's color changes depending on what you've eaten.",
     chartHelpNeedBody:
-      'This is how many carbs the route demands from you in that hour — during the effort you should take in this many carbs.',
+      'This is how many carbs the route demands from you in that hour, and how many you should take in during the effort.',
     chartHelpCapBody: 'The most your gut can absorb per hour, no matter how much you eat or drink.',
     chartHelpGutBody: 'What you eat or drink goes into your stomach, where it slowly digests.',
     chartHelpDeficitLabel: 'Deficit',
-    chartHelpDeficitBody: "Here you're absorbing less than you need — risk of running low.",
+    chartHelpDeficitBody: "Here you're absorbing less than you need, so you risk running low.",
     chartHelpFluidAbsorbedBody: "How much you're actually drinking in that hour.",
     chartHelpFluidCapBody:
-      'Roughly how fast the stomach passes fluid on to the gut. Above it the line shifts from yellow to orange to red — rising risk of it backing up, not a hard cutoff.',
-    chartHelpSweatBody: 'How much you lose through sweat — your fluid requirement.',
+      'Roughly how fast the stomach passes fluid on to the gut. Above it the line shifts from yellow to orange to red: a rising risk of fluid backing up, not a hard cutoff.',
+    chartHelpSweatBody: 'How much you lose through sweat: your fluid requirement.',
     foodSection2: 'Food',
     gearHintMobile:
       "What's on your bike. Volume and allowed contents decide how many carbs fit in one fill.",
@@ -1491,11 +1490,11 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'How much goes in each bottle',
     combineCrossTypeConfirmTitle: 'Combine izo and gel into one batch?',
     combineCrossTypeConfirmBody:
-      "This combined batch takes its malto:fructose ratio, salt, and citric (amount and source) from your izo settings. Gel's own values stay saved but won't apply while combined — edit them under izo instead. Gel's concentration (g/100 ml) is still set independently.",
+      "This combined batch takes its malto:fructose ratio, salt, and citric (amount and source) from your Izo settings. Gel's own values stay saved but don't apply to this batch; edit them under Izo instead. Gel's concentration (g/100 ml) is still set independently.",
     combineCrossTypeConfirmCancel: 'Cancel',
     combineCrossTypeConfirmConfirm: 'Combine',
     gelLockedNote:
-      "You have a combined batch — gel's ratio, salt, and citric are inherited from izo, edit them there.",
+      "You have a combined batch: the gel's ratio, salt, and citric are inherited from Izo. Edit them there.",
     unlockGelButton: 'Unlock',
     bidonComposition: 'BOTTLE RECIPES',
     perFillGrams: 'grams per fill ›',
@@ -1516,11 +1515,11 @@ export const STR: Record<Lang, StringTable> = {
       "Importing will overwrite your current route, gear, mix, products and stops with the file's data. You can undo this with ↶ until you reload the page.",
     importPlanConfirmCancel: 'Cancel',
     importPlanConfirmConfirm: 'Import',
-    importPlanError: "Could not read that file — check it's a valid Carb Fueling plan export.",
+    importPlanError: "Could not read that file. Check it's a valid Carb Fueling plan export.",
     importPlanSuccess: 'Plan imported.',
     sharedPlanConfirmTitle: 'A shared plan was opened',
     sharedPlanConfirmBody:
-      'Load it? Your current plan — route, gear, mix, products and stops — will be replaced. You can undo this with ↶ until you reload the page.',
+      'Load it? Your current plan will be replaced: route, gear, mix, products and stops. You can undo this with ↶ until you reload the page.',
     sharedPlanConfirmCancel: 'Cancel',
     sharedPlanConfirmConfirm: 'Load',
     sharePlanButton: 'Share',
@@ -1531,22 +1530,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Copy image',
     shareDownloadPng: 'Download PNG',
     shareCopied: 'Copied to clipboard.',
-    shareCopyError: 'Could not copy — select the text and copy it manually.',
-    shareCopyImageError: 'Could not copy the image — use "Download PNG" instead.',
+    shareCopyError: 'Could not copy. Select the text and copy it manually.',
+    shareCopyImageError: 'Could not copy the image. Use ‘Download PNG’ instead.',
     shareDownloadError: 'Could not save the file. Try again.',
-    shareQrTooLarge: 'This plan is too large for a QR code — share the link instead.',
+    shareQrTooLarge: 'This plan is too large for a QR code. Share the link instead.',
     shareFileBadge: 'badge',
     shareFileQr: 'qr',
     shareFileChart: 'chart',
     shareFormatLink: 'Link only',
-    shareFormatLinkHint: 'Paste it anywhere — it opens the same plan.',
+    shareFormatLinkHint: 'Paste it anywhere: it opens your plan.',
     shareFormatText: 'Link with a blurb',
     shareFormatTextHint:
-      'A one-sentence summary plus the link — for posts and descriptions with no link preview.',
+      'A one-sentence summary plus the link, for posts and descriptions with no link preview.',
     shareFormatBadge: 'Badge',
-    shareFormatBadgeHint: 'The key numbers beside the carb and hydration curves.',
+    shareFormatBadgeHint: 'Main numbers beside the carb and hydration curves.',
     shareFormatQr: 'QR only',
-    shareFormatQrHint: 'Scan it onto your phone — the plan opens straight away.',
+    shareFormatQrHint: 'Scan it with your phone, then confirm to load the plan.',
     shareFormatChart: 'Chart with a caption',
     shareFormatChartHint: 'The supply and demand curve with a one-line caption.',
     shareBlurbTemplate: 'Carb fueling: {dist}km in {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -1581,7 +1580,7 @@ export const STR: Record<Lang, StringTable> = {
     recoveryHint:
       'The amount of carbohydrates to eat after your ride to replenish muscle glycogen.',
     carbRateHint:
-      "The bar's colour tracks your realised delivery rate (g/h) against what this specific ride actually needs — not the percentage above it. It turns green once you're delivering what the ride needs; if that need is above roughly 40 g/h, reaching 40 g/h is enough (30 g/h at low intensity), since more carbs past that point barely help. Under 1h of riding/running the bar turns grey, because carbs barely matter over that short a time anyway. Maroon means the planned rate is past what your gut can actually absorb — the excess sits in your stomach and pulls in water, which is what causes nausea or bloating from overeating.",
+      "The bar's color tracks your realized delivery rate (g/h) against what this ride needs, not the percentage above it. It turns green once you're delivering what the ride needs; if that need is above roughly 40 g/h, reaching 40 g/h is enough (30 g/h at low intensity), since more carbs past that point barely help. Maroon means the planned rate is above the absorption limit: the excess sits in your stomach and pulls in water, which causes nausea or bloating from overeating. If the limit isn't exceeded, under 1h of riding/running the bar turns gray, because carbs barely matter over that short a time anyway.",
     waterBalanceHint:
       'A minus is a shortfall against your sweat loss, a plus is drinking past it. The tolerable shortfall shrinks as it gets hotter; a surplus risks hyponatraemia.',
     waterBalanceHintLink: 'How to read this →',
@@ -1604,28 +1603,27 @@ export const STR: Record<Lang, StringTable> = {
     autoplanStopsNoneHint: 'No stopping: the plan makes the most of what you carry.',
     autoplanStopsKeepAndAdd: 'Add more',
     autoplanStopsKeepAndAddHint:
-      'Your stops stay, and new ones only appear where the ride genuinely needs them.',
+      'Your stops stay, and new ones appear only where the route really needs them.',
     autoplanStopsKeepOnly: 'Only mine',
     autoplanStopsKeepOnlyHint: 'No new stops: we make the most of the ones you have.',
     autoplanStopsClear: 'From scratch',
-    autoplanStopsClearHint:
-      "We'll clear your stops and plan the route from zero, as if none existed.",
+    autoplanStopsClearHint: "We'll clear your stops and plan the route afresh, as if none existed.",
     autoplanGearTitle: "Gear you're taking",
     autoplanGearHint:
-      "Uncheck anything you're not carrying today — for this plan only, it won't change your saved gear.",
+      "Uncheck anything you're not carrying today. It only affects this plan, not your saved gear.",
     autoplanGearEditLink: 'Edit gear',
     autoplanFoodEditLink: 'Edit products',
     autoplanFoodTitle: 'Food',
     autoplanDialogHint:
-      "Set how many of each you're carrying and drag to set the order you'd reach for them — top is first choice.",
+      "Set how many of each you're carrying and drag them into the order you'd use them. The top one is first choice.",
     autoplanDialogCountLabel: 'Count',
     autoplanDialogNeedsStop: 'This product needs a stop',
     autoplanDialogCancel: 'Cancel',
     autoplanNeedsDuration: 'Set a distance and speed first (or a ride time).',
     autoplanShortRideNote:
-      "This ride is under an hour — efforts this short usually don't need carb fueling, so we only planned water.",
+      "This ride is under an hour. Efforts this short usually don't need carbs, so we only planned water.",
     autoplanAppliedNote:
-      'This is a starting suggestion — adjust it to your own experience and preferences.',
+      'This is a starting suggestion: adjust it to your own experience and preferences.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Looking for a better plan…',
     autoplanThinkingCancel: 'Stop looking',
@@ -1696,7 +1694,7 @@ export const STR: Record<Lang, StringTable> = {
     preMealMinutes: 'Zeit vom Essen bis zum Start',
     intensity: 'Intensität',
     intensityHint:
-      'Niedrig = du kannst dich entspannt in ganzen Sätzen unterhalten. Mittel = du redest noch, aber in kurzen Sätzen. Hoch = du kannst kaum sprechen, konzentriert auf die Atmung. Davon hängt ab, wie viele Kohlenhydrate pro Stunde die App einplant — und bei Hoch sinkt zusätzlich, wie viel dein Darm tatsächlich aufnehmen kann.',
+      'Niedrig = du kannst dich entspannt in ganzen Sätzen unterhalten. Mittel = du redest noch, aber in kurzen Sätzen. Hoch = du kannst kaum sprechen, konzentriert auf die Atmung. Davon hängt ab, wie viele Kohlenhydrate pro Stunde die App einplant, und bei Hoch sinkt zusätzlich die Aufnahmeobergrenze.',
     intensityInfoBtnLabel: 'Intensität erklären',
     low: 'Niedrig',
     medium: 'Mittel',
@@ -1718,14 +1716,14 @@ export const STR: Record<Lang, StringTable> = {
     gutHint:
       'Das ist dein Magen: Der obere Streifen zeigt, was gerade drin liegt und wie schnell es verdaut wird, bis zur Kapazitätsgrenze.',
     curveHint:
-      'Die dicke durchgezogene Linie zeigt, wie schnell du tatsächlich Kohlenhydrate aufnimmst — rostrote Flächen sind Stunden, in denen du weniger aufnimmst, als du brauchst.',
+      'Die dicke durchgezogene Linie zeigt, wie schnell du Kohlenhydrate aufnimmst. Rostrote Flächen sind Stunden, in denen du weniger aufnimmst, als du brauchst.',
     absorbed: 'Aufgenommen',
     gutLane: 'Im Magen',
     need: 'Bedarf',
     timeline: 'Zeitplan',
     axisTime: 'Stunden',
     gutOver: 'Zu viel auf einmal — ',
-    carbOverCapLabel: 'über dem Aufnahmelimit',
+    carbOverCapLabel: 'über der Aufnahmeobergrenze',
     carbUnneededLabel: 'Belastung unter 1 h',
     gutAt: ' g liegen im Magen gegen ',
     dry: 'Versorgungslücke: ',
@@ -1738,14 +1736,14 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Aufnahmeobergrenze',
     capNote: 'Aufnahmeobergrenze: ',
     capNote2:
-      ' — so viel nimmt dein Darm maximal pro Stunde auf, egal wie viel du isst; der Überschuss verschwindet nicht, sondern wartet im Magen. Sie steigt, wenn du Glukose und Fruktose mischst, da sie über getrennte Wege aufgenommen werden (Glukose ca. 60 g/h, Fruktose legt ca. 30 g/h obendrauf) — deshalb wird sie aus deinem Verhältnis Maltodextrin:Fruktose berechnet (Jeukendrup, Übersichtsarbeiten 2010–2014).',
+      ' — so viel nimmt dein Darm maximal pro Stunde auf, egal wie viel du isst; der Überschuss verschwindet nicht, sondern wartet im Magen. Die Obergrenze steigt, wenn du Glukose und Fruktose mischst, da beide über getrennte Wege aufgenommen werden (Glukose ca. 60 g/h, Fruktose legt ca. 30 g/h obendrauf). Deshalb wird sie aus deinem Verhältnis Maltodextrin:Fruktose berechnet (Jeukendrup, Übersichtsarbeiten 2010–2014).',
     capNoteFluid:
       'Aufnahmeobergrenze: ca. 900 ml/h — so schnell gibt der Magen unter Belastung im Schnitt Flüssigkeit an den Darm weiter (gestrichelte Linie); real schwankt das je nach Intensität und Darmtraining um einige hundert ml. Oberhalb dieses Tempos wird die Linie zunehmend gelb, dann orange und rot — ein Signal für steigendes Risiko, kein harter Grenzwert. In die Flüssigkeitssumme zählt trotzdem nur, was der Magen bis zum Ende der Strecke tatsächlich weitergeben konnte.',
     tAbsorbed: 'Aufgenommen',
     tCap: 'Aufnahmeobergrenze',
     tGutPeak: 'Max. im Magen',
     timelineHint:
-      'Nur zur Ansicht — Position, Bereich und Inhalt jeder Nachfüllung stellst du oben im Diagramm ein.',
+      'Vorschau: Position, Bereich und Inhalt jeder Nachfüllung stellst du oben im Diagramm ein.',
     dragHint:
       'Balken überlappen nie — ein gezogener Balken verkürzt sich, wenn die Lücke eng wird. Gel-Portionsmarken lassen sich einzeln verschieben.',
     addFuel: 'Essen hinzufügen:',
@@ -1760,10 +1758,10 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Geplant',
     needSum: 'Bedarf',
     recipes: 'Flaschenrezepte',
-    recipesHint: 'Gramm zum Abmessen für jede Füllung — pro Flasche, Flask oder Glas.',
+    recipesHint: 'Gramm zum Abmessen für jede Füllung (pro Flasche, Flask oder Glas).',
     ratio: 'Maltodextrin : Fruktose',
     mixRatioHint:
-      'Maltodextrin und Fruktose werden über zwei getrennte Wege im Darm aufgenommen — kombiniert nimmt dein Körper dadurch mehr Kohlenhydrate pro Stunde auf als mit Maltodextrin allein. Das Standardverhältnis ist 2:1, aber normaler Zucker (natürlich etwa 1:1 Glukose zu Fruktose) oder Honig (etwa 0,8:1) erzielen einen ähnlichen Effekt — sie sind fertige, natürliche Entsprechungen derselben Mischung. Bei einem gut trainierten Darm funktioniert auch ein Verhältnis von 1,2:1 gut.',
+      'Maltodextrin und Fruktose werden über zwei getrennte Wege im Darm aufgenommen. Kombiniert nimmt dein Körper dadurch mehr Kohlenhydrate pro Stunde auf als mit Maltodextrin allein. Das Preset „Izo“ hat das Verhältnis 2:1, aber normaler Zucker (natürlich etwa 1:1 Glukose zu Fruktose) oder Honig (etwa 0,8:1) erzielen einen ähnlichen Effekt — sie sind fertige, natürliche Entsprechungen derselben Mischung. Bei einem gut trainierten Darm funktioniert auch ein Verhältnis von 1,2:1 gut.',
     mixSugarBlendHeader: 'Zuckermischung — Verhältnis Maltodextrin zu Fruktose',
     mixSugarAmountIzo: 'Wie viel Zucker (insgesamt) im Getränk sein soll',
     mixSugarAmountGel: 'Wie viel Zucker (insgesamt) im Gel sein soll',
@@ -1776,7 +1774,7 @@ export const STR: Record<Lang, StringTable> = {
     citricSourceLabel: 'Säure',
     mixFlavorHeader: 'Geschmackszusatz zur Reduzierung der Süße',
     mixCitricHint:
-      'Zitronensäure ist reine Geschmackssache — sie beeinflusst nicht die Aufnahmegeschwindigkeit der Kohlenhydrate.',
+      'Zitronensäure ändert nur den Geschmack: Sie beeinflusst nicht die Aufnahmegeschwindigkeit der Kohlenhydrate.',
     citricSourceCitric: 'Zitronensäure',
     citricSourceLemon: 'Zitrone',
     citricSourceLime: 'Limette',
@@ -1869,10 +1867,10 @@ export const STR: Record<Lang, StringTable> = {
     fCont: 'verteilt',
     fContHeader: 'Freisetzung',
     foodSectionHint:
-      'Deine Produktliste — diese Buttons erscheinen unter dem Diagramm. Gib nur die Kohlenhydrate pro Portion an (nicht das Gewicht des Riegels) und eventuelle Flüssigkeit.',
+      'Die Produkte aus deiner Liste erscheinen als Knöpfe unter dem Diagramm. Gib nur die Kohlenhydrate pro Portion (nicht das Gewicht des Riegels) und eventuelle Flüssigkeit an.',
     foodContHint:
-      'Wenn du „verteilt“ aktivierst, erscheint das Produkt langsam im Diagramm, verteilt über mehrere Kilometer — eine Banane isst du sofort, Gummibärchen knabberst du dagegen unterwegs.',
-    mixHintPre: 'Hier legst du fest, woraus dein Getränk und Gel bestehen — ',
+      'Wenn du „verteilt“ aktivierst, erscheint das Produkt langsam im Diagramm, verteilt über mehrere Kilometer: Eine Banane isst du sofort, Gummibärchen knabberst du dagegen unterwegs.',
+    mixHintPre: 'Hier legst du fest, woraus dein Getränk und Gel bestehen: ',
     mixHintLink1: 'Zuckerverhältnis',
     mixHintMid1: ' (auch normaler ',
     mixHintLink2: 'Zucker oder Honig',
@@ -1901,10 +1899,10 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling berechnet, wie viele Kohlenhydrate und wie viel Flüssigkeit du auf die Strecke mitnimmst — aus Distanz, Tempo, Gewicht, Intensität und Temperatur — und verteilt sie dann zeitlich auf Flaschen, Flasks und Essen. Dein Plan, deine Ausrüstung und deine Produktliste bleiben in diesem Browser gespeichert.',
+      'Carb Fueling berechnet, wie viele Kohlenhydrate und wie viel Flüssigkeit auf die Strecke mitzunehmen sind (aus Distanz, Tempo und Intensität, für die Flüssigkeit auch aus Gewicht und Temperatur), und verteilt sie dann zeitlich auf Flaschen, Flasks und Essen. Dein Plan, deine Ausrüstung und deine Produktliste bleiben in diesem Browser gespeichert.',
     ftSources2: 'Schweißverlust: eine Schätzung aus Gewicht, Intensität und Temperatur.',
     ftPrivacy:
-      'Kein Konto, kein Server, keine Cookies. Anonyme, cookiefreie Besucherzählung (GoatCounter) — kein seitenübergreifendes Tracking.',
+      'Kein Konto, kein Server, keine Cookies. Anonyme Besucherzählung (GoatCounter) — kein seitenübergreifendes Tracking.',
     ftLegal: 'Haftungsausschluss',
     ftLegalBody:
       'Dies ist ein Hilfsmittel für Aufklärung und Planung — keine medizinische, ernährungswissenschaftliche oder trainingsbezogene Beratung und kein Ersatz für eine Fachperson. Alle Werte sind Schätzungen auf Basis gemittelter Modelle; dein tatsächlicher Bedarf, deine Magen-Darm-Toleranz, dein Hydratationsstatus und deine Reaktion auf Belastung können davon erheblich abweichen. Du nutzt die App in eigener Verantwortung und ausschließlich auf eigenes Risiko. Der Autor übernimmt keine Haftung für gesundheitliche Folgen, Verletzungen, Schäden, Verluste oder Entscheidungen, die auf Grundlage dieser Ergebnisse getroffen werden — insbesondere übernimmt er keine Verantwortung für deine Gesundheit oder dein Leben. Wenn du eine Erkrankung hast (u. a. Diabetes, Nieren-, Herz- oder Magen-Darm-Erkrankungen), Medikamente einnimmst, schwanger bist oder dich auf einen langen oder sehr intensiven Wettkampf vorbereitest, besprich deinen Ernährungsplan mit ärztlichem Fachpersonal oder einer Sporternährungsberatung. Ignoriere keine Symptome: Bei Schwindel, Übelkeit, Verwirrtheit, Krämpfen oder Verdacht auf Hyponatriämie brich die Belastung ab und hol dir Hilfe. Die App wird „wie besehen“ bereitgestellt, ohne jegliche Gewährleistung.',
@@ -1918,19 +1916,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · Open Source',
     tourRouteTitle: 'Strecke & Ergebnis',
     tourRouteBody:
-      'Das ist eine Beispielfahrt über 90 km. Gib Distanz und Tempo ein oder lade eine GPX-Datei, dazu die Bedingungen. Die Karten zeigen, ob Kohlenhydrate und Flüssigkeit gedeckt sind.',
+      'Das ist eine Beispielfahrt über 90 km. Gib die Distanz ein oder lade eine GPX-Datei, dazu Tempo und Bedingungen. Die Karten zeigen, ob Kohlenhydrate und Flüssigkeit gedeckt sind.',
     tourRouteBodyMobile:
       'Das ist eine Beispielfahrt über 90 km. Tippe hier, um Distanz und Tempo einzugeben, eine GPX-Datei zu laden oder die Bedingungen zu ändern.',
     tourChartTitle: 'Das Diagramm: Zufuhr vs. Bedarf',
     tourChartBody:
-      'Durchgezogene Linie: aufgenommene Kohlenhydrate pro Stunde. Gestrichelt: dein Bedarf. Halte sie nah beieinander und unter dem gepunkteten Magenlimit. Mehr unter „?“.',
+      'Durchgezogene Linie: aufgenommene Kohlenhydrate pro Stunde. Halte sie nah am Bedarf (gestrichelt) und unter der gepunkteten Aufnahmeobergrenze. Mehr unter „?“.',
     tourChartBodyMobile:
-      'Durchgezogene Linie: aufgenommene Kohlenhydrate pro Stunde. Gestrichelt: dein Bedarf. Bleib unter dem gepunkteten Magenlimit. Wisch mit dem Finger darüber, um Werte abzulesen.',
+      'Durchgezogen: aufgenommene Kohlenhydrate pro Stunde. Gestrichelt: Bedarf. Bleib unter der gepunkteten Aufnahmeobergrenze. Wisch mit dem Finger darüber, um Werte abzulesen.',
     tourFillTitle: 'Eine Flasche auf der Strecke',
     tourFillBody:
       'Zieh den Balken, um die Flasche entlang der Strecke zu verschieben, oder eine Kante, um die Trinkstrecke zu ändern. Mit der Maus darüber änderst du den Inhalt.',
     tourFillBodyMobile:
-      'Tippe auf eine Flasche, um sie zu öffnen. „Von“ und „bis“ verschieben sie entlang der Strecke, die Knöpfe daneben ändern den Inhalt.',
+      'Tippe auf eine Flasche, um sie zu öffnen. „Von“ und „bis“ platzieren sie auf der Strecke, die Knöpfe daneben ändern den Inhalt.',
     tourAutoplanTitle: 'Lass die App planen',
     tourAutoplanBody:
       'Klick auf „Plan vorschlagen“, um einen Plan aus Strecke, Ausrüstung und Produkten zu erstellen. Nimm ihn als Ausgangspunkt und verfeinere ihn im Diagramm.',
@@ -1993,9 +1991,9 @@ export const STR: Record<Lang, StringTable> = {
       'Tippe jetzt hier und gib deine Strecke ein: Distanz und Geschwindigkeit fürs Radfahren oder Distanz und Pace fürs Laufen.',
     hintAutoplan: 'Erstelle deinen ersten Plan.',
     hintChart:
-      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist das Aufnahmelimit.\nKlick auf „?“ für mehr.',
+      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist die Aufnahmeobergrenze.\nKlick auf „?“ für mehr.',
     hintChartMobile:
-      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist das Aufnahmelimit.\nTipp auf „?“ für mehr.',
+      'Der obere Streifen ist dein Magen: was er gerade verdaut. Im Diagramm darunter zeigt die gestrichelte Linie, wie viele Kohlenhydrate du brauchst, die durchgezogene, wie viele du aus Essen und Trinken tatsächlich aufnimmst. Die gepunktete ist die Aufnahmeobergrenze.\nTipp auf „?“ für mehr.',
     hintClose: 'Tipps schließen',
     tabMix: 'Mix',
     editRoutePrefix: 'Strecke bearbeiten:',
@@ -2003,7 +2001,7 @@ export const STR: Record<Lang, StringTable> = {
       'Wie viele Kohlenhydrate du pro Stunde tatsächlich aufnimmst (Linie) im Vergleich zum Bedarf (gestrichelt). Gepunktet ist die Aufnahmeobergrenze.',
     narrationFluid:
       'Wie viel Flüssigkeit du pro Stunde trinkst (Linie) im Vergleich zum Schweißverlust (gestrichelt).',
-    narrationProfile: 'Streckenprofil — Höhe über dem Meeresspiegel. Anstiege erhöhen den Bedarf.',
+    narrationProfile: 'Streckenprofil: Höhe über dem Meeresspiegel. Anstiege erhöhen den Bedarf.',
     scrubHint: 'Ziehen zum Ablesen',
     legendGpx: 'Ziel',
     chartHelpBtnLabel: 'Diagramm erklären',
@@ -2011,9 +2009,9 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpFullTour: 'Zeig mir die ganze Tour',
     chartHelpEditTitle: 'Zum Plan hinzufügen',
     chartHelpAddFillBody:
-      'Das „+“ am Ende einer Flaschenspur fügt in der ersten freien Lücke eine Nachfüllung hinzu. Die Produktknöpfe unter dem Diagramm fügen Essen hinzu.',
+      'Das „+“ am Ende einer Flaschenspur fügt in der größten freien Lücke eine Nachfüllung hinzu. Die Produktknöpfe unter dem Diagramm fügen Essen hinzu.',
     chartHelpAddFillBodyMobile:
-      '„+ Nachfüllen“ unter einer Flasche fügt in der ersten freien Lücke eine weitere Füllung hinzu. Die Produktknöpfe weiter unten fügen Essen hinzu.',
+      '„Füllung hinzufügen zu …“ setzt eine weitere Füllung in die größte freie Lücke der Flasche. Die Produktknöpfe weiter unten fügen Essen hinzu.',
     chartHelpAddStopBody:
       'Das „+“ neben dem Diagramm fügt einen Stopp hinzu, z. B. einen Laden. Zieh ihn auf den Kilometer, an dem du Essen oder Getränke kaufst.',
     chartHelpAddStopBodyMobile:
@@ -2024,17 +2022,18 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpAbsorbedBody:
       'Das erhöht langsam die Menge an Kohlenhydraten, die deinem Körper zur Verfügung steht. Beim Planen der Strecke versuchst du, diese Linie so nah wie möglich am Bedarf zu halten. Die Farbe der Linie ändert sich je nachdem, was du gegessen hast.',
     chartHelpNeedBody:
-      'So viele Kohlenhydrate verlangt die Strecke in dieser Stunde von dir — während der Belastung solltest du genau diese Menge aufnehmen.',
+      'So viele Kohlenhydrate verlangt die Strecke in dieser Stunde von dir, und so viele solltest du während der Belastung aufnehmen.',
     chartHelpCapBody:
       'Das Maximum, das dein Darm pro Stunde aufnehmen kann, egal wie viel du isst oder trinkst.',
     chartHelpGutBody:
       'Was du isst oder trinkst, gelangt in deinen Magen und wird dort langsam verdaut.',
     chartHelpDeficitLabel: 'Defizit',
-    chartHelpDeficitBody: 'Hier nimmst du weniger auf, als du brauchst — Risiko eines Einbruchs.',
+    chartHelpDeficitBody:
+      'Hier nimmst du weniger auf, als du brauchst, und riskierst einen Einbruch.',
     chartHelpFluidAbsorbedBody: 'Wie viel du in dieser Stunde tatsächlich trinkst.',
     chartHelpFluidCapBody:
-      'Ungefähr, wie schnell der Magen Flüssigkeit an den Darm weitergibt. Darüber wechselt die Linie von Gelb über Orange zu Rot — steigendes Risiko eines Rückstaus, keine harte Grenze.',
-    chartHelpSweatBody: 'Wie viel du über Schweiß verlierst — dein Flüssigkeitsbedarf.',
+      'Ungefähr, wie schnell der Magen Flüssigkeit an den Darm weitergibt. Darüber wechselt die Linie von Gelb über Orange zu Rot: Das zeigt ein steigendes Risiko eines Rückstaus, keine harte Grenze.',
+    chartHelpSweatBody: 'Wie viel du über Schweiß verlierst, also dein Flüssigkeitsbedarf.',
     foodSection2: 'Essen',
     gearHintMobile:
       'Was an deinem Rad montiert ist. Volumen und erlaubter Inhalt bestimmen, wie viele Kohlenhydrate in eine Füllung passen.',
@@ -2071,20 +2070,20 @@ export const STR: Record<Lang, StringTable> = {
       'Wir entfernen deine Stopps und planen die Strecke von null, als gäbe es keine.',
     autoplanGearTitle: 'Ausrüstung, die du mitnimmst',
     autoplanGearHint:
-      'Entferne das Häkchen bei allem, was du heute nicht mitnimmst — nur für diesen Plan, deine gespeicherte Ausrüstung bleibt unverändert.',
+      'Entferne das Häkchen bei allem, was du heute nicht mitnimmst. Das gilt nur für diesen Plan, deine gespeicherte Ausrüstung bleibt unverändert.',
     autoplanGearEditLink: 'Ausrüstung bearbeiten',
     autoplanFoodEditLink: 'Produkte bearbeiten',
     autoplanFoodTitle: 'Essen',
     autoplanDialogHint:
-      'Lege fest, wie viel du von jedem mitnimmst, und ziehe die Einträge in die Reihenfolge, in der du danach greifst — oben ist die erste Wahl.',
+      'Lege fest, wie viel du von jedem mitnimmst, und ziehe die Einträge in die Reihenfolge, in der du danach greifst. Oben steht die erste Wahl.',
     autoplanDialogCountLabel: 'Anzahl',
     autoplanDialogNeedsStop: 'Dieses Produkt braucht einen Stopp',
     autoplanDialogCancel: 'Abbrechen',
     autoplanShortRideNote:
-      'Diese Fahrt dauert unter einer Stunde — so kurze Belastungen brauchen meist keine Kohlenhydrate, daher haben wir nur Wasser eingeplant.',
+      'Diese Fahrt dauert unter einer Stunde. So kurze Belastungen brauchen meist keine Kohlenhydrate, daher haben wir nur Wasser eingeplant.',
     autoplanNeedsDuration: 'Gib zuerst Distanz und Tempo ein (oder eine Fahrzeit).',
     autoplanAppliedNote:
-      'Das ist ein Vorschlag zum Start — passe ihn an deine eigene Erfahrung und Vorlieben an.',
+      'Das ist ein Basisvorschlag: Passe ihn an deine eigenen Erfahrungen und Vorlieben an.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Ich suche einen besseren Plan…',
     autoplanThinkingCancel: 'Nicht weiter suchen',
@@ -2172,10 +2171,10 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Wie viel kommt in welche Flasche',
     combineCrossTypeConfirmTitle: 'Izo und Gel zu einer Portion zusammenfassen?',
     combineCrossTypeConfirmBody:
-      'Diese gemeinsame Portion übernimmt das Malto:Fruktose-Verhältnis, das Salz und den Zitronensäure-Anteil (Menge und Quelle) aus deinen Izo-Einstellungen. Die eigenen Gel-Werte bleiben gespeichert, gelten aber nicht, solange kombiniert ist — bearbeite sie stattdessen unter Izo. Die Gel-Konzentration (g/100 ml) wird weiterhin separat eingestellt.',
+      'Diese gemeinsame Portion übernimmt das Malto:Fruktose-Verhältnis, das Salz und den Zitronensäure-Anteil (Menge und Quelle) aus deinen Izo-Einstellungen. Die eigenen Gel-Werte bleiben gespeichert, gelten aber nicht für diese Portion — bearbeite sie stattdessen unter Izo. Die Gel-Konzentration (g/100 ml) wird weiterhin separat eingestellt.',
     combineCrossTypeConfirmCancel: 'Abbrechen',
     gelLockedNote:
-      'Du hast eine gemeinsame Portion — Verhältnis, Salz und Zitronensäure des Gels werden von Izo übernommen, bearbeite sie dort.',
+      'Du hast eine gemeinsame Portion: Verhältnis, Salz und Zitronensäure des Gels werden von Izo übernommen. Bearbeite sie dort.',
     unlockGelButton: 'Entsperren',
     combineCrossTypeConfirmConfirm: 'Zusammenfassen',
     bidonComposition: 'FLASCHENREZEPTE',
@@ -2198,11 +2197,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Abbrechen',
     importPlanConfirmConfirm: 'Importieren',
     importPlanError:
-      'Datei konnte nicht gelesen werden — prüfe, ob es sich um einen gültigen Carb-Fueling-Planexport handelt.',
+      'Datei konnte nicht gelesen werden. Prüfe, ob es ein gültiger Planexport aus Carb Fueling ist.',
     importPlanSuccess: 'Plan importiert.',
     sharedPlanConfirmTitle: 'Ein geteilter Plan wurde geöffnet',
     sharedPlanConfirmBody:
-      'Laden? Dein aktueller Plan — Strecke, Ausrüstung, Mischung, Produkte und Stopps — wird ersetzt. Du kannst das mit ↶ rückgängig machen, bis du die Seite neu lädst.',
+      'Laden? Dein aktueller Plan wird ersetzt: Strecke, Ausrüstung, Mix, Produkte und Stopps. Du kannst das mit ↶ rückgängig machen, bis du die Seite neu lädst.',
     sharedPlanConfirmCancel: 'Abbrechen',
     sharedPlanConfirmConfirm: 'Laden',
     sharePlanButton: 'Teilen',
@@ -2213,22 +2212,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Bild kopieren',
     shareDownloadPng: 'PNG herunterladen',
     shareCopied: 'In die Zwischenablage kopiert.',
-    shareCopyError: 'Kopieren fehlgeschlagen — Text markieren und manuell kopieren.',
-    shareCopyImageError: 'Bild konnte nicht kopiert werden — nutze „PNG herunterladen“.',
+    shareCopyError: 'Kopieren fehlgeschlagen. Text markieren und manuell kopieren.',
+    shareCopyImageError: 'Bild konnte nicht kopiert werden. Nutze „PNG herunterladen“.',
     shareDownloadError: 'Datei konnte nicht gespeichert werden. Versuch es noch einmal.',
-    shareQrTooLarge: 'Dieser Plan ist zu groß für einen QR-Code — teile stattdessen den Link.',
+    shareQrTooLarge: 'Dieser Plan ist zu groß für einen QR-Code. Teile stattdessen den Link.',
     shareFileBadge: 'abzeichen',
     shareFileQr: 'qr',
     shareFileChart: 'diagramm',
     shareFormatLink: 'Nur Link',
-    shareFormatLinkHint: 'Überall einfügen — es öffnet denselben Plan.',
+    shareFormatLinkHint: 'Überall einfügen: Er öffnet deinen Plan.',
     shareFormatText: 'Link mit Kurztext',
     shareFormatTextHint:
-      'Ein Satz Zusammenfassung plus Link — für Beiträge und Beschreibungen ohne Linkvorschau.',
+      'Ein Satz Zusammenfassung plus Link, für Beiträge und Beschreibungen ohne Linkvorschau.',
     shareFormatBadge: 'Badge',
     shareFormatBadgeHint: 'Die wichtigsten Zahlen neben den Kurven für Kohlenhydrate und Trinken.',
     shareFormatQr: 'Nur QR',
-    shareFormatQrHint: 'Scan ihn aufs Handy — der Plan öffnet sich sofort.',
+    shareFormatQrHint: 'Scanne ihn mit dem Handy und bestätige das Laden.',
     shareFormatChart: 'Diagramm mit Bildunterschrift',
     shareFormatChartHint: 'Die Angebots- und Bedarfskurve mit einer Zeile Text.',
     shareBlurbTemplate: 'Carb fueling: {dist}km in {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -2263,7 +2262,7 @@ export const STR: Record<Lang, StringTable> = {
     recoveryHint:
       'Die Menge an Kohlenhydraten, die du nach der Fahrt essen solltest, um die Glykogenspeicher der Muskeln aufzufüllen.',
     carbRateHint:
-      'Die Farbe des Balkens zeigt deine tatsächliche Zufuhrrate (g/h) im Vergleich zu dem, was diese Strecke wirklich braucht — nicht den Prozentsatz darüber. Er wird grün, sobald du lieferst, was die Strecke braucht; liegt der Bedarf über etwa 40 g/h, reicht es, 40 g/h zu erreichen (bei niedriger Intensität 30 g/h), da mehr Kohlenhydrate darüber hinaus kaum noch helfen. Unter 1h Fahr- oder Laufzeit wird der Balken grau, weil Kohlenhydrate über so kurze Zeit ohnehin kaum eine Rolle spielen. Dunkelrot bedeutet, dass die geplante Rate über dem liegt, was dein Darm tatsächlich aufnehmen kann — der Überschuss bleibt im Magen und zieht Wasser, was bei Überessen zu Übelkeit oder Blähungen führt.',
+      'Die Farbe des Balkens zeigt deine tatsächliche Zufuhrrate (g/h) im Vergleich zum Bedarf dieser Strecke, nicht den Prozentsatz darüber. Er wird grün, sobald du zuführst, was die Strecke braucht; liegt der Bedarf über etwa 40 g/h, reicht es, 40 g/h zu erreichen (bei niedriger Intensität 30 g/h), da mehr Kohlenhydrate darüber hinaus kaum noch helfen. Dunkelrot bedeutet, dass die geplante Rate über der Aufnahmeobergrenze liegt: Der Überschuss bleibt im Magen und zieht Wasser an, was bei Überessen zu Übelkeit oder Blähungen führt. Liegt die geplante Rate nicht darüber, wird der Balken unter 1h Fahr- oder Laufzeit grau, weil Kohlenhydrate über so kurze Zeit ohnehin kaum eine Rolle spielen.',
     waterBalanceHint:
       'Ein Minus ist ein Defizit gegenüber deinem Schweißverlust, ein Plus bedeutet, dass du mehr trinkst, als du verlierst. Das tolerierbare Defizit sinkt mit steigender Temperatur; ein Überschuss birgt das Risiko einer Hyponatriämie.',
     waterBalanceHintLink: 'So liest du das →',
@@ -2291,7 +2290,7 @@ export const STR: Record<Lang, StringTable> = {
     preMealMinutes: 'Tempo dal pasto alla partenza',
     intensity: 'Intensità',
     intensityHint:
-      "Bassa = riesci a parlare comodamente con frasi complete. Media = parli ancora, ma con frasi brevi. Alta = riesci a malapena a parlare, concentrato sul respiro. Da questo dipende quanti carboidrati all'ora pianifica l'app — e ad Alta, riduce anche quanto il tuo intestino riesce davvero ad assorbire.",
+      "Bassa = riesci a parlare comodamente con frasi complete. Media = parli ancora, ma con frasi brevi. Alta = riesci a malapena a parlare e pensi solo a respirare. Da questo dipende quanti carboidrati all'ora pianifica l'app, e Alta riduce anche il limite di assorbimento.",
     intensityInfoBtnLabel: 'Spiega intensità',
     low: 'Bassa',
     medium: 'Media',
@@ -2313,7 +2312,7 @@ export const STR: Record<Lang, StringTable> = {
     gutHint:
       'Questo è il tuo stomaco: la fascia in alto mostra cosa contiene e quanto velocemente viene digerito, fino al limite di capacità.',
     curveHint:
-      'La linea continua e spessa è il ritmo a cui assorbi davvero i carboidrati — le aree color ruggine sono le ore in cui assorbi meno di quanto ti serve.',
+      'La linea continua e spessa è il ritmo a cui assorbi i carboidrati. Le aree color ruggine sono le ore in cui assorbi meno di quanto ti serve.',
     absorbed: 'Assorbito',
     gutLane: 'Nello stomaco',
     need: 'Fabbisogno',
@@ -2330,17 +2329,17 @@ export const STR: Record<Lang, StringTable> = {
     tDry: 'Buco più lungo',
     legFluid: 'Liquidi',
     legSweat: 'Sudore',
-    legCap: 'Soglia di assorbimento',
-    capNote: 'Soglia di assorbimento: ',
+    legCap: 'Limite di assorbimento',
+    capNote: 'Limite di assorbimento: ',
     capNote2:
-      " — è il massimo che il tuo intestino può assorbire in un'ora, qualunque cosa tu mangi; l'eccedenza non sparisce, resta ad aspettare nello stomaco. Sale se mescoli glucosio e fruttosio, perché vengono assorbiti da due vie separate (glucosio ca. 60 g/h, il fruttosio aggiunge ca. 30 g/h) — per questo è calcolata dal tuo rapporto maltodestrine:fruttosio (Jeukendrup, rassegne 2010–2014).",
+      " — è il massimo che il tuo intestino può assorbire in un'ora, indipendentemente da quanto mangi; l'eccedenza non sparisce, resta ad aspettare nello stomaco. Il limite sale se mescoli glucosio e fruttosio, perché vengono assorbiti attraverso due vie separate (glucosio ca. 60 g/h, il fruttosio aggiunge ca. 30 g/h). Per questo è calcolato dal tuo rapporto maltodestrine:fruttosio (Jeukendrup, rassegne 2010–2014).",
     capNoteFluid:
-      "Soglia di assorbimento: ca. 900 ml/h — è più o meno la velocità con cui lo stomaco passa liquido all'intestino sotto sforzo (linea tratteggiata); nella pratica varia di qualche centinaio di ml a seconda di intensità e allenamento intestinale. Sopra questo ritmo la linea passa dal giallo all'arancione al rosso — un segnale di rischio crescente, non un limite netto. Nel totale di idratazione conta comunque solo ciò che lo stomaco ha fatto in tempo a smaltire prima della fine del percorso.",
+      "Limite di assorbimento: ca. 900 ml/h — è più o meno la velocità con cui lo stomaco passa liquido all'intestino sotto sforzo (linea tratteggiata); nella pratica varia di qualche centinaio di ml a seconda di intensità e allenamento intestinale. Sopra questo ritmo la linea passa dal giallo all'arancione al rosso — un segnale di rischio crescente, non un limite netto. Nel totale di idratazione conta comunque solo ciò che lo stomaco ha fatto in tempo a smaltire prima della fine del percorso.",
     tAbsorbed: 'Assorbito',
-    tCap: 'Soglia di assorbimento',
+    tCap: 'Limite di assorbimento',
     tGutPeak: 'Picco nello stomaco',
     timelineHint:
-      'Solo visualizzazione — posizione, estensione e contenuto di ogni ricarica si impostano sul grafico sopra.',
+      'Anteprima: posizione, estensione e contenuto di ogni ricarica si impostano sul grafico sopra.',
     dragHint:
       'Le barre non si sovrappongono mai — una barra trascinata si accorcia per stare in uno spazio stretto. I trattini delle porzioni di gel si spostano separatamente.',
     addFuel: 'Aggiungi cibo:',
@@ -2355,10 +2354,10 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Pianificato',
     needSum: 'Fabbisogno',
     recipes: 'Ricette per borraccia',
-    recipesHint: 'Grammi da misurare per ogni ricarica — per borraccia, flask o barattolo.',
+    recipesHint: 'Grammi da misurare per ogni ricarica (per borraccia, flask o barattolo).',
     ratio: 'Maltodestrine : Fruttosio',
     mixRatioHint:
-      "Maltodestrine e fruttosio vengono assorbiti attraverso due vie intestinali separate — combinandoli il corpo assimila più carboidrati all'ora rispetto alla sola maltodestrina. Il rapporto predefinito è 2:1, ma lo zucchero comune (naturalmente circa 1:1 glucosio-fruttosio) o il miele (circa 0,8:1) danno un effetto simile — sono equivalenti naturali già pronti della stessa miscela. Con un intestino ben allenato funziona bene anche un rapporto 1,2:1.",
+      "Maltodestrine e fruttosio vengono assorbiti attraverso due vie intestinali separate. Se li combini, il corpo assimila più carboidrati all'ora che con la sola maltodestrina. Il preset «Izo» ha un rapporto 2:1, ma lo zucchero comune (naturalmente circa 1:1 glucosio-fruttosio) o il miele (circa 0,8:1) danno un effetto simile — sono equivalenti naturali già pronti della stessa miscela. Con un intestino ben allenato funziona bene anche un rapporto 1,2:1.",
     mixSugarBlendHeader: 'Miscela di zuccheri — rapporto Maltodestrine su Fruttosio',
     mixSugarAmountIzo: 'Quanto zucchero (totale) deve avere la bevanda',
     mixSugarAmountGel: 'Quanto zucchero (totale) deve avere il gel',
@@ -2371,7 +2370,7 @@ export const STR: Record<Lang, StringTable> = {
     citricSourceLabel: 'Acido',
     mixFlavorHeader: 'Aggiunta di gusto per ridurre la dolcezza',
     mixCitricHint:
-      "L'acido citrico è solo questione di gusto — non influisce sulla velocità di assorbimento dei carboidrati.",
+      "L'acido citrico è solo questione di gusto: non influisce sulla velocità di assorbimento dei carboidrati.",
     citricSourceCitric: 'Acido citrico',
     citricSourceLemon: 'Limone',
     citricSourceLime: 'Lime',
@@ -2464,16 +2463,16 @@ export const STR: Record<Lang, StringTable> = {
     fCont: 'nel tempo',
     fContHeader: 'rilascio',
     foodSectionHint:
-      'La tua lista di prodotti — questi pulsanti compaiono sotto il grafico. Indica solo i carboidrati per porzione (non il peso della barretta) ed eventuale liquido.',
+      'I prodotti della tua lista compaiono come pulsanti sotto il grafico. Indica solo i carboidrati per porzione (non il peso della barretta) ed eventuale liquido.',
     foodContHint:
-      'Attivando «nel tempo» il prodotto compare lentamente sul grafico, distribuito su più chilometri — una banana la mangi subito, le caramelle gommose invece le sgranocchi strada facendo.',
-    mixHintPre: 'Qui imposti la composizione della tua bevanda e del gel — ',
+      'Attivando «nel tempo» il prodotto compare lentamente sul grafico, distribuito su più chilometri: una banana la mangi subito, le caramelle gommose invece le sgranocchi strada facendo.',
+    mixHintPre: 'Qui imposti la composizione della tua bevanda e del gel: ',
     mixHintLink1: 'rapporto degli zuccheri',
     mixHintMid1: ' (funzionano anche ',
     mixHintLink2: 'zucchero comune o miele',
     mixHintMid2: '), ',
     mixHintLink3: 'sale',
-    mixHintMid3: ' e un ',
+    mixHintMid3: " e un'",
     mixHintLink4: 'aggiunta di gusto',
     mixHintPost:
       '. I valori sono per 100 ml, da qui vengono calcolati i grammi per ogni ricarica del piano.',
@@ -2496,9 +2495,9 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      "Carb Fueling calcola quanti carboidrati e quanto liquido portare su un percorso — da distanza, ritmo, peso, intensità e temperatura — e poi li distribuisce nel tempo tra borracce, flask e cibo. Il tuo piano, l'attrezzatura e la lista prodotti restano salvati in questo browser.",
+      "Carb Fueling calcola quanti carboidrati e quanto liquido portare su un percorso (in base a distanza, ritmo e intensità, e per il liquido anche a peso e temperatura), e poi li distribuisce nel tempo tra borracce, flask e cibo. Il tuo piano, l'attrezzatura e la lista prodotti restano salvati in questo browser.",
     ftPrivacy:
-      'Nessun account, nessun server, nessun cookie. Conteggio visite anonimo e senza cookie (GoatCounter) — nessun tracciamento tra siti.',
+      'Nessun account, nessun server, nessun cookie. Conteggio visite anonimo (GoatCounter) — nessun tracciamento tra siti.',
     ftLegal: 'Note legali',
     ftLegalBody:
       "Questo è uno strumento educativo e di pianificazione — non è un consiglio medico, dietetico o di allenamento e non sostituisce un professionista. Tutti i valori sono stime basate su modelli medi; il tuo reale fabbisogno, la tolleranza intestinale, lo stato di idratazione e la risposta allo sforzo possono differire in modo significativo. Usi l'app sotto la tua responsabilità e a tuo esclusivo rischio. L'autore non si assume alcuna responsabilità per conseguenze sulla salute, infortuni, danni, perdite o decisioni prese sulla base di questi risultati — in particolare non risponde della tua salute o della tua vita. Se hai una condizione medica (tra cui diabete, malattie renali, cardiache o gastrointestinali), assumi farmaci, sei incinta o ti stai preparando per un evento lungo o molto intenso, discuti il tuo piano alimentare con un medico o un dietista sportivo. Non ignorare i sintomi: in caso di vertigini, nausea, disorientamento, crampi o sospetta iponatriemia, fermati e cerca aiuto. L'app viene fornita «così com'è», senza alcuna garanzia.",
@@ -2513,29 +2512,29 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Percorso e risultato',
     tourRouteBody:
-      'Questa è un’uscita di esempio di 90 km. Imposta distanza e ritmo o carica un file GPX, più le condizioni. Le schede mostrano se carboidrati e liquidi sono coperti.',
+      'Questa è un’uscita di esempio di 90 km. Imposta la distanza o carica un file GPX, poi ritmo e condizioni. Le schede mostrano se carboidrati e liquidi sono coperti.',
     tourRouteBodyMobile:
       'Questa è un’uscita di esempio di 90 km. Tocca qui per impostare distanza e ritmo, caricare un file GPX o cambiare le condizioni.',
     tourChartTitle: 'Il grafico: apporto e fabbisogno',
     tourChartBody:
-      'Linea continua: carboidrati assorbiti all’ora. Tratteggiata: il tuo fabbisogno. Tienile vicine e sotto il limite punteggiato dello stomaco. Altro sotto ‘?’.',
+      'Linea continua: carboidrati assorbiti all’ora. Tienila vicino al fabbisogno (tratteggiata) e sotto il limite di assorbimento punteggiato. Altro sotto «?».',
     tourChartBodyMobile:
-      'Linea continua: carboidrati assorbiti all’ora. Tratteggiata: il tuo fabbisogno. Resta sotto il limite punteggiato. Scorri col dito sul grafico per leggere i valori.',
+      'Linea continua: carboidrati assorbiti all’ora. Tratteggiata: fabbisogno. Resta sotto il limite di assorbimento punteggiato. Scorri col dito per leggere i valori.',
     tourFillTitle: 'Una borraccia sul percorso',
     tourFillBody:
       'Trascina la barra per spostare la borraccia lungo il percorso, o un bordo per cambiare quanto dura. Passaci sopra col mouse per cambiarne il contenuto.',
     tourFillBodyMobile:
-      'Tocca una borraccia per aprirla. ‘Da’ e ‘a’ la spostano lungo il percorso; i pulsanti accanto ne cambiano il contenuto.',
+      'Tocca una borraccia per aprirla. «Da» e «a» la collocano sul percorso; i pulsanti accanto ne cambiano il contenuto.',
     tourAutoplanTitle: 'Lascia fare all’app',
     tourAutoplanBody:
-      'Clicca ‘Suggerisci un piano’ per crearne uno da percorso, attrezzatura e prodotti. Usalo come punto di partenza e rifiniscilo sul grafico.',
+      'Clicca «Suggerisci un piano» per crearne uno da percorso, attrezzatura e prodotti. Usalo come punto di partenza e rifiniscilo sul grafico.',
     tourAutoplanBodyMobile:
-      'Apri il menu ‘Piano’ e scegli ‘Suggerisci un piano’. Nasce da percorso, attrezzatura e prodotti; poi lo rifinisci tu.',
+      'Apri il menu «Piano» e scegli «Suggerisci un piano». Nasce da percorso, attrezzatura e prodotti; poi lo rifinisci tu.',
     tourRecipesTitle: 'Ricette e stampa',
     tourRecipesBody:
-      'Le ricette qui dicono cosa mettere in ogni borraccia. Stampa il piano dal menu ‘Altro’ sopra il grafico e portalo con te.',
+      'Le ricette qui dicono cosa mettere in ogni borraccia. Stampa il piano dal menu «Altro» sopra il grafico e portalo con te.',
     tourRecipesBodyMobile:
-      '‘Ricette per borraccia’ dice cosa mettere in ogni borraccia. Stampa o condividi il piano dal menu ‘Piano’ in alto.',
+      '«Ricette per borraccia» dice cosa mettere in ogni borraccia. Stampa o condividi il piano dal menu «Piano» in alto.',
     tourNext: 'Avanti',
     tourBack: 'Indietro',
     tourSkip: 'Salta',
@@ -2543,7 +2542,7 @@ export const STR: Record<Lang, StringTable> = {
     tourReplayButton: 'Fammi fare un giro',
     tourConfirmTitle: 'Fare un giro guidato?',
     tourConfirmBody:
-      'Il tour sostituisce piano e attrezzatura con un esempio. ‘Ripristina il mio piano’ alla fine te li restituisce.',
+      'Il tour sostituisce piano e attrezzatura con un esempio. «Ripristina il mio piano» alla fine te li restituisce.',
     tourConfirmCancel: 'Annulla',
     tourConfirmStart: 'Avvia il tour',
     tourRestore: 'Ripristina il mio piano',
@@ -2594,11 +2593,11 @@ export const STR: Record<Lang, StringTable> = {
     tabMix: 'Mix',
     editRoutePrefix: 'Modifica percorso:',
     narrationRate:
-      "Quanti carboidrati all'ora stai davvero assorbendo (linea) rispetto al fabbisogno (tratteggiata). Punteggiata è la soglia di assorbimento.",
+      "Quanti carboidrati all'ora stai davvero assorbendo (linea) rispetto al fabbisogno (tratteggiata). Punteggiata è il limite di assorbimento.",
     narrationFluid:
       "Quanto liquido bevi all'ora (linea) rispetto a quanto perdi con il sudore (tratteggiata).",
     narrationProfile:
-      'Profilo del percorso — altitudine sul livello del mare. Le salite aumentano il fabbisogno.',
+      'Profilo del percorso: altitudine sul livello del mare. Le salite aumentano il fabbisogno.',
     scrubHint: 'trascina per leggere',
     legendGpx: 'obiettivo',
     chartHelpBtnLabel: 'Spiega il grafico',
@@ -2606,11 +2605,11 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpFullTour: 'Mostrami tutto il tour',
     chartHelpEditTitle: 'Aggiungere al piano',
     chartHelpAddFillBody:
-      'Il ‘+’ in fondo alla corsia di una borraccia aggiunge una ricarica nel primo spazio libero. I pulsanti dei prodotti sotto il grafico aggiungono cibo.',
+      'Il «+» in fondo alla corsia di una borraccia aggiunge una ricarica nello spazio libero più ampio. I pulsanti dei prodotti sotto il grafico aggiungono cibo.',
     chartHelpAddFillBodyMobile:
-      '‘+ ricarica’ sotto una borraccia aggiunge un altro riempimento nel primo spazio libero. I pulsanti dei prodotti più in basso aggiungono cibo.',
+      '«Aggiungi una ricarica a …» mette un altro riempimento nello spazio libero più ampio della borraccia. I pulsanti dei prodotti più in basso aggiungono cibo.',
     chartHelpAddStopBody:
-      'Il ‘+’ accanto al grafico aggiunge una sosta, ad es. un negozio. Trascinala al chilometro in cui comprerai cibo o bevande.',
+      'Il «+» accanto al grafico aggiunge una sosta, ad es. un negozio. Trascinala al chilometro in cui comprerai cibo o bevande.',
     chartHelpAddStopBodyMobile:
       'Il pulsante per aggiungere una sosta nella lista del piano segna dove comprerai cibo o bevande: inserisci chilometro e nome.',
     chartHelpScrubNote:
@@ -2619,24 +2618,24 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpAbsorbedBody:
       'Questo aumenta lentamente la quantità di carboidrati disponibili nel tuo corpo. Pianificando il percorso, cerchi di tenere questa linea il più vicino possibile al fabbisogno. Il colore della linea cambia in base a cosa hai mangiato.',
     chartHelpNeedBody:
-      "Ecco quanti carboidrati richiede il percorso in quell'ora — durante lo sforzo dovresti assumerne altrettanti.",
+      "Quanti carboidrati richiede il percorso in quell'ora, cioè quanti dovresti assumere durante lo sforzo.",
     chartHelpCapBody:
-      "Il massimo che il tuo intestino assorbe in un'ora, qualunque cosa tu mangi o beva.",
+      "Il massimo che il tuo intestino assorbe in un'ora, per quanto tu mangi o beva.",
     chartHelpGutBody: 'Ciò che mangi o bevi finisce nello stomaco, dove viene digerito lentamente.',
     chartHelpDeficitLabel: 'Deficit',
     chartHelpDeficitBody:
-      'Qui stai assorbendo meno di quanto ti serve — rischio di calo di energie.',
+      'Qui stai assorbendo meno di quanto ti serve, con rischio di calo di energie.',
     chartHelpFluidAbsorbedBody: "Quanto stai davvero bevendo in quell'ora.",
     chartHelpFluidCapBody:
-      "All'incirca la velocità con cui lo stomaco passa il liquido all'intestino. Sopra di essa la linea passa dal giallo all'arancione al rosso — rischio crescente di ristagno, non un limite netto.",
-    chartHelpSweatBody: 'Quanto perdi con il sudore — il tuo fabbisogno di liquidi.',
+      "All'incirca la velocità con cui lo stomaco passa il liquido all'intestino. Sopra di essa la linea passa dal giallo all'arancione al rosso: segnala un rischio crescente di ristagno, non un limite netto.",
+    chartHelpSweatBody: 'Quanto perdi con il sudore, cioè il tuo fabbisogno di liquidi.',
     foodSection2: 'Cibo',
     gearHintMobile:
       'Cosa hai sulla bici. Volume e contenuto ammesso decidono quanti carboidrati entrano in una ricarica.',
     mixHintMobile:
-      'Composizione di izo e gel. Cambiarla ricalcola i grammi per ricarica e la soglia di assorbimento.',
+      'Composizione di izo e gel. Cambiarla ricalcola i grammi per ricarica e il limite di assorbimento.',
     absCapNoteMobile:
-      'Con questo rapporto la soglia è {cap} g/h — la linea punteggiata sul grafico.',
+      'Con questo rapporto il limite è {cap} g/h — la linea punteggiata sul grafico.',
     gelPartsStepper: 'Porzioni di gel per ricarica',
     foodStepwise: 'nel tempo',
     fNeedsStop: 'alla sosta',
@@ -2666,20 +2665,20 @@ export const STR: Record<Lang, StringTable> = {
       'Eliminiamo le tue soste e pianifichiamo il percorso da zero, come se non ce ne fossero.',
     autoplanGearTitle: 'Attrezzatura che porti',
     autoplanGearHint:
-      "Togli la spunta a ciò che oggi non porti — solo per questo piano, l'attrezzatura salvata non cambia.",
+      "Togli la spunta a ciò che oggi non porti: vale solo per questo piano e l'attrezzatura salvata non cambia.",
     autoplanGearEditLink: 'Modifica attrezzatura',
     autoplanFoodEditLink: 'Modifica prodotti',
     autoplanFoodTitle: 'Cibo',
     autoplanDialogHint:
-      "Indica quanti ne porti di ciascuno e trascinali nell'ordine in cui li useresti — in alto la prima scelta.",
+      "Indica quanti ne porti di ciascuno e trascinali nell'ordine in cui li useresti: in alto la prima scelta.",
     autoplanDialogCountLabel: 'Quantità',
     autoplanDialogNeedsStop: 'Questo prodotto richiede una sosta',
     autoplanDialogCancel: 'Annulla',
     autoplanShortRideNote:
-      "Questa uscita dura meno di un'ora — sforzi così brevi di solito non richiedono carboidrati, quindi abbiamo pianificato solo acqua.",
+      "Questa uscita dura meno di un'ora. Sforzi così brevi di solito non richiedono carboidrati, quindi abbiamo pianificato solo acqua.",
     autoplanNeedsDuration: 'Imposta prima distanza e velocità (oppure un tempo).',
     autoplanAppliedNote:
-      'Questo è un suggerimento di partenza — adattalo alla tua esperienza e alle tue preferenze.',
+      'Questo è un suggerimento di partenza: adattalo alla tua esperienza e alle tue preferenze.',
     autoplanAppliedDismiss: 'OK',
     autoplanThinkingTitle: 'Sto cercando un piano migliore…',
     autoplanThinkingCancel: 'Smetti di cercare',
@@ -2767,11 +2766,11 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Quanto va in ciascuna borraccia',
     combineCrossTypeConfirmTitle: "Combinare izo e gel in un'unica porzione?",
     combineCrossTypeConfirmBody:
-      "Questa porzione combinata eredita dalle impostazioni dell'izo il rapporto malto:fruttosio, il sale e l'acido citrico (quantità e fonte). I valori propri del gel restano salvati ma non si applicano finché sono combinati — modificali invece nelle impostazioni dell'izo. La concentrazione del gel (g/100 ml) resta comunque impostata separatamente.",
+      "Questa porzione combinata eredita dalle impostazioni dell'izo il rapporto malto:fruttosio, il sale e l'acido citrico (quantità e fonte). I valori propri del gel restano salvati ma non si applicano a questa porzione — modificali invece nelle impostazioni dell'izo. La concentrazione del gel (g/100 ml) resta comunque impostata separatamente.",
     combineCrossTypeConfirmCancel: 'Annulla',
     combineCrossTypeConfirmConfirm: 'Combina',
     gelLockedNote:
-      "Hai una porzione combinata — rapporto, sale e acido citrico del gel sono ereditati dall'izo, modificali lì.",
+      "Hai una porzione combinata: rapporto, sale e acido citrico del gel sono ereditati dall'izo. Modificali lì.",
     unlockGelButton: 'Sblocca',
     bidonComposition: 'RICETTE PER BORRACCIA',
     perFillGrams: 'grammi per ricarica ›',
@@ -2793,11 +2792,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Annulla',
     importPlanConfirmConfirm: 'Importa',
     importPlanError:
-      "Impossibile leggere il file — controlla che sia un'esportazione valida di un piano Carb Fueling.",
+      "Impossibile leggere il file. Controlla che sia un'esportazione valida di un piano Carb Fueling.",
     importPlanSuccess: 'Piano importato.',
     sharedPlanConfirmTitle: 'È stato aperto un piano condiviso',
     sharedPlanConfirmBody:
-      'Caricarlo? Il tuo piano attuale — percorso, attrezzatura, miscela, prodotti e soste — verrà sostituito. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
+      'Caricarlo? Il tuo piano attuale verrà sostituito: percorso, attrezzatura, miscela, prodotti e soste. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
     sharedPlanConfirmCancel: 'Annulla',
     sharedPlanConfirmConfirm: 'Carica',
     sharePlanButton: 'Condividi',
@@ -2808,22 +2807,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Copia immagine',
     shareDownloadPng: 'Scarica PNG',
     shareCopied: 'Copiato negli appunti.',
-    shareCopyError: 'Copia non riuscita — seleziona il testo e copialo a mano.',
-    shareCopyImageError: 'Impossibile copiare l’immagine — usa «Scarica PNG».',
+    shareCopyError: 'Copia non riuscita. Seleziona il testo e copialo a mano.',
+    shareCopyImageError: 'Impossibile copiare l’immagine. Usa «Scarica PNG».',
     shareDownloadError: 'Impossibile salvare il file. Riprova.',
-    shareQrTooLarge: 'Questo piano è troppo grande per un codice QR — condividi il link.',
+    shareQrTooLarge: 'Questo piano è troppo grande per un codice QR. Condividi il link.',
     shareFileBadge: 'distintivo',
     shareFileQr: 'qr',
     shareFileChart: 'grafico',
     shareFormatLink: 'Solo link',
-    shareFormatLinkHint: 'Incollalo ovunque — apre lo stesso piano.',
+    shareFormatLinkHint: 'Incollalo ovunque: apre il tuo piano.',
     shareFormatText: 'Link con descrizione',
     shareFormatTextHint:
-      'Una frase di riepilogo più il link — per post e descrizioni senza anteprima del link.',
+      'Una frase di riepilogo più il link, per post e descrizioni senza anteprima del link.',
     shareFormatBadge: 'Badge',
     shareFormatBadgeHint: 'I numeri chiave accanto alle curve di carboidrati e liquidi.',
     shareFormatQr: 'Solo QR',
-    shareFormatQrHint: 'Scansionalo sul telefono — il piano si apre subito.',
+    shareFormatQrHint: 'Scansionalo col telefono e conferma il caricamento.',
     shareFormatChart: 'Grafico con didascalia',
     shareFormatChartHint: 'La curva di offerta e fabbisogno con una riga di didascalia.',
     shareBlurbTemplate: 'Carb fueling: {dist}km in {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -2851,14 +2850,14 @@ export const STR: Record<Lang, StringTable> = {
     printCutHint: 'Ritaglia e attacca al tubo orizzontale',
     clearPlanConfirmTitle: 'Ricominciare?',
     clearPlanConfirmBody:
-      'Questo rimuove ricariche, cibo e tappe dal percorso. Percorso, attrezzatura e miscela restano invariati. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
+      'Questo rimuove ricariche, cibo e soste dal percorso. Percorso, attrezzatura e miscela restano invariati. Puoi annullarlo con ↶ finché non ricarichi la pagina.',
     clearPlanConfirmCancel: 'Annulla',
     clearPlanConfirmConfirm: 'Ricomincia',
     recoveryLabel: 'Recupero',
     recoveryHint:
       'La quantità di carboidrati da mangiare dopo il giro per ricostituire il glicogeno muscolare.',
     carbRateHint:
-      "Il colore della barra segue il tuo ritmo di apporto reale (g/h) rispetto a quanto serve davvero per questo percorso — non la percentuale sopra. Diventa verde quando fornisci quanto richiesto dal percorso; se il fabbisogno supera circa 40 g/h, basta arrivare a 40 g/h (30 g/h a bassa intensità), perché oltre quella soglia altri carboidrati aiutano molto poco. Sotto 1h di bici o corsa la barra è grigia, perché su un tempo così breve i carboidrati contano comunque poco. Bordeaux significa che il ritmo pianificato supera quanto il tuo intestino può davvero assorbire — l'eccesso resta nello stomaco e richiama acqua, da cui nausea o gonfiore per aver esagerato.",
+      "Il colore della barra segue il tuo ritmo di apporto reale (g/h) rispetto a quanto serve per questo percorso, non la percentuale sopra. Diventa verde quando fornisci quanto richiesto dal percorso; se il fabbisogno supera circa 40 g/h, basta arrivare a 40 g/h (30 g/h a bassa intensità), perché oltre quella soglia altri carboidrati aiutano molto poco. Bordeaux significa che il ritmo pianificato supera il limite di assorbimento: l'eccesso resta nello stomaco e richiama acqua, da cui nausea o gonfiore per aver esagerato. Se il limite non è superato, sotto 1h di bici o corsa la barra è grigia, perché su un tempo così breve i carboidrati contano comunque poco.",
     waterBalanceHint:
       "Un meno è un deficit rispetto alla perdita di sudore, un più significa bere oltre quella perdita. Il deficit tollerabile si riduce con l'aumentare della temperatura; un surplus comporta il rischio di iponatriemia.",
     waterBalanceHintLink: 'Come si legge →',
@@ -2886,7 +2885,7 @@ export const STR: Record<Lang, StringTable> = {
     preMealMinutes: 'Tiempo entre la comida y la salida',
     intensity: 'Intensidad',
     intensityHint:
-      'Baja = puedes charlar cómodamente con frases completas. Media = hablas, pero con frases cortas. Alta = apenas puedes hablar, te concentras en respirar. De esto depende cuántos carbohidratos por hora planifica la app — y en Alta, además reduce cuánto puede absorber realmente tu intestino.',
+      'Baja = puedes charlar cómodamente con frases completas. Media = hablas, pero con frases cortas. Alta = apenas puedes hablar, te concentras en respirar. De esto depende cuántos carbohidratos por hora planifica la app, y Alta reduce además el límite de absorción.',
     intensityInfoBtnLabel: 'Explicar la intensidad',
     low: 'Baja',
     medium: 'Media',
@@ -2907,7 +2906,7 @@ export const STR: Record<Lang, StringTable> = {
     gutHint:
       'Este es tu estómago: la franja superior muestra lo que hay en él y a qué ritmo se digiere, hasta su límite de capacidad.',
     curveHint:
-      'La línea continua gruesa es el ritmo al que realmente absorbes carbohidratos — las zonas color óxido son las horas en que absorbes menos de lo que necesitas.',
+      'La línea continua gruesa es el ritmo al que absorbes carbohidratos. Las zonas color óxido son las horas en que absorbes menos de lo que necesitas.',
     absorbed: 'Absorbido',
     gutLane: 'En el estómago',
     need: 'Necesidad',
@@ -2927,14 +2926,14 @@ export const STR: Record<Lang, StringTable> = {
     legCap: 'Límite de absorción',
     capNote: 'Límite de absorción: ',
     capNote2:
-      ' — es lo máximo que tu intestino puede absorber por hora, comas lo que comas; lo que lo supera no desaparece, simplemente espera en el estómago. Sube cuando combinas glucosa y fructosa, porque se absorben por vías distintas (glucosa ~60 g/h, la fructosa suma ~30 g/h más) — por eso se calcula a partir de tu proporción maltodextrina:fructosa (revisiones de Jeukendrup, 2010–2014).',
+      ' — es lo máximo que tu intestino puede absorber por hora, por mucho que comas; lo que lo supera no desaparece, sino que espera en el estómago. El límite sube cuando combinas glucosa y fructosa, porque se absorben por vías distintas (glucosa ~60 g/h, la fructosa suma ~30 g/h más). Por eso se calcula a partir de tu proporción maltodextrina:fructosa (revisiones de Jeukendrup, 2010–2014).',
     capNoteFluid:
       'Límite de absorción: ~900 ml/h — aproximadamente la velocidad a la que el estómago pasa líquido al intestino durante el esfuerzo (línea discontinua); la cifra real varía unos cientos de ml arriba o abajo según la intensidad y el entrenamiento intestinal. Por encima de ese ritmo la línea pasa de amarillo a naranja y a rojo — una señal de riesgo de molestias, no un corte estricto. Tu total de hidratación solo cuenta lo que el estómago tuvo tiempo de vaciar antes de terminar.',
     tAbsorbed: 'Absorbido',
     tCap: 'Límite de absorción',
     tGutPeak: 'Pico en el estómago',
     timelineHint:
-      'Vista de solo lectura — la posición, el tramo y el contenido de cada recarga se ajustan en el gráfico de arriba.',
+      'Vista previa: la posición, el tramo y el contenido de cada recarga se ajustan en el gráfico de arriba.',
     dragHint:
       'Las barras nunca se solapan — una barra arrastrada se acorta para caber en un hueco estrecho. Las marcas de porciones de gel se arrastran por separado.',
     addFuel: 'Añadir comida:',
@@ -2949,10 +2948,10 @@ export const STR: Record<Lang, StringTable> = {
     planned: 'Planificado',
     needSum: 'Necesidad',
     recipes: 'Recetas de bidones',
-    recipesHint: 'Gramos que debes pesar para cada llenado — por bidón, flask o bote.',
+    recipesHint: 'Gramos que debes pesar para cada llenado (por bidón, flask o bote).',
     ratio: 'Maltodextrina : Fructosa',
     mixRatioHint:
-      'La maltodextrina y la fructosa se absorben por dos vías intestinales distintas — combinarlas permite a tu cuerpo asimilar más carbohidratos por hora que solo con maltodextrina. La proporción por defecto es 2:1, pero el azúcar común (de forma natural, aproximadamente 1:1 glucosa y fructosa) o la miel (aproximadamente 0,8:1) dan un efecto parecido — son equivalentes naturales y ya listos de la misma mezcla. Un intestino bien entrenado también puede funcionar bien con una mezcla 1,2:1.',
+      'La maltodextrina y la fructosa se absorben por dos vías intestinales distintas. Combinarlas permite a tu cuerpo asimilar más carbohidratos por hora que solo con maltodextrina. El ajuste predefinido «Izo» tiene una proporción 2:1, pero el azúcar común (de forma natural, aproximadamente 1:1 glucosa y fructosa) o la miel (aproximadamente 0,8:1) dan un efecto parecido — son equivalentes naturales ya hechos de la misma mezcla. Un intestino bien entrenado también puede funcionar bien con una mezcla 1,2:1.',
     mixSugarBlendHeader: 'Mezcla de azúcares — proporción maltodextrina:fructosa',
     mixSugarAmountIzo: 'Cuánto azúcar (en total) debe llevar la bebida',
     mixSugarAmountGel: 'Cuánto azúcar (en total) debe llevar el gel',
@@ -2965,7 +2964,7 @@ export const STR: Record<Lang, StringTable> = {
     citricSourceLabel: 'Ácido',
     mixFlavorHeader: 'Aditivo de sabor para reducir el dulzor',
     mixCitricHint:
-      'El cítrico es solo cuestión de sabor — no afecta a la velocidad de absorción de los carbohidratos.',
+      'El cítrico es solo cuestión de sabor: no afecta a la velocidad de absorción de los carbohidratos.',
     citricSourceCitric: 'Ácido cítrico',
     citricSourceLemon: 'Limón',
     citricSourceLime: 'Lima',
@@ -3059,10 +3058,10 @@ export const STR: Record<Lang, StringTable> = {
     fNeedsStop: 'en una parada',
     fContHeader: 'liberación',
     foodSectionHint:
-      'Tu lista de productos — estos botones aparecen bajo el gráfico. Indica los carbohidratos por ración (no el peso de la barrita) y el líquido, si lo tiene.',
+      'Los productos de tu lista aparecen como botones bajo el gráfico. Indica los carbohidratos por ración (no el peso de la barrita) y el líquido, si lo tiene.',
     foodContHint:
-      'Al activar «gradual», el producto se reparte en el gráfico poco a poco a lo largo de unos kilómetros — un plátano te lo comes de una vez, pero las gominolas las vas picoteando por el camino.',
-    mixHintPre: 'Aquí defines la composición de tu bebida y de tu gel — ',
+      'Al activar «gradual», el producto se reparte en el gráfico poco a poco a lo largo de unos kilómetros: un plátano te lo comes de una vez, pero las gominolas las vas picoteando por el camino.',
+    mixHintPre: 'Aquí defines la composición de tu bebida y de tu gel: ',
     mixHintLink1: 'proporción de azúcares',
     mixHintMid1: ' (también sirven ',
     mixHintLink2: 'azúcar o miel',
@@ -3091,9 +3090,9 @@ export const STR: Record<Lang, StringTable> = {
       },
     ],
     ftAboutBody:
-      'Carb Fueling calcula cuántos carbohidratos y cuánto líquido llevar en una salida — a partir de la distancia, el ritmo, el peso, la intensidad y la temperatura — y luego los reparte en el tiempo entre bidones, flasks y comida. Tu plan, tu equipo y tu lista de productos se quedan en este navegador.',
+      'Carb Fueling calcula cuántos carbohidratos y cuánto líquido llevar en una salida (a partir de la distancia, el ritmo y la intensidad, y para el líquido también del peso y la temperatura), y luego los reparte en el tiempo entre bidones, flasks y comida. Tu plan, tu equipo y tu lista de productos se guardan en este navegador.',
     ftPrivacy:
-      'Sin cuenta, sin servidor, sin cookies. Recuento anónimo de visitas sin cookies (GoatCounter) — sin seguimiento entre sitios.',
+      'Sin cuenta, sin servidor, sin cookies. Recuento anónimo de visitas (GoatCounter) — sin seguimiento entre sitios.',
     ftLegal: 'Aviso legal',
     ftLegalBody:
       'Esto es una ayuda educativa para planificar — no es consejo médico, dietético ni de entrenamiento, y no sustituye a un profesional. Todas las cifras son estimaciones basadas en modelos promedio; tu necesidad real, tu tolerancia intestinal, tu estado de hidratación y tu respuesta al esfuerzo pueden diferir notablemente. Usas la app bajo tu propia responsabilidad y por tu cuenta y riesgo. El autor no acepta ninguna responsabilidad por consecuencias para la salud, lesiones, daños, pérdidas o decisiones tomadas a partir de estos resultados — y, en concreto, no asume ninguna responsabilidad por tu salud ni por tu vida. Si tienes una enfermedad (como diabetes o enfermedades renales, cardíacas o gastrointestinales), tomas medicación, estás embarazada o te preparas para una prueba larga o muy dura, consulta tu plan de alimentación con un médico o un dietista deportivo. No ignores nunca los síntomas: si sientes mareo, náuseas, desorientación, calambres o sospechas una hiponatremia, para y busca ayuda. La app se ofrece «tal cual», sin garantía de ningún tipo.',
@@ -3108,19 +3107,19 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · código abierto',
     tourRouteTitle: 'Ruta y resultado',
     tourRouteBody:
-      'Esta es una salida de ejemplo de 90 km. Define la distancia y el ritmo o carga un GPX, y las condiciones. Las tarjetas muestran si cubres carbohidratos y líquidos.',
+      'Esta es una salida de ejemplo de 90 km. Define la distancia o carga un GPX, y luego ritmo y condiciones. Las tarjetas muestran si cubres carbohidratos y líquidos.',
     tourRouteBodyMobile:
       'Esta es una salida de ejemplo de 90 km. Toca aquí para definir la distancia y el ritmo, cargar un GPX o cambiar las condiciones.',
     tourChartTitle: 'El gráfico: aporte frente a necesidad',
     tourChartBody:
-      'Línea continua: carbohidratos que absorbes por hora. Discontinua: lo que necesitas. Mantén la continua cerca de la discontinua y bajo el límite punteado. Pulsa «?» para más.',
+      'Línea continua: carbohidratos absorbidos por hora. Discontinua: necesidad. Mantén la continua cerca de la discontinua y bajo el límite de absorción punteado. Más en «?».',
     tourChartBodyMobile:
-      'Línea continua: carbohidratos que absorbes por hora. Discontinua: lo que necesitas. Quédate bajo el límite punteado. Desliza el dedo para leer los valores.',
+      'Línea continua: carbohidratos absorbidos por hora. Discontinua: necesidad. Quédate bajo el límite de absorción punteado. Desliza el dedo para leer valores.',
     tourFillTitle: 'Un bidón en la ruta',
     tourFillBody:
       'Arrastra la barra para mover este bidón por la ruta; arrastra un borde para cambiar cuánto dura. Pasa el ratón por encima para cambiar su contenido.',
     tourFillBodyMobile:
-      'Toca un bidón para abrirlo. «Desde» y «hasta» lo mueven por la ruta; los botones de al lado cambian su contenido.',
+      'Toca un bidón para abrirlo. «Desde» y «hasta» lo sitúan en la ruta; los botones de al lado cambian su contenido.',
     tourAutoplanTitle: 'Deja que la app lo planifique',
     tourAutoplanBody:
       'Pulsa «Sugerir un plan» para crear uno a partir de tu ruta, tu equipo y tus productos. Tómalo como punto de partida y ajústalo en el gráfico.',
@@ -3194,7 +3193,7 @@ export const STR: Record<Lang, StringTable> = {
     narrationFluid:
       'Cuánto líquido bebes por hora (línea) frente a cuánto pierdes con el sudor (discontinua).',
     narrationProfile:
-      'Perfil de la ruta — altitud sobre el nivel del mar. Las subidas aumentan la necesidad.',
+      'Perfil de la ruta: altitud sobre el nivel del mar. Las subidas aumentan la necesidad.',
     scrubHint: 'arrastra para leer',
     legendGpx: 'objetivo',
     chartHelpBtnLabel: 'Explicar el gráfico',
@@ -3202,9 +3201,9 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpFullTour: 'Ver el recorrido completo',
     chartHelpEditTitle: 'Añadir al plan',
     chartHelpAddFillBody:
-      'El «+» al final del carril de un bidón añade una recarga en su primer hueco libre. Los botones de productos bajo el gráfico añaden comida.',
+      'El «+» al final del carril de un bidón añade una recarga en su mayor hueco libre. Los botones de productos bajo el gráfico añaden comida.',
     chartHelpAddFillBodyMobile:
-      '«+ recarga» bajo un bidón añade otro llenado en su primer hueco libre. Los botones de productos, más abajo, añaden comida.',
+      '«Añadir un llenado a …» coloca otro llenado en el mayor hueco libre del bidón. Los botones de productos, más abajo, añaden comida.',
     chartHelpAddStopBody:
       'El «+» junto al gráfico añade una parada, p. ej. una tienda. Arrástrala al kilómetro donde vayas a comprar comida o bebida.',
     chartHelpAddStopBodyMobile:
@@ -3216,17 +3215,17 @@ export const STR: Record<Lang, StringTable> = {
     chartHelpAbsorbedBody:
       'Esto aumenta poco a poco la cantidad de carbohidratos disponibles en tu cuerpo. Al planificar la ruta, intentas mantener esta línea lo más cerca posible de lo que necesitas. El color de la línea cambia según lo que hayas comido.',
     chartHelpNeedBody:
-      'Esto es cuántos carbohidratos te exige la ruta en esa hora — durante el esfuerzo deberías ingerir esa cantidad.',
+      'Cuántos carbohidratos te exige la ruta en esa hora, es decir, cuántos deberías ingerir durante el esfuerzo.',
     chartHelpCapBody:
       'Lo máximo que tu intestino puede absorber por hora, sin importar cuánto comas o bebas.',
     chartHelpGutBody: 'Lo que comes o bebes llega al estómago, donde se digiere poco a poco.',
     chartHelpDeficitLabel: 'Déficit',
     chartHelpDeficitBody:
-      'Aquí absorbes menos de lo que necesitas — riesgo de quedarte sin energía.',
+      'Aquí absorbes menos de lo que necesitas, con riesgo de quedarte sin energía.',
     chartHelpFluidAbsorbedBody: 'Cuánto bebes realmente en esa hora.',
     chartHelpFluidCapBody:
-      'Aproximadamente la velocidad a la que el estómago pasa líquido al intestino. Por encima, la línea pasa de amarillo a naranja y a rojo — riesgo creciente de que se acumule, no un corte estricto.',
-    chartHelpSweatBody: 'Cuánto pierdes con el sudor — tu necesidad de líquido.',
+      'Aproximadamente la velocidad a la que el estómago pasa líquido al intestino. Por encima, la línea pasa de amarillo a naranja y a rojo: indica un riesgo creciente de que se acumule, no un corte estricto.',
+    chartHelpSweatBody: 'Cuánto pierdes con el sudor: tu necesidad de líquido.',
     foodSection2: 'Comida',
     gearHintMobile:
       'Lo que llevas en la bici. El volumen y el contenido permitido deciden cuántos carbohidratos caben en un llenado.',
@@ -3276,11 +3275,11 @@ export const STR: Record<Lang, StringTable> = {
     combinePourLabel: 'Cuánto va en cada bidón',
     combineCrossTypeConfirmTitle: '¿Combinar izo y gel en una sola tanda?',
     combineCrossTypeConfirmBody:
-      'Esta tanda combinada toma la proporción malto:fructosa, la sal y el cítrico (cantidad y origen) de tus ajustes de izo. Los valores propios del gel se quedan guardados, pero no se aplican mientras estén combinados — edítalos en el izo. La concentración del gel (g/100 ml) se sigue ajustando por separado.',
+      'Esta tanda combinada toma la proporción malto:fructosa, la sal y el cítrico (cantidad y origen) de tus ajustes de izo. Los valores propios del gel se quedan guardados, pero no se aplican a esta tanda; edítalos en el izo. La concentración del gel (g/100 ml) se sigue ajustando por separado.',
     combineCrossTypeConfirmCancel: 'Cancelar',
     combineCrossTypeConfirmConfirm: 'Combinar',
     gelLockedNote:
-      'Tienes una tanda combinada — la proporción, la sal y el cítrico del gel se heredan del izo; edítalos allí.',
+      'Tienes una tanda combinada: la proporción, la sal y el cítrico del gel se heredan del izo. Edítalos allí.',
     unlockGelButton: 'Desbloquear',
     bidonComposition: 'RECETAS DE BIDONES',
     perFillGrams: 'gramos por llenado ›',
@@ -3302,11 +3301,11 @@ export const STR: Record<Lang, StringTable> = {
     importPlanConfirmCancel: 'Cancelar',
     importPlanConfirmConfirm: 'Importar',
     importPlanError:
-      'No se ha podido leer ese archivo — comprueba que sea un plan exportado de Carb Fueling válido.',
+      'No se ha podido leer ese archivo. Comprueba que sea un plan exportado de Carb Fueling válido.',
     importPlanSuccess: 'Plan importado.',
     sharedPlanConfirmTitle: 'Se ha abierto un plan compartido',
     sharedPlanConfirmBody:
-      '¿Cargarlo? Tu plan actual — ruta, equipo, mezcla, productos y paradas — se sustituirá. Puedes deshacerlo con ↶ hasta que recargues la página.',
+      '¿Cargarlo? Se sustituirá tu plan actual: ruta, equipo, mezcla, productos y paradas. Puedes deshacerlo con ↶ hasta que recargues la página.',
     sharedPlanConfirmCancel: 'Cancelar',
     sharedPlanConfirmConfirm: 'Cargar',
     sharePlanButton: 'Compartir',
@@ -3317,22 +3316,22 @@ export const STR: Record<Lang, StringTable> = {
     shareCopyImage: 'Copiar imagen',
     shareDownloadPng: 'Descargar PNG',
     shareCopied: 'Copiado al portapapeles.',
-    shareCopyError: 'No se ha podido copiar — selecciona el texto y cópialo a mano.',
-    shareCopyImageError: 'No se ha podido copiar la imagen — usa «Descargar PNG».',
+    shareCopyError: 'No se ha podido copiar. Selecciona el texto y cópialo a mano.',
+    shareCopyImageError: 'No se ha podido copiar la imagen. Usa «Descargar PNG».',
     shareDownloadError: 'No se ha podido guardar el archivo. Inténtalo de nuevo.',
-    shareQrTooLarge: 'Este plan es demasiado grande para un código QR — comparte el enlace.',
+    shareQrTooLarge: 'Este plan es demasiado grande para un código QR. Comparte el enlace.',
     shareFileBadge: 'insignia',
     shareFileQr: 'qr',
     shareFileChart: 'grafico',
     shareFormatLink: 'Solo enlace',
-    shareFormatLinkHint: 'Pégalo donde quieras — abre el mismo plan.',
+    shareFormatLinkHint: 'Pégalo donde quieras: abre tu plan.',
     shareFormatText: 'Enlace con resumen',
     shareFormatTextHint:
-      'Un resumen de una frase más el enlace — para publicaciones y descripciones sin vista previa del enlace.',
+      'Un resumen de una frase más el enlace, para publicaciones y descripciones sin vista previa del enlace.',
     shareFormatBadge: 'Insignia',
     shareFormatBadgeHint: 'Las cifras clave junto a las curvas de carbohidratos e hidratación.',
     shareFormatQr: 'Solo QR',
-    shareFormatQrHint: 'Escanéalo con el móvil — el plan se abre directamente.',
+    shareFormatQrHint: 'Escanéalo con el móvil y confirma la carga del plan.',
     shareFormatChart: 'Gráfico con pie',
     shareFormatChartHint: 'La curva de aporte y necesidad con un pie de una línea.',
     shareBlurbTemplate: 'Carb fueling: {dist}km en {dur}, {gph} g/h, {hyd}, {stops}.',
@@ -3367,7 +3366,7 @@ export const STR: Record<Lang, StringTable> = {
     recoveryHint:
       'La cantidad de carbohidratos que debes comer después de la salida para reponer el glucógeno muscular.',
     carbRateHint:
-      'El color de la barra sigue tu ritmo real de aporte (g/h) frente a lo que necesita realmente esta salida concreta — no el porcentaje que aparece encima. Se pone verde cuando aportas lo que la salida necesita; si esa necesidad supera unos 40 g/h, basta con llegar a 40 g/h (30 g/h a intensidad baja), porque más carbohidratos a partir de ahí apenas ayudan. Con menos de 1 h de pedaleo o carrera la barra se pone gris, porque en un tiempo tan corto los carbohidratos apenas importan. Granate significa que el ritmo planificado supera lo que tu intestino puede absorber de verdad — el exceso se queda en el estómago y atrae agua, que es lo que provoca náuseas o hinchazón por comer de más.',
+      'El color de la barra sigue tu ritmo real de aporte (g/h) frente a lo que necesita esta salida, no el porcentaje que aparece encima. Se pone verde cuando aportas lo que la salida necesita; si esa necesidad supera unos 40 g/h, basta con llegar a 40 g/h (30 g/h a intensidad baja), porque más carbohidratos a partir de ahí apenas ayudan. Granate significa que el ritmo planificado supera el límite de absorción: el exceso se queda en el estómago y atrae agua, lo que provoca náuseas o hinchazón por comer de más. Si no se supera el límite, con menos de 1 h de pedaleo o carrera la barra se pone gris, porque en un tiempo tan corto los carbohidratos apenas cuentan.',
     waterBalanceHint:
       'Un signo menos es un déficit frente a tu pérdida por sudor; un signo más es beber por encima de ella. El déficit tolerable se reduce cuanto más calor hace; un excedente conlleva riesgo de hiponatremia.',
     waterBalanceHintLink: 'Cómo interpretarlo →',
@@ -3390,7 +3389,7 @@ export const STR: Record<Lang, StringTable> = {
     autoplanStopsNoneHint: 'Sin parar: el plan saca el máximo de lo que llevas encima.',
     autoplanStopsKeepAndAdd: 'Añadir más',
     autoplanStopsKeepAndAddHint:
-      'Tus paradas se mantienen, y solo aparecen nuevas donde la salida de verdad las necesita.',
+      'Tus paradas se mantienen, y solo aparecen nuevas donde la ruta de verdad las necesita.',
     autoplanStopsKeepOnly: 'Solo las mías',
     autoplanStopsKeepOnlyHint: 'Sin paradas nuevas: sacamos el máximo de las que tienes.',
     autoplanStopsClear: 'Desde cero',
@@ -3398,20 +3397,20 @@ export const STR: Record<Lang, StringTable> = {
       'Borraremos tus paradas y planificaremos la ruta desde cero, como si no existieran.',
     autoplanGearTitle: 'El equipo que llevas',
     autoplanGearHint:
-      'Desmarca lo que no lleves hoy — solo para este plan, no cambia tu equipo guardado.',
+      'Desmarca lo que no lleves hoy. Solo vale para este plan y no cambia tu equipo guardado.',
     autoplanGearEditLink: 'Editar equipo',
     autoplanFoodEditLink: 'Editar productos',
     autoplanFoodTitle: 'Comida',
     autoplanDialogHint:
-      'Indica cuántas unidades de cada uno llevas y arrástralos para fijar el orden en que los usarás — el de arriba es la primera opción.',
+      'Indica cuántas unidades de cada uno llevas y arrástralos para fijar el orden en que los usarás: el de arriba es la primera opción.',
     autoplanDialogCountLabel: 'Cantidad',
     autoplanDialogNeedsStop: 'Este producto necesita una parada',
     autoplanDialogCancel: 'Cancelar',
     autoplanNeedsDuration: 'Primero indica una distancia y una velocidad (o un tiempo).',
     autoplanShortRideNote:
-      'Esta salida dura menos de una hora — los esfuerzos tan cortos no suelen necesitar carbohidratos, así que solo hemos planificado agua.',
+      'Esta salida dura menos de una hora. Los esfuerzos tan cortos no suelen necesitar carbohidratos, así que solo hemos planificado agua.',
     autoplanAppliedNote:
-      'Esto es una sugerencia de partida — ajústala a tu propia experiencia y preferencias.',
+      'Esto es una sugerencia de partida: ajústala a tu propia experiencia y preferencias.',
     autoplanAppliedDismiss: 'Vale',
     autoplanThinkingTitle: 'Buscando un plan mejor…',
     autoplanThinkingCancel: 'Dejar de buscar',

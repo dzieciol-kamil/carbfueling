@@ -16,11 +16,11 @@ export const ARTICLES: FaqArticleMeta[] = [
     datePublished: '2026-08-08',
     en: {
       title: "Why can't you absorb more than ~90g of carbs per hour?",
-      description: 'How mixing glucose and fructose raises your gut absorption ceiling.',
+      description: 'How mixing glucose and fructose raises your gut absorption limit.',
     },
     pl: {
       title: 'Dlaczego nie wchłoniesz więcej niż ok. 90 g węglowodanów na godzinę?',
-      description: 'Jak mieszanka glukozy i fruktozy podnosi sufit wchłaniania jelitowego.',
+      description: 'Jak mieszanka glukozy i fruktozy podnosi limit wchłaniania jelitowego.',
     },
     de: {
       title: 'Warum kannst du nicht mehr als ca. 90 g Kohlenhydrate pro Stunde aufnehmen?',
@@ -29,22 +29,22 @@ export const ARTICLES: FaqArticleMeta[] = [
     it: {
       title: "Perché non puoi assorbire più di ~90 g di carboidrati all'ora?",
       description:
-        'Come una miscela di glucosio e fruttosio alza la soglia di assorbimento intestinale.',
+        'Come una miscela di glucosio e fruttosio alza il limite di assorbimento intestinale.',
     },
     es: {
       title: '¿Por qué no puedes absorber más de ~90 g de carbohidratos por hora?',
-      description: 'Cómo mezclar glucosa y fructosa eleva el techo de absorción de tu intestino.',
+      description: 'Cómo mezclar glucosa y fructosa eleva el límite de absorción de tu intestino.',
     },
   },
   {
     slug: 'bonk-crisis',
     datePublished: '2026-08-08',
     en: {
-      title: 'What actually happens when you bonk — and how to see it coming',
+      title: 'What actually happens when you bonk, and how to see it coming',
       description: 'The gap between carbs burned and carbs delivered, and how to watch it.',
     },
     pl: {
-      title: 'Co się dzieje, gdy "łapiesz bombę" — i jak to przewidzieć',
+      title: 'Co się dzieje, gdy „łapiesz bombę” — i jak to przewidzieć',
       description: 'Luka między spalanymi a dostarczanymi węglowodanami i jak ją obserwować.',
     },
     de: {
@@ -76,8 +76,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     },
     de: {
       title: 'Flaschen auf einer langen Fahrt nachfüllen: so planst du es',
-      description:
-        'Wie du Verpflegungspunkte setzt, bevor die Lücke zwischen Bedarf und Vorrat zur Krise wird.',
+      description: 'Wo du Verpflegungspunkte setzt, damit dir nie der Treibstoff ausgeht.',
     },
     it: {
       title: 'Pianificare le ricariche delle borracce su un giro lungo',
@@ -94,7 +93,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Maltodextrin + fructose: why a transport blend beats glucose alone',
       description:
-        "Plain maltodextrin is still just glucose to your gut — here's why adding fructose changes what you can actually absorb.",
+        "Plain maltodextrin is still just glucose to your gut: here's why adding fructose changes how much you actually absorb.",
     },
     pl: {
       title: 'Malto + fruktoza: dlaczego mieszanka transportowa działa lepiej niż sama glukoza',
@@ -115,7 +114,7 @@ export const ARTICLES: FaqArticleMeta[] = [
       title:
         'Maltodextrina + fructosa: por qué una mezcla de transportadores supera a la glucosa sola',
       description:
-        'Para tu intestino, la maltodextrina sigue siendo solo glucosa — por qué añadir fructosa cambia lo que realmente puedes absorber.',
+        'Para tu intestino, la maltodextrina sigue siendo solo glucosa — por qué añadir fructosa cambia cuánto absorbes realmente.',
     },
   },
   {
@@ -129,7 +128,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     pl: {
       title: 'Ile węglowodanów na godzinę naprawdę potrzebujesz?',
       description:
-        'Praktyczny przewodnik wg intensywności i czasu trwania — od luźnej jazdy po wielogodzinne wysiłki.',
+        'Praktyczny przewodnik wg intensywności i czasu trwania, od luźnej jazdy po wielogodzinne wysiłki.',
     },
     de: {
       title: 'Wie viele Kohlenhydrate pro Stunde brauchst du wirklich?',
@@ -163,7 +162,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Darmtraining: wie du deine Kohlenhydrattoleranz sicher steigerst',
       description:
-        'Wie du deinen Darm über Wochen an höhere Kohlenhydratmengen gewöhnst, statt es am Renntag zu riskieren.',
+        'Ein schrittweiser Plan, um mehr Kohlenhydrate pro Stunde ohne Blähungen und Krämpfe aufzunehmen.',
     },
     it: {
       title: "Allenare l'intestino: come alzare in sicurezza la tolleranza ai carboidrati",
@@ -189,7 +188,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     },
     de: {
       title: 'Flasche oder Gel? Wann was wählen',
-      description: 'Wann Flasche, Gel und feste Nahrung im Rennen jeweils ihre Stärken ausspielen.',
+      description: 'Flasche, Gel und feste Nahrung als Kohlenhydratquellen unterwegs im Vergleich.',
     },
     it: {
       title: 'Borraccia o gel? Quando e cosa scegliere',
@@ -207,7 +206,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     datePublished: '2026-08-08',
     en: {
       title: 'How much water per hour? Hydration, heat, and sweat rate',
-      description: 'Why fluid needs swing so much between riders — and how to estimate yours.',
+      description: 'Why fluid needs swing so much between riders, and how to estimate yours.',
     },
     pl: {
       title: 'Ile wody na godzinę? Nawodnienie, temperatura i tempo pocenia',
@@ -217,7 +216,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Wie viel Wasser pro Stunde? Flüssigkeit, Hitze und Schweißrate',
       description:
-        'Warum es keine feste ml-Zahl gibt und wie Temperatur deinen echten Flüssigkeitsbedarf bestimmt.',
+        'Warum der Flüssigkeitsbedarf zwischen Radfahrern so stark schwankt und wie du deinen eigenen abschätzt.',
     },
     it: {
       title: "Quanta acqua all'ora? Idratazione, caldo e tasso di sudorazione",
@@ -236,7 +235,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Sodium on the bike: when extra electrolytes actually make a difference',
       description:
-        "Sweat sodium losses vary a lot between riders — here's when supplementing is worth it.",
+        "Sweat sodium losses vary a lot between riders: here's when supplementing is worth it.",
     },
     pl: {
       title: 'Sód na rowerze: kiedy dodatkowa suplementacja elektrolitowa ma sens',
@@ -246,7 +245,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Natrium auf dem Rad: wann zusätzliche Elektrolyte wirklich einen Unterschied machen',
       description:
-        'Wie du erkennst, ob du zu den "Salty Sweaters" gehörst, und wann sich zusätzliches Natrium lohnt.',
+        'Natriumverluste über den Schweiß unterscheiden sich stark von Person zu Person: wann es sich lohnt, sie auszugleichen.',
     },
     it: {
       title: 'Sodio in bici: quando gli elettroliti extra fanno davvero la differenza',
@@ -263,28 +262,28 @@ export const ARTICLES: FaqArticleMeta[] = [
     slug: 'honey-sugar-diy-mix',
     datePublished: '2026-08-08',
     en: {
-      title: 'Honey or table sugar instead of a store-bought mix — does it work as well?',
+      title: 'Honey or table sugar instead of a store-bought mix: does it work as well?',
       description:
         'The science behind DIY carb mixes, and how they compare to commercial isotonic powders.',
     },
     pl: {
-      title: 'Miód albo cukier zamiast gotowego proszku — czy to działa tak samo dobrze?',
+      title: 'Miód albo cukier zamiast gotowego proszku: czy to działa tak samo dobrze?',
       description:
-        'Nauka stojąca za domowymi miksami węglowodanowymi i porównanie z gotowymi proszkami izotonicznymi.',
+        'Na czym naukowo opierają się domowe miksy węglowodanowe i jak wypadają w porównaniu z gotowymi proszkami izotonicznymi.',
     },
     de: {
-      title: 'Honig oder Haushaltszucker statt fertigem Pulver — funktioniert das genauso gut?',
+      title: 'Honig oder Haushaltszucker statt fertigem Pulver: Funktioniert das genauso gut?',
       description:
-        'Warum eine Glukose-Fruktose-Mischung aus Honig oder Zucker fast identisch wirkt wie ein Fertigprodukt.',
+        'Worauf selbstgemachte Kohlenhydratmischungen wissenschaftlich beruhen und wie sie im Vergleich zu fertigen isotonischen Pulvern abschneiden.',
     },
     it: {
       title:
-        'Miele o zucchero da tavola al posto di una miscela pronta — funziona altrettanto bene?',
+        'Miele o zucchero da tavola al posto di una miscela pronta: funziona altrettanto bene?',
       description:
         'La scienza dietro le miscele di carboidrati fatte in casa, a confronto con le polveri isotoniche commerciali.',
     },
     es: {
-      title: 'Miel o azúcar común en lugar de un preparado comercial — ¿funciona igual de bien?',
+      title: 'Miel o azúcar común en lugar de un preparado comercial: ¿funciona igual de bien?',
       description:
         'La ciencia detrás de las mezclas caseras de carbohidratos, comparadas con los polvos isotónicos comerciales.',
     },
@@ -293,19 +292,19 @@ export const ARTICLES: FaqArticleMeta[] = [
     slug: 'heat-carb-plan',
     datePublished: '2026-08-08',
     en: {
-      title: "How heat changes your carb plan (it's not just 'drink more')",
+      title: 'How heat changes your carb plan (it\'s not just "drink more")',
       description:
         'Why hot-weather riding shifts what and how much you should take in, not just how much you drink.',
     },
     pl: {
-      title: "Jak upał zmienia Twój plan węglowodanowy (to nie tylko 'pij więcej')",
+      title: 'Jak upał zmienia Twój plan węglowodanowy (to nie tylko „pij więcej”)',
       description:
         'Dlaczego jazda w upale zmienia to, co i ile powinieneś przyjmować — nie tylko ile pijesz.',
     },
     de: {
-      title: "Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur 'mehr trinken')",
+      title: 'Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur „mehr trinken“)',
       description:
-        'Warum Hitze nicht nur mehr Schweiß bedeutet, sondern auch die Kohlenhydrataufnahme deines Darms bremst.',
+        'Warum das Fahren in der Hitze verändert, was und wie viel du zu dir nehmen solltest, nicht nur, wie viel du trinkst.',
     },
     it: {
       title: 'Come il caldo cambia il tuo piano di carboidrati (non basta «bevi di più»)',
@@ -331,7 +330,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Fueling bei 100 km vs. 300 km: was sich an der Strategie ändert',
       description:
-        'Wie sich Limitierung, Geschmacksermüdung und Logistik zwischen kurzen und Ultra-Distanzen verschieben.',
+        'Warum sich die Strategie ändert, wenn eine Fahrt nicht mehr ein paar Stunden, sondern einen ganzen Tag oder länger dauert.',
     },
     it: {
       title: 'Fueling per 100 km vs. 300+ km: cosa cambia davvero',
@@ -350,17 +349,17 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Does your pace or power affect how much you can absorb?',
       description:
-        "Demand and absorption capacity aren't the same thing — until intensity gets extreme.",
+        "Demand and absorption capacity aren't the same thing, until intensity gets extreme.",
     },
     pl: {
       title: 'Czy tempo lub moc wpływają na to, ile możesz wchłonąć?',
       description:
-        'Zapotrzebowanie i zdolność wchłaniania to nie to samo — dopóki intensywność nie zrobi się ekstremalna.',
+        'Zapotrzebowanie i zdolność wchłaniania to nie to samo, dopóki intensywność nie zrobi się ekstremalna.',
     },
     de: {
       title: 'Beeinflussen Tempo oder Leistung, wie viel du aufnehmen kannst?',
       description:
-        'Warum eine härtere Fahrt zwar deinen Kohlenhydratbedarf erhöht, aber nicht deine Aufnahmeobergrenze.',
+        'Warum eine härtere Fahrt zwar deinen Kohlenhydratbedarf erhöht, deine Aufnahmeobergrenze aber nicht verändert — solange die Intensität nicht extrem wird.',
     },
     it: {
       title: 'Ritmo o potenza influenzano quanto puoi assorbire?',
@@ -370,7 +369,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     es: {
       title: '¿Influyen tu ritmo o tus vatios en cuánto puedes absorber?',
       description:
-        'La demanda y la capacidad de absorción no son lo mismo — hasta que la intensidad se vuelve extrema.',
+        'La demanda y la capacidad de absorción no son lo mismo, hasta que la intensidad se vuelve extrema.',
     },
   },
   {
@@ -391,7 +390,7 @@ export const ARTICLES: FaqArticleMeta[] = [
       title:
         'Selbstgemachte Geschmackszusätze: einfache Wege, um Flasche oder Gel besser schmecken zu lassen',
       description:
-        'Wie Zitrusaromen, Fruchtpulver, Hibiskus und Salz gegen Geschmacksermüdung auf langen Fahrten helfen.',
+        'Aromatropfen, gefriergetrocknete Früchte, Hibiskus und andere einfache Wege gegen eine langweilige Flasche.',
     },
     it: {
       title:
@@ -411,25 +410,24 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'What the chart actually shows: from bottle to bloodstream',
       description:
-        'A line-by-line walkthrough of the simulation — intake, gut, absorption cap, and deficit.',
+        'A line-by-line walkthrough of the chart: intake, stomach, absorption limit, and deficit.',
     },
     pl: {
       title: 'Co właściwie pokazuje wykres: od bidonu do krwiobiegu',
-      description: 'Wykres linia po linii — spożycie, żołądek, sufit wchłaniania i niedobór.',
+      description: 'Wykres linia po linii: spożycie, żołądek, limit wchłaniania i niedobór.',
     },
     de: {
       title: 'Was das Diagramm eigentlich zeigt: von der Flasche in den Blutkreislauf',
-      description:
-        'Wie Carb Fueling Essen, Verdauung, Aufnahmeobergrenze und Defizit über die ganze Strecke sichtbar macht.',
+      description: 'Das Diagramm Linie für Linie: Zufuhr, Magen, Aufnahmeobergrenze und Defizit.',
     },
     it: {
       title: 'Cosa mostra davvero il grafico: dalla borraccia al flusso sanguigno',
       description:
-        'Il grafico spiegato riga per riga — apporto, stomaco, soglia di assorbimento e deficit.',
+        'Il grafico spiegato riga per riga — apporto, stomaco, limite di assorbimento e deficit.',
     },
     es: {
       title: 'Qué muestra realmente el gráfico: del bidón a la sangre',
-      description: 'El gráfico línea a línea — ingesta, estómago, techo de absorción y déficit.',
+      description: 'El gráfico línea a línea — ingesta, estómago, límite de absorción y déficit.',
     },
   },
   {
@@ -438,29 +436,29 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Running vs. cycling: how carb needs and absorption really differ',
       description:
-        "Your gut's absorption ceiling doesn't change between running and cycling — but your practical target should. Here's why.",
+        "Your gut's absorption limit doesn't change between running and cycling, but your practical target should. Here's why.",
     },
     pl: {
       title:
         'Bieganie vs rower: czym naprawdę różni się zapotrzebowanie i wchłanianie węglowodanów',
       description:
-        'Sufit wchłaniania jelita nie zmienia się między bieganiem a rowerem — ale Twój praktyczny cel powinien. Oto dlaczego.',
+        'Limit wchłaniania jelita nie zmienia się między bieganiem a rowerem, ale Twój praktyczny cel powinien. Oto dlaczego.',
     },
     de: {
       title: 'Laufen vs. Rad: wie sich Kohlenhydratbedarf und -aufnahme wirklich unterscheiden',
       description:
-        'Warum dieselbe Aufnahmeobergrenze beim Laufen wegen der mechanischen Belastung trotzdem öfter Probleme macht.',
+        'Die Aufnahmeobergrenze des Darms ändert sich zwischen Laufen und Radfahren nicht, dein praktisches Ziel sollte sich aber ändern. Hier erfährst du, warum.',
     },
     it: {
       title: "Corsa vs bici: come cambiano davvero il fabbisogno e l'assorbimento dei carboidrati",
       description:
-        'La soglia di assorbimento intestinale non cambia tra corsa e bici — ma il tuo obiettivo pratico sì. Ecco perché.',
+        'Il limite di assorbimento intestinale non cambia tra corsa e bici, ma il tuo obiettivo pratico sì. Ecco perché.',
     },
     es: {
       title:
         'Correr frente a pedalear: en qué se diferencian realmente la necesidad y la absorción de carbohidratos',
       description:
-        'El techo de absorción de tu intestino no cambia entre correr y pedalear — pero tu objetivo práctico sí debería. Te explicamos por qué.',
+        'El límite de absorción de tu intestino no cambia entre correr y pedalear, pero tu objetivo práctico sí debería. Te explicamos por qué.',
     },
   },
   {
@@ -469,7 +467,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     en: {
       title: 'Homemade rice cakes: a real-food recipe for when gels get old',
       description:
-        'A simple rice, coconut, and date bar — the carb count per piece, and why real food beats another gel late in a long ride.',
+        'A simple rice, coconut, and date bar: the carb count per piece, and why real food beats another gel late in a long ride.',
     },
     pl: {
       title: 'Domowy rice cake: przepis na paliwo, gdy żele już nie wchodzą',
@@ -479,7 +477,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Rice Cake selbst gemacht: Verpflegung für den Moment, wenn Gele nicht mehr gehen',
       description:
-        'Ein Reisriegel-Rezept mit Nährwerten gegen Geschmacksermüdung auf sehr langen Strecken.',
+        'Ein einfacher Riegel aus Reis, Kokosmilch und Datteln: wie viele Kohlenhydrate eine Portion hat und warum echtes Essen am Ende einer langen Strecke besser ist als noch ein Gel.',
     },
     it: {
       title: 'Rice cake fatti in casa: una ricetta di cibo vero per quando i gel stancano',
