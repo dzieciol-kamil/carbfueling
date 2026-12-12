@@ -8,36 +8,34 @@ export default function Fueling100kmVs300kmEs() {
       <p style={articleTextStyle}>
         Una salida de 100 km y una de 300 km no son «lo mismo, pero tres veces más largo». El factor
         limitante cambia a medida que se suman las horas, y un plan de alimentación que funciona
-        bien en una distancia puede fallar estrepitosamente en la otra. Esto es lo que cambia de
-        verdad.
+        bien en una distancia puede fallar estrepitosamente en la otra.
       </p>
       <p style={articleTextStyle}>
-        En una salida más corta — digamos de 2 a 4 horas, más o menos lo que lleva hacer 100 km a
-        ritmo moderado — el límite principal es el{' '}
+        En una salida más corta (digamos de 2 a 4 horas, más o menos lo que lleva hacer 100 km a
+        ritmo moderado), el principal freno es el{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           límite de absorción
         </a>{' '}
-        de tu intestino. El intestino solo puede asimilar una cierta cantidad de gramos de
-        carbohidratos por hora, comas lo que comas. La buena noticia es que en unas pocas horas la
-        fatiga intestinal todavía no se ha acumulado, así que la mayoría de los ciclistas pueden
-        mantener la ingesta cerca de la parte alta de su rango entrenado durante toda la salida. El
-        principal riesgo que gestionar es sencillo: si te quedas corto de carbohidratos demasiado
-        pronto, tus piernas lo notarán en el tramo final.
+        del intestino. El intestino solo puede asimilar cierta cantidad de carbohidratos por hora,
+        comas lo que comas. Por suerte, en unas pocas horas la fatiga intestinal todavía no se ha
+        acumulado, así que la mayoría de los ciclistas pueden mantener la ingesta cerca de la parte
+        alta de su rango entrenado durante toda la salida. El principal riesgo es quedarte corto de
+        carbohidratos demasiado pronto: las piernas lo notarán en el tramo final.
       </p>
       <p style={articleTextStyle}>
-        Una salida de ultradistancia — 8 horas o más, el tipo de jornada en que puede convertirse
-        una ruta de 300 km — cambia el panorama. La energía total quemada a lo largo del día es
-        enorme, pero tu intensidad media baja de forma natural cuanto más tiempo pasas sobre la
-        bici. Menos intensidad significa que tu cuerpo necesita algo menos de carbohidratos por hora
-        que al principio, lo que alivia un poco el problema puro del límite de absorción. Los
-        grandes retos pasan a ser otros: horas comiendo y bebiendo sin parar cansan el estómago, y
-        el mismo gel o la misma bebida que te sentaban bien en la segunda hora pueden resultar
-        difíciles de tragar en la octava. Es lo que a veces se llama fatiga del sabor. La comida de
-        verdad y las opciones saladas —{' '}
+        Una salida de ultradistancia (8 horas o más, el tipo de jornada en que puede convertirse una
+        ruta de 300 km) cambia el panorama. La energía total quemada a lo largo del día es enorme,
+        pero la intensidad media baja de forma natural cuanto más tiempo pasas sobre la bici. Menos
+        intensidad significa que el cuerpo necesita algo menos de carbohidratos por hora que al
+        principio, lo que alivia un poco el problema del propio límite de absorción. Los grandes
+        retos pasan a ser otros: horas comiendo y bebiendo sin parar cansan el estómago, y el mismo
+        gel o la misma bebida que te sentaban bien en la segunda hora pueden resultar difíciles de
+        tragar en la octava (lo que a veces se llama fatiga del sabor). La comida de verdad y las
+        opciones saladas, como{' '}
         <a href={faqHref('es', 'rice-cake-bars')} style={articleLinkStyle}>
           rice cakes
         </a>
-        , bocadillos, snacks salados — empiezan a importar mucho más, simplemente porque dan un
+        , bocadillos o tentempiés salados, cobran mucha más importancia, simplemente porque dan un
         respiro al paladar.
       </p>
       <p style={articleTextStyle}>
@@ -53,21 +51,21 @@ export default function Fueling100kmVs300kmEs() {
       </p>
       <p style={articleTextStyle}>
         El ritmo y la fatiga también interactúan de una forma que un objetivo fijo por hora pasa por
-        alto. Al ir más lento en las últimas horas de una salida larga, tu necesidad de
-        carbohidratos baja junto con la intensidad — pero, al mismo tiempo, la fatiga puede quitarte
-        el apetito y ralentizar la digestión.
+        alto. Al ir más lento en las últimas horas de una salida larga, la necesidad de
+        carbohidratos baja junto con la intensidad, pero al mismo tiempo la fatiga puede quitarte el
+        apetito y ralentizar la digestión.
       </p>
       <p style={articleTextStyle}>
-        En los esfuerzos realmente largos — pruebas de ultrafondo, jornadas de bikepacking que se
-        alargan hasta la noche — el sueño y la oscuridad añaden otra capa. La disciplina al comer y
-        beber tiende a relajarse cuando estás cansado, y es fácil saltarse una toma prevista cuando
-        vas medio dormido en la bici. Ayuda planificar a conciencia y de antemano la alimentación
-        nocturna, en lugar de confiar en que te acordarás en el momento.
+        En los esfuerzos realmente largos (pruebas de ultrafondo, jornadas de bikepacking que se
+        alargan hasta la noche) se suman además el sueño y la oscuridad. La disciplina al comer y
+        beber tiende a relajarse cuando te vence el cansancio, y es fácil saltarse una toma prevista
+        cuando el sueño te pesa en la bici. Ayuda planificar a conciencia y de antemano la
+        alimentación nocturna, en lugar de confiar en que te acordarás en el momento.
       </p>
       <p style={articleTextStyle}>
-        Carb Fueling puede modelar una salida tanto por duración como por ruta y ritmo, así que la
-        misma herramienta sirve desde un rodaje de 3 horas hasta una ultradistancia de todo el día —
-        solo tienes que describir el esfuerzo y prepararte en consecuencia.
+        Con Carb Fueling puedes planificar una salida por duración o por distancia y ritmo, así que
+        la misma herramienta sirve desde un rodaje de 3 horas hasta una ultradistancia de todo el
+        día — solo tienes que describir el esfuerzo y prepararte en consecuencia.
       </p>
       <p>
         <a href={appHref('es')} style={articleLinkStyle}>
