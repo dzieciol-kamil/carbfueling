@@ -23,19 +23,18 @@ export default function HydrationWaterPerHourPl() {
         godziną jazdy w stałym, umiarkowanym tempie i zaraz po niej, nie pijąc nic w tym czasie (a
         jeśli jednak pijesz, odejmij wypitą ilość od wyniku). Ubytek masy ciała odpowiada mniej
         więcej ilości potu straconej w tę godzinę, bo utrata 1 kg wagi to w przybliżeniu 1 litr
-        płynu. Zrób ten test w ciepły dzień i w chłodny — zobaczysz, jak bardzo ten wynik się
-        zmienia.
+        płynu. Zrób ten test w ciepły dzień i w chłodny, a zobaczysz, jak bardzo zmienia się wynik.
       </p>
       <p style={articleTextStyle}>
         Temperatura i wilgotność podnoszą tempo pocenia niezależnie od siebie i robią to na różne
         sposoby. Wyższa temperatura po prostu zmusza organizm do produkcji większej ilości potu,
         żeby się chłodzić. Wilgotność sprawia, że ten pot mniej pomaga: chłodzenie zależy od
         odparowywania potu ze skóry, a w wilgotnym powietrzu odparowuje ono wolniej. Dlatego upalny
-        i wilgotny dzień bywa cięższy niż upalny, ale suchy dzień przy tej samej temperaturze na
-        termometrze — pocisz się tak samo intensywnie, ale ten pot chłodzi Cię dużo słabiej.
+        i wilgotny dzień bywa cięższy od upalnego i suchego przy tej samej temperaturze na
+        termometrze: pocisz się tak samo intensywnie, ale ten pot chłodzi Cię dużo słabiej.
       </p>
       <p style={articleTextStyle}>
-        To rodzi realny kompromis między nawodnieniem a stężeniem węglowodanów w bidonie. Jeśli
+        Stąd bierze się kompromis między nawodnieniem a stężeniem węglowodanów w bidonie. Jeśli
         mieszasz napój mocno, żeby trafić w wysoki cel węglowodanowy, ten sam bidon może pomieścić
         mniej czystego płynu. W upalny dzień taki skoncentrowany miks może nie dostarczyć
         wystarczającej ilości wody, by nadążyć za stratami potu. Wielu rowerzystów rozwiązuje to,
@@ -50,19 +49,19 @@ export default function HydrationWaterPerHourPl() {
         wchłaniają się wolniej dokładnie wtedy, gdy najbardziej ich potrzebujesz.
       </p>
       <p style={articleTextStyle}>
-        Naturalną jednostką tego deficytu jest procent masy ciała — bo w takiej jednostce podają
-        wyniki wszystkie badania, i bo ten sam litr znaczy zupełnie co innego dla 55-kilogramowej
-        biegaczki niż dla 95-kilogramowego kolarza. Dla kolarza o masie 75 kg litr niedoboru to
-        około 1,3% masy ciała. Mniej więcej do 2% dowody na wiarygodne pogorszenie wyników są słabe,
-        a sam próg 2% jest przedmiotem realnego sporu: część zaślepionych badań nie znajduje przy
-        2–3% żadnego efektu, inne znajdują przy tej samej liczbie wyraźny spadek. Traktuj to jako
-        strefę ostrzegawczą, a nie klif.
+        Naturalną jednostką tego deficytu jest procent masy ciała, bo w takiej jednostce podają
+        wyniki wszystkie badania, a do tego ten sam litr znaczy zupełnie co innego dla
+        55-kilogramowej biegaczki niż dla 95-kilogramowego kolarza. Dla kolarza o masie 75 kg litr
+        niedoboru to około 1,3% masy ciała. Mniej więcej do 2% dowody na wiarygodne pogorszenie
+        wyników są słabe, a o sam próg 2% toczy się rzeczywisty spór: część zaślepionych badań nie
+        znajduje przy 2–3% żadnego efektu, inne znajdują przy tej samej liczbie wyraźny spadek.
+        Traktuj to jako strefę ostrzegawczą, a nie ostrą granicę.
       </p>
       <p style={articleTextStyle}>
-        Ważniejsze od samej liczby są warunki, w jakich ją zbierasz. Sawka, Cheuvront i Kenefick
-        (2015) pokazali, że koszt odwodnienia jest zaniedbywalny, dopóki temperatura skóry nie
-        przekroczy około 27 °C — w ich zestawieniu literatury żadne badanie w chłodzie (2–10 °C) nie
-        wykazało pogorszenia, a powyżej 25 °C wykazało je 8 z 9. Ten sam deficyt 2% kosztuje Cię
+        Ważniejsze od samej liczby są warunki, w jakich zbierasz ten deficyt. Sawka, Cheuvront i
+        Kenefick (2015) pokazali, że koszt odwodnienia jest zaniedbywalny, dopóki temperatura skóry
+        nie przekroczy około 27 °C — w ich zestawieniu literatury żadne badanie w chłodzie (2–10 °C)
+        nie wykazało pogorszenia, a powyżej 25 °C wykazało je 8 z 9. Ten sam deficyt 2% kosztuje Cię
         prawie nic w chłodny dzień i kilka procent wyniku w prawdziwym upale. Dlatego Carb Fueling
         ocenia ten sam niedobór inaczej w zależności od ustawionej temperatury: przy 20 °C i mniej
         pasek zostaje zielony aż do 2,5% masy ciała, a przy 30 °C i więcej już tylko do 1,2%.
@@ -72,17 +71,17 @@ export default function HydrationWaterPerHourPl() {
         <a href={faqHref('pl', 'sodium-electrolytes-cycling')} style={articleLinkStyle}>
           sód we krwi
         </a>{' '}
-        i prowadzi do hiponatremii wysiłkowej — jedynego ostrego zagrożenia w całej tej dziedzinie z
-        udokumentowaną drogą do szpitala, i takiego, które dopada zwykle wolniejszych uczestników
-        długich imprez, pijących na każdym punkcie „na zapas”. Dlatego pasek nawodnienia robi się
-        bordowy również przy nadmiarze: za wypicie więcej, niż tracisz, nie ma nagrody.
+        i prowadzi do hiponatremii wysiłkowej. W całej tej dziedzinie to jedyne ostre zagrożenie z
+        udokumentowaną drogą do szpitala, a dopada ono zwykle wolniejszych uczestników długich
+        imprez, pijących na każdym punkcie „na zapas”. Z tego powodu pasek nawodnienia robi się
+        czerwony również przy wyraźnym nadmiarze: za wypicie więcej, niż tracisz, nie ma nagrody.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling bierze temperaturę ustawioną dla Twojej trasy oraz intensywność jazdy i na tej
-        podstawie szacuje zapotrzebowanie na płyny w ml na godzinę razem z planem węglowodanowym —
+        podstawie szacuje zapotrzebowanie na płyny w ml na godzinę razem z planem węglowodanowym,
         więc nie musisz zgadywać ani robić własnego testu z wagą w trakcie jazdy. Liczba nad paskiem
-        nawodnienia to właśnie ten bilans: minus oznacza niedobór, plus — picie ponad to, co
-        wypocisz.
+        nawodnienia to bilans płynów w % masy ciała: minus oznacza niedobór, plus — picie ponad to,
+        co wypocisz.
       </p>
       <p style={articleSourcesStyle}>
         Źródła:{' '}

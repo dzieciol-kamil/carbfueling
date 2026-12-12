@@ -207,7 +207,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     datePublished: '2026-08-08',
     en: {
       title: 'How much water per hour? Hydration, heat, and sweat rate',
-      description: 'Why fluid needs swing so much between riders — and how to estimate yours.',
+      description: 'Why fluid needs swing so much between riders, and how to estimate yours.',
     },
     pl: {
       title: 'Ile wody na godzinę? Nawodnienie, temperatura i tempo pocenia',
