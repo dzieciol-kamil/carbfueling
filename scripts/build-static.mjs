@@ -21,8 +21,11 @@ const isPreview = BASE !== '';
 // entry points, the calculator is the thing people actually come to use, and the FAQ
 // supports both — which is what the default covers. Built from LANGS inside main() (see
 // buildSitemapPriority) rather than one hardcoded pair of lines per language here.
-function buildSitemapPriority(langs) {
-  return new Map(langs.flatMap((l) => [[`/${l}/`, '1.0'], [`/${l}/planner/`, '0.9']]));
+function buildSitemapPriority(langs, distancePaths) {
+  return new Map([
+    ...langs.flatMap((l) => [[`/${l}/`, '1.0'], [`/${l}/planner/`, '0.9']]),
+    ...distancePaths.map((p) => [p, '0.9']),
+  ]);
 }
 
 // SEO title/description for the landing pages, per language. `description` feeds the meta/og/
@@ -90,6 +93,10 @@ async function main() {
   const { appHref, faqHref, landingHref } = await server.ssrLoadModule('/src/urls.ts');
   const { LANGS } = await server.ssrLoadModule('/src/i18n/strings.ts');
   const { FAQ_INDEX_META } = await server.ssrLoadModule('/src/faq/FaqLayout.tsx');
+  const { DISTANCE_PRESETS } = await server.ssrLoadModule('/src/domain/distancePresets.ts');
+  const distancePaths = DISTANCE_PRESETS.flatMap((p) =>
+    p.langs.map((lang) => `/${lang}/planner/${p.slug}/`),
+  );
   // faqHref()/landingHref() always return a __BASE__-marked string (Task 1) — correct when
   // used *inside* a React component's own JSX (that markup ends up in bodyHtml, which goes
   // through renderPage()'s single prefixInternalUrls pass at write time, same as everything
@@ -242,8 +249,12 @@ async function main() {
     // from the sitemap entirely (on master the calculator *was* the sitemap). Only `urlPath`
     // is read here, so a bare object is all an entry needs.
     await writeSitemap(
-      [...pages, ...LANGS.map((lang) => ({ urlPath: strip(appHref(lang)) }))],
-      buildSitemapPriority(LANGS),
+      [
+        ...pages,
+        ...LANGS.map((lang) => ({ urlPath: strip(appHref(lang)) })),
+        ...distancePaths.map((urlPath) => ({ urlPath })),
+      ],
+      buildSitemapPriority(LANGS, distancePaths),
     );
   }
 

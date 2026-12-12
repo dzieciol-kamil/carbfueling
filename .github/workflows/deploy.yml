@@ -70,7 +70,7 @@ jobs:
           # missed it/ when Italian shipped, leaving /preview/it/planner/ indexable. An
           # empty glob makes sed fail the build rather than ship an unpatched preview.
           sed -i 's#<head>#<head>\n    <meta name="robots" content="noindex, nofollow" />#' \
-            dist/*/planner/index.html
+            dist/*/planner/index.html dist/*/planner/*/index.html
           mkdir -p "$RUNNER_TEMP/site/preview"
           cp -r dist/. "$RUNNER_TEMP/site/preview/"
 

@@ -13,7 +13,9 @@ moved, trust the filesystem over this file and update it.
 - `en/`, `pl/`, `de/`, `es/`, `it/` — prerendered static output (e.g. `en/planner/index.html`) committed by
   `scripts/build-static.mjs`, per ADR 0001 (language-prefixed static routing). Generated, but tracked in git.
 - `public/` — static assets served as-is by Vite.
-- `scripts/` — `dev.sh` (start dev server), `build-static.mjs` (prerender `en/`/`pl/`/`de/`/`es/`/`it/`), `renderPage.mjs`.
+- `scripts/` — `dev.sh` (start dev server), `build-static.mjs` (prerender `en/`/`pl/`/`de/`/`es/`/`it/`), `renderPage.mjs`,
+  `generateDistancePages.mjs` (`npm run gen:distance`: writes the committed `{lang}/planner/<distance>/index.html`
+  entries from `src/domain/distancePresets.ts`; a test fails if they are stale).
 - `.github/` — CI workflows.
 
 ## src/

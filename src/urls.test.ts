@@ -93,3 +93,15 @@ describe('LANDING_HREF_FROM_CALCULATOR', () => {
     expect(resolve('/preview/pl/planner/')).toBe('/preview/pl/');
   });
 });
+
+describe('nextLangPath on distance pages', () => {
+  test('keeps a km page on its slug when the language changes', () => {
+    expect(nextLangPath('/en/planner/100km/', 'pl')).toBe('/pl/planner/100km/');
+  });
+
+  test('sends a mile page to the plain planner, which only English has a page for', () => {
+    expect(nextLangPath('/en/planner/100mi/', 'pl')).toBe('/pl/planner/');
+    expect(nextLangPath('/preview/en/planner/50mi/', 'de')).toBe('/preview/de/planner/');
+    expect(nextLangPath('/pl/planner/100mi/', 'en')).toBe('/en/planner/100mi/');
+  });
+});
