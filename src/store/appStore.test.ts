@@ -11,6 +11,7 @@ import { WEIGHT_MAX_KG, WEIGHT_MIN_KG } from '../domain/fuel';
 import { DEFAULT_AUTOPLAN_OPTIONS } from '../components/autoplan/autoplanOptions';
 import type { AutoplanResult } from '../domain/autoplan/types';
 import { TOUR_DEMO } from '../domain/tourDemo';
+import { presetForPath } from '../domain/distancePresets';
 import { ONBOARDING_VERSION } from '../components/onboarding/onboardingFlow';
 import type { Fill, RouteInput } from '../domain/types';
 
@@ -242,6 +243,54 @@ describe('loadTourDemoData', () => {
     const s = useAppStore.getState();
     expect(s.fills).toHaveLength(TOUR_DEMO.fills.length);
     expect(s.fills.some((f) => f.fid === s.ui.tourDemoFid)).toBe(true);
+  });
+});
+
+describe('loadSamplePlan with a distance preset', () => {
+  const preset = (slug: string) => presetForPath(`/en/planner/${slug}/`)!;
+
+  test("loads the preset and keeps the rider's own plan aside", () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(100);
+    expect(s.ui.samplePreset).toBe('100km');
+    expect(s.preTourDoc?.route.distance).toBe(120);
+  });
+
+  test('another preset replaces the sample but keeps the first saved copy', () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().loadSamplePlan(preset('150km').demo, '150km');
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(150);
+    expect(s.fills).toHaveLength(preset('150km').demo.fills.length);
+    expect(s.preTourDoc?.route.distance).toBe(120);
+  });
+
+  test("the same preset again leaves the rider's edits to the sample alone", () => {
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().setSpeed(30);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    expect(useAppStore.getState().route.speed).toBe(30);
+  });
+
+  test('restoring the plan clears the preset marker', () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().restorePreTourPlan();
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(120);
+    expect(s.ui.samplePreset).toBeNull();
+  });
+
+  test('the tour keeps the preset plan and points at its iso fill', () => {
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().startTour();
+    useAppStore.getState().loadTourDemoData();
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(100);
+    expect(s.fills.find((f) => f.fid === s.ui.tourDemoFid)?.content).toBe('izo');
   });
 });
 
