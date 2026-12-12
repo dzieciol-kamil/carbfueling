@@ -14,9 +14,9 @@ export default function SodiumElectrolytesCyclingEn() {
         Sodium on the bike: when extra electrolytes actually make a difference
       </h1>
       <p style={articleTextStyle}>
-        Sweat is not just water. It also carries sodium, and how much sodium it carries varies a
-        huge amount from one rider to the next. Some people lose around 200mg of sodium per liter of
-        sweat. Others lose over 2000mg per liter — ten times as much, at the same sweat volume. This
+        Sweat carries sodium as well as water, and how much sodium it carries varies a huge amount
+        from one rider to the next. Some people lose around 200mg of sodium per liter of sweat.
+        Others lose over 2000mg per liter, ten times as much at the same sweat volume. This
         difference is mostly fixed by your body, not by fitness or training.
       </p>
       <p style={articleTextStyle}>
@@ -34,30 +34,30 @@ export default function SodiumElectrolytesCyclingEn() {
       <p style={articleTextStyle}>
         It starts to matter more in a few specific situations: long efforts in the heat, riders who
         already know they sweat heavily or saltily, and multi-hour or multi-day events. In these
-        cases, sodium losses add up over time. In extreme cases, it can lead to a serious condition
-        called exercise-associated hyponatremia, where blood sodium drops to a dangerous level
-        because too much plain fluid has diluted it over many hours.
+        situations, sodium losses add up over time, and in extreme cases that can lead to a serious
+        condition called exercise-associated hyponatremia, where blood sodium drops to a dangerous
+        level because too much plain fluid has diluted it over many hours.
       </p>
       <p style={articleTextStyle}>
         If you fall into one of those higher-risk groups, you don't need to guess. Riders who know
         they're heavy or salty sweaters, or who are riding long in hot conditions, can add
-        electrolyte tablets or a little salt to their bottle or gel. Two simple ways to check where
-        you stand: look for salt residue after a ride, or do a{' '}
+        electrolyte tablets or a little salt to their bottle or gel. There are two simple ways to
+        check where you stand: look for salt residue after a ride, or do a{' '}
         <a href={faqHref('en', 'hydration-water-per-hour')} style={articleLinkStyle}>
           sweat-rate weigh-in test
         </a>{' '}
         (weighing yourself before and after a steady-effort hour).
       </p>
       <p style={articleTextStyle}>
-        The takeaway isn't "always add extra sodium." It's "know your own sweat profile and adjust
-        for the conditions." Most casual riders on moderate rides can leave this alone. Riders doing
-        long, hot, or multi-day efforts — especially if they already suspect they're salty sweaters
-        — are the ones who benefit most from paying attention to it.
+        The takeaway: know your own sweat profile and adjust for the conditions, rather than always
+        adding extra sodium. Most casual riders on moderate rides can leave this alone. Riders doing
+        long, hot, or multi-day efforts benefit most from paying attention to it, especially if they
+        already suspect they're salty sweaters.
       </p>
       <p style={articleTextStyle}>
-        If you know your own sweat sodium concentration — from a lab test, or estimated from the
-        salty-sweater signs above — you can translate that into Carb Fueling's Mix panel. The "salt"
-        field there is grams of ordinary table salt (NaCl) per 100ml, not pure sodium — we use salt
+        If you know your own sweat sodium concentration (from a lab test, or estimated from the
+        salty-sweater signs above), you can translate that into Carb Fueling's Mix panel. The "salt"
+        field there is grams of ordinary table salt (NaCl) per 100ml, not pure sodium. We use salt
         because that's what you'd actually add to a bottle; pure sodium is a highly reactive metal
         you can't buy or add to a drink. Roughly, each 0.1g of salt per 100ml of drink delivers
         about 390mg of sodium per liter. So if you're aiming for, say, 700mg of sodium per liter,
