@@ -46,6 +46,8 @@ moved, trust the filesystem over this file and update it.
   - `shareSummary.ts` — the figures the share blurb/badge/chart PNG all quote.
   - `shareQr.ts` — QR module matrix for the share panel's image formats.
   - `tourDemo.ts` — the tour's sample plan (90 km, green on both badges; its test keeps it so).
+  - `distancePresets.ts` — the sample plans behind the `/planner/<distance>/` pages (50/100/150/200 km,
+    50/100 mi), each green on both badges (its test keeps it so), plus `presetForPath` and `distanceTotals`.
   - `types.ts` — shared domain types.
   - `__fixtures__/` — sample route data (e.g. `kielceMarkiEle.ts`) used by domain tests;
     `pacing194.ts` (route/mix/gear/foodLib/selection for the rider's 194km ride, shared by
@@ -74,7 +76,7 @@ moved, trust the filesystem over this file and update it.
     "sample plan / Restore my plan" strip while the tour's sample stands in for the rider's plan),
     `placement.ts` (card placement shared with the onboarding hints).
   - `onboarding/` — first run: `SetMeUpDialog.tsx` (weight, gear, products; opens by itself at
-    first run), `OnboardingHints.tsx` (the three one-off hints that follow it), `onboardingFlow.ts`
+    first run), `DistanceIntroModal.tsx` (the welcome on a distance page, shown before it), `OnboardingHints.tsx` (the three one-off hints that follow it), `onboardingFlow.ts`
     (`ONBOARDING_VERSION`, hint sequencing).
   - `print/` — printable plan sheet (`PrintSheet.tsx`, `PrintIcon.tsx`).
   - `share/` — share panel and the canvas renderer behind its PNG formats
@@ -85,7 +87,8 @@ moved, trust the filesystem over this file and update it.
   - `Header.tsx`, `Footer.tsx`, `SummaryCards.tsx`, `FoodLibraryChips.tsx`, `RoutePanel.tsx`,
     `SharedPlanPrompt.tsx`, `usePlanFileTransfer.ts` — top-level shared components.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
-- `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`).
+- `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`) and
+  `distanceCopy.ts` (headline + totals sentence of a distance page, shared by its modal and its HTML).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
 - `static/` — components shared by the prerendered static pages (`LangMenu.tsx`, `ThemeToggle.tsx`).
 - `styles/`, `assets/` — CSS and static assets bundled into the app.

@@ -141,6 +141,8 @@ interface UiState {
   /** Slug of the distance page whose sample plan is on screen (`/planner/100km/`), or `null` for
    *  the tour's own sample or the rider's plan. Lets a reload keep the rider's edits to the sample. */
   samplePreset: string | null;
+  /** The distance page's welcome modal. Opened by App when the URL is a distance page. */
+  distanceIntro: boolean;
   /** The newest first-run flow (see `ONBOARDING_VERSION`) this rider has been through. */
   onboardingVersion: number;
   /** The first-run hint on screen, or `null` once the sequence is over or was closed. */
@@ -229,6 +231,8 @@ interface AppState {
   restorePreTourPlan: () => void;
   dismissSample: () => void;
 
+  openDistanceIntro: () => void;
+  closeDistanceIntro: () => void;
   openSetup: () => void;
   /** Closes "Set me up" without changing anything — Skip, ×, or after `applySetup`. */
   closeSetup: () => void;
@@ -494,6 +498,7 @@ export const useAppStore = create<AppState>()(
         tourStep: null,
         tourDemoFid: null,
         samplePreset: null,
+        distanceIntro: false,
         onboardingVersion: 0,
         onboardingHint: null,
         setupOpen: false,
@@ -729,6 +734,8 @@ export const useAppStore = create<AppState>()(
       dismissSample: () =>
         set((s) => ({ preTourDoc: null, ui: { ...s.ui, tourDemoFid: null, samplePreset: null } })),
 
+      openDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: true } })),
+      closeDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: false } })),
       openSetup: () => set((s) => ({ ui: { ...s.ui, setupOpen: true, tourStep: null } })),
       closeSetup: () => set((s) => ({ ui: finishSetup(s.ui) })),
       // One write for the whole dialog, so it is one undo step. Vessels and products left out
@@ -1193,7 +1200,7 @@ export const useAppStore = create<AppState>()(
             // long as it has not been finished.
             tourStep: currentState.ui.tourStep,
             tourDemoFid: currentState.ui.tourDemoFid,
-            samplePreset: currentState.ui.samplePreset,
+            distanceIntro: currentState.ui.distanceIntro,
             setupOpen: currentState.ui.setupOpen,
             mixSheet: currentState.ui.mixSheet,
             routeSheet: currentState.ui.routeSheet,

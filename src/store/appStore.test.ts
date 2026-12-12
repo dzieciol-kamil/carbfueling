@@ -1104,6 +1104,35 @@ describe('persisted ui merge — the calculator always opens on the plan', () =>
   });
 });
 
+describe('persisted ui merge — distance pages', () => {
+  test('the intro modal never comes back on its own', () => {
+    const merge = useAppStore.persist.getOptions().merge!;
+    const currentState = useAppStore.getState();
+    const merged = merge(
+      { ui: { ...currentState.ui, distanceIntro: true } },
+      currentState,
+    ) as typeof currentState;
+    expect(merged.ui.distanceIntro).toBe(false);
+  });
+
+  test('which page the sample plan came from survives a reload', () => {
+    const merge = useAppStore.persist.getOptions().merge!;
+    const currentState = useAppStore.getState();
+    const merged = merge(
+      { ui: { ...currentState.ui, samplePreset: '100km' } },
+      currentState,
+    ) as typeof currentState;
+    expect(merged.ui.samplePreset).toBe('100km');
+  });
+
+  test('the intro opens and closes', () => {
+    useAppStore.getState().openDistanceIntro();
+    expect(useAppStore.getState().ui.distanceIntro).toBe(true);
+    useAppStore.getState().closeDistanceIntro();
+    expect(useAppStore.getState().ui.distanceIntro).toBe(false);
+  });
+});
+
 describe('persisted ui merge — no overlay survives a reload', () => {
   // Every field here gates a full-screen overlay, and all of them are persisted (there is no
   // partialize on the persist config). Backgrounding a phone with the Mix sheet open flushes
