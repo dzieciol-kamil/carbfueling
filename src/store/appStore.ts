@@ -138,8 +138,9 @@ interface UiState {
   tab: MobileTab;
   tourStep: number | null;
   tourDemoFid: number | null;
-  /** Slug of the distance page whose sample plan is on screen (`/planner/100km/`), or `null` for
-   *  the tour's own sample or the rider's plan. Lets a reload keep the rider's edits to the sample. */
+  /** Slug of the distance page (`/planner/100km/`) whose sample plan was last loaded, or `null`.
+   *  Stays after "Restore my plan" or "Keep", so a reload of that page does not load the sample
+   *  over the plan the rider chose; only the tour's own sample or another page's clears it. */
   samplePreset: string | null;
   /** The distance page's welcome modal. Opened by App when the URL is a distance page. */
   distanceIntro: boolean;
@@ -670,7 +671,7 @@ export const useAppStore = create<AppState>()(
       // that plan and only points at its iso fill, instead of swapping it for the 90 km one.
       loadSamplePlan: (demo, presetSlug) =>
         set((s) => {
-          if (presetSlug === null && s.ui.samplePreset !== null) {
+          if (presetSlug === null && s.preTourDoc !== null && s.ui.samplePreset !== null) {
             const iso = s.fills.find((f) => f.content === 'izo');
             return { ui: { ...s.ui, tourDemoFid: iso?.fid ?? null } };
           }
@@ -724,15 +725,13 @@ export const useAppStore = create<AppState>()(
           const ui = {
             ...s.ui,
             tourDemoFid: null,
-            samplePreset: null,
             selKey: null,
             hoverKey: null,
             dragKey: null,
           };
           return doc ? { ...doc, preTourDoc: null, ui } : { ui };
         }),
-      dismissSample: () =>
-        set((s) => ({ preTourDoc: null, ui: { ...s.ui, tourDemoFid: null, samplePreset: null } })),
+      dismissSample: () => set((s) => ({ preTourDoc: null, ui: { ...s.ui, tourDemoFid: null } })),
 
       openDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: true } })),
       closeDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: false } })),

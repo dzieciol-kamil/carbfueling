@@ -275,13 +275,31 @@ describe('loadSamplePlan with a distance preset', () => {
     expect(useAppStore.getState().route.speed).toBe(30);
   });
 
-  test('restoring the plan clears the preset marker', () => {
+  test('after "Restore my plan" a reload of the same page leaves the restored plan alone', () => {
     useAppStore.getState().setDistance(120);
     useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
     useAppStore.getState().restorePreTourPlan();
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
     const s = useAppStore.getState();
     expect(s.route.distance).toBe(120);
-    expect(s.ui.samplePreset).toBeNull();
+    expect(s.preTourDoc).toBeNull();
+  });
+
+  test('after "Keep" the edited sample survives a reload too', () => {
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().setSpeed(30);
+    useAppStore.getState().dismissSample();
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    expect(useAppStore.getState().route.speed).toBe(30);
+  });
+
+  test("after restoring, the tour brings its own sample rather than touching the rider's plan", () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().restorePreTourPlan();
+    useAppStore.getState().startTour();
+    useAppStore.getState().loadTourDemoData();
+    expect(useAppStore.getState().route.distance).toBe(TOUR_DEMO.route.distance);
   });
 
   test('the tour keeps the preset plan and points at its iso fill', () => {

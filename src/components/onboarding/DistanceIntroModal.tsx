@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { distanceTotals, presetForPath } from '../../domain/distancePresets';
 import { t } from '../../i18n/strings';
 import { distanceCopy } from '../../landing/distanceCopy';
@@ -15,7 +16,21 @@ export function DistanceIntroModal() {
   const close = useAppStore((s) => s.closeDistanceIntro);
   const startTour = useAppStore((s) => s.startTour);
   const preset = presetForPath(location.pathname);
-  if (!open || !preset) return null;
+  const primary = useRef<HTMLButtonElement>(null);
+  const shown = open && preset !== null;
+
+  // Keyboard users land on the way in, and Escape is the way out.
+  useEffect(() => {
+    if (!shown) return;
+    primary.current?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') close();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [shown, close]);
+
+  if (!shown || !preset) return null;
   const strings = t(lang);
   const { h1, summary } = distanceCopy(lang, preset, distanceTotals(preset));
   const bodyStyle = { margin: 0, fontSize: 13, lineHeight: 1.55, color: 'var(--ink-soft)' };
@@ -73,7 +88,7 @@ export function DistanceIntroModal() {
           >
             {strings.distanceStartTour}
           </button>
-          <button onClick={close} style={tourPrimaryBtn}>
+          <button ref={primary} onClick={close} style={tourPrimaryBtn}>
             {strings.distanceToPlanner}
           </button>
         </div>

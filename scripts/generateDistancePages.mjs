@@ -22,10 +22,16 @@ const escapeHtml = (str) =>
 /** One line of plain text safe inside a JSON string that sits inside a <script> element. */
 const jsonText = (str) => JSON.stringify(str).slice(1, -1).replace(/</g, '\\u003c');
 
+/** Replaces the first match with `replacement`, taken literally (a string) or built from the
+ *  captured groups (a function). Never passed to `replace` as a string: a `$&` or `$1` in the copy
+ *  would otherwise be read as a replacement pattern and mangle the page. */
 function once(html, pattern, replacement, what) {
   if (!pattern.test(html)) throw new Error(`generateDistancePages: template has no ${what}`);
-  return html.replace(pattern, replacement);
+  return html.replace(pattern, typeof replacement === 'function' ? replacement : () => replacement);
 }
+
+/** `(prefix)…(suffix)` with the middle swapped for `text`. */
+const between = (text) => (_, before, after) => before + text + after;
 
 export function renderDistanceHtml(template, { lang, preset, copy, urlFor, ogLocale }) {
   const url = `${SITE}${urlFor(lang)}`;
@@ -43,20 +49,20 @@ export function renderDistanceHtml(template, { lang, preset, copy, urlFor, ogLoc
   let html = template;
   html = once(html, /<title>[^<]*<\/title>/, `<title>${escapeHtml(title)}</title>`, '<title>');
   for (const attr of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
-    html = once(
-      html,
-      new RegExp(`(${attr}\\s+content=")[^"]*(")`),
-      `$1${desc}$2`,
-      attr,
-    );
+    html = once(html, new RegExp(`(${attr}\\s+content=")[^"]*(")`), between(desc), attr);
   }
   for (const attr of ['property="og:title"', 'name="twitter:title"']) {
-    html = once(html, new RegExp(`(${attr} content=")[^"]*(")`), `$1${escapeHtml(title)}$2`, attr);
+    html = once(html, new RegExp(`(${attr} content=")[^"]*(")`), between(escapeHtml(title)), attr);
   }
   html = html.split(`${SITE}/${lang}/planner/`).join(url);
   html = once(html, /( *<link rel="alternate" hreflang="[^"]*" href="[^"]*" \/>\n)+/, `${alternates}\n`, 'hreflang links');
   html = once(html, /( *<meta property="og:locale:alternate" content="[^"]*" \/>\n)+/, locales ? `${locales}\n` : '', 'og:locale');
-  html = once(html, /("description": ")[^"]*(")/, `$1${jsonText(`${copy.h1}. ${copy.summary}`)}$2`, 'JSON-LD description');
+  html = once(
+    html,
+    /("description": ")[^"]*(")/,
+    between(jsonText(`${copy.h1}. ${copy.summary}`)),
+    'JSON-LD description',
+  );
   html = once(
     html,
     /<div id="root"><\/div>/,

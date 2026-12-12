@@ -2,6 +2,7 @@ import { describe, expect, test } from 'vitest';
 import {
   assetHref,
   appHref,
+  calculatorUp,
   FAQ_HREF_FROM_CALCULATOR,
   LANDING_HREF_FROM_CALCULATOR,
   faqHref,
@@ -99,9 +100,26 @@ describe('nextLangPath on distance pages', () => {
     expect(nextLangPath('/en/planner/100km/', 'pl')).toBe('/pl/planner/100km/');
   });
 
-  test('sends a mile page to the plain planner, which only English has a page for', () => {
-    expect(nextLangPath('/en/planner/100mi/', 'pl')).toBe('/pl/planner/');
-    expect(nextLangPath('/preview/en/planner/50mi/', 'de')).toBe('/preview/de/planner/');
-    expect(nextLangPath('/pl/planner/100mi/', 'en')).toBe('/en/planner/100mi/');
+  test('leaves a mile page where it is: only English has one, and /pl/.../100mi/ would 404', () => {
+    expect(nextLangPath('/en/planner/100mi/', 'pl')).toBe('/en/planner/100mi/');
+    expect(nextLangPath('/preview/en/planner/50mi/', 'de')).toBe('/preview/en/planner/50mi/');
+    expect(nextLangPath('/en/planner/100mi', 'pl')).toBe('/en/planner/100mi');
+  });
+});
+
+describe('links from the calculator on a distance page', () => {
+  const resolve = (href: string, from: string) => new URL(href, `https://x${from}`).pathname;
+
+  test('a distance page sits one level deeper, so FAQ and landing links climb one more', () => {
+    const km = '/en/planner/100km/';
+    expect(resolve(calculatorUp(km) + 'faq/', km)).toBe('/en/faq/');
+    expect(resolve(calculatorUp(km), km)).toBe('/en/');
+    const mi = '/preview/en/planner/50mi/';
+    expect(resolve(calculatorUp(mi) + 'faq/', mi)).toBe('/preview/en/faq/');
+  });
+
+  test('the plain planner and no location at all keep the one-level climb', () => {
+    expect(calculatorUp('/en/planner/')).toBe('../');
+    expect(calculatorUp(undefined)).toBe('../');
   });
 });

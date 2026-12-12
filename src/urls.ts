@@ -25,18 +25,29 @@ export function assetHref(path: string): string {
   return `${BASE_MARKER}${path}`;
 }
 
+/** How far up from the page the calculator is showing on to reach `/{lang}/`: one level from
+ *  /{lang}/planner/, two from a distance page (/{lang}/planner/100km/), which sits a folder deeper.
+ *  The module-level constants below read it once, at load. A distance page never changes depth
+ *  after that, because `nextLangPath` leaves a page with no counterpart in the new language alone. */
+export function calculatorUp(pathname: string | undefined): string {
+  return pathname !== undefined && presetForPath(pathname) ? '../../' : '../';
+}
+
 /** Used by the live calculator SPA (Footer, MobileProfile) instead of faqHref().
  *  The calculator always renders from /{lang}/planner/ — two segments below site
  *  root (three under /preview/{lang}/planner/) — so a path relative to the
  *  *current* page needs no base-path knowledge at all: "../faq/" reaches the
  *  sibling FAQ directory whether or not a /preview prefix sits in front of it. */
-export const FAQ_HREF_FROM_CALCULATOR = '../faq/';
+export const FAQ_HREF_FROM_CALCULATOR =
+  calculatorUp(typeof location === 'undefined' ? undefined : location.pathname) + 'faq/';
 
 /** Same reasoning as FAQ_HREF_FROM_CALCULATOR, for the way home. The calculator used
  *  to *be* the site root, so its wordmark never needed to link anywhere; now that it
  *  lives at /{lang}/planner/, "../" reaches its own language's landing page under
  *  any base path. */
-export const LANDING_HREF_FROM_CALCULATOR = '../';
+export const LANDING_HREF_FROM_CALCULATOR = calculatorUp(
+  typeof location === 'undefined' ? undefined : location.pathname,
+);
 
 /** Substitutes the /en//pl/ segment in `pathname` for `lang`. Pure and idempotent:
  *  calling it with the language already present in `pathname` returns `pathname`
@@ -48,11 +59,10 @@ export const LANDING_HREF_FROM_CALCULATOR = '../';
 const LANG_SEGMENT = new RegExp(`/(${LANGS.join('|')})/`);
 
 export function nextLangPath(pathname: string, lang: Lang): string {
-  const target = pathname.replace(LANG_SEGMENT, `/${lang}/`);
-  // A distance page that has no counterpart in `lang` (the mile pages are English only) would
-  // 404 there; the plain planner is the nearest page that exists.
-  const preset = presetForPath(target);
-  return preset && !preset.langs.includes(lang)
-    ? target.slice(0, target.length - `${preset.slug}/`.length)
-    : target;
+  // A distance page that has no counterpart in `lang` (the mile pages are English only) stays
+  // where it is: /pl/planner/100mi/ would 404 on a reload, and moving to /pl/planner/ would also
+  // change how many folders deep the page is, which the calculator's relative links rely on.
+  const preset = presetForPath(pathname);
+  if (preset && !preset.langs.includes(lang)) return pathname;
+  return pathname.replace(LANG_SEGMENT, `/${lang}/`);
 }

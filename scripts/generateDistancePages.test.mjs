@@ -49,6 +49,15 @@ describe('renderDistanceHtml', () => {
     expect(html).toContain('About 4 h &#38; 188 g.');
   });
 
+  test('copy with replacement patterns in it (a dollar sign, say) lands verbatim', async () => {
+    const { renderDistanceHtml } = await import('./generateDistancePages.mjs');
+    const copy = { h1: 'Plan $& for 100 km', summary: 'Pay $1 or $` or $$ here.' };
+    const html = renderDistanceHtml(template, { ...args(['en']), copy });
+    expect(html).toContain('<title>Plan $&#38; for 100 km — Carb Fueling</title>');
+    expect(html).toContain('content="Pay $1 or $` or $$ here."');
+    expect(html).toContain('<p>Pay $1 or $` or $$ here.</p>');
+  });
+
   test('an English-only page lists no other locale and no other hreflang', async () => {
     const { renderDistanceHtml } = await import('./generateDistancePages.mjs');
     const html = renderDistanceHtml(template, args(['en']));
