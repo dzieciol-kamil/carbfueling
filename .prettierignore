@@ -4,3 +4,5 @@ dist-ssr
 docs
 IDEAS.md
 public/count.js
+# Vendored verbatim from blader/humanizer; its sha256 is pinned in src/content/skill.test.ts.
+.claude/skills/humanizer/core.md
