@@ -39,8 +39,8 @@ describe('humanizer overlays', () => {
     .map(([path, doc]) => [/references\/([a-z]+)\.md$/.exec(path)![1], doc] as const)
     .filter(([name]) => CONTENT_LANGS.includes(name as ContentLang));
 
-  it('include the PL overlay (the source language)', () => {
-    expect(langOverlays.map(([lang]) => lang)).toContain('pl');
+  it('include an overlay for every content language', () => {
+    expect(langOverlays.map(([lang]) => lang).sort()).toEqual([...CONTENT_LANGS].sort());
   });
 
   it.each(langOverlays)(
