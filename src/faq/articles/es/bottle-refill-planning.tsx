@@ -28,10 +28,12 @@ export default function BottleRefillPlanningEs() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Puedes colocar una «parada en tienda» en cada punto de recarga de tu ruta. Carb Fueling te
-        permite entonces repartir toda tu reserva de carbohidratos entre los tramos que hay entre
-        paradas, así que sabes exactamente cuánto polvo (tu mezcla de carbohidratos), cuánta agua y
-        qué productos (geles, plátanos) llevar — o comprar — por el camino.
+        Puedes colocar una «parada en tienda» en cada punto de recarga de tu ruta. Después puedes
+        situar a mano las recargas de los bidones en esas paradas o usar el botón «Sugerir un plan»,
+        que puede planificarlas ahí. Para cada llenado, Carb Fueling muestra, también en la versión
+        impresa, cuántos gramos de polvo (tu mezcla de carbohidratos) pesar y cuánta agua añadir, y
+        puedes marcar los productos (geles, plátanos) que comprarás por el camino como «en una
+        parada».
       </p>
       <p style={articleTextStyle}>
         Pon las paradas antes de que el hueco sea demasiado grande, no después: recargar con un

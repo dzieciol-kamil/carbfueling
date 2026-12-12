@@ -32,9 +32,9 @@ export default function BonkCrisisEn() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        The warning sign is visible before it happens: a widening gap between "carbs burned" and
-        "carbs delivered" on a timeline. Carb Fueling plots both as you build a route, so you can
-        see the gap opening and react — earlier feeds, a more concentrated carb mix, or a slightly
+        The warning sign is visible before it happens: a widening gap between the "Requirement" and
+        "Absorbed" lines on a timeline. Carb Fueling plots both as you build a route, so you can see
+        the gap opening and react — earlier feeds, a more concentrated carb mix, or a slightly
         easier pace — before it turns into a crisis.
       </p>
       <p>

@@ -29,7 +29,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     it: {
       title: "Perché non puoi assorbire più di ~90 g di carboidrati all'ora?",
       description:
-        'Come una miscela di glucosio e fruttosio alza la soglia di assorbimento intestinale.',
+        'Come una miscela di glucosio e fruttosio alza il limite di assorbimento intestinale.',
     },
     es: {
       title: '¿Por qué no puedes absorber más de ~90 g de carbohidratos por hora?',
@@ -425,7 +425,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     it: {
       title: 'Cosa mostra davvero il grafico: dalla borraccia al flusso sanguigno',
       description:
-        'Il grafico spiegato riga per riga — apporto, stomaco, soglia di assorbimento e deficit.',
+        'Il grafico spiegato riga per riga — apporto, stomaco, limite di assorbimento e deficit.',
     },
     es: {
       title: 'Qué muestra realmente el gráfico: del bidón a la sangre',
@@ -454,7 +454,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     it: {
       title: "Corsa vs bici: come cambiano davvero il fabbisogno e l'assorbimento dei carboidrati",
       description:
-        'La soglia di assorbimento intestinale non cambia tra corsa e bici — ma il tuo obiettivo pratico sì. Ecco perché.',
+        'Il limite di assorbimento intestinale non cambia tra corsa e bici — ma il tuo obiettivo pratico sì. Ecco perché.',
     },
     es: {
       title:

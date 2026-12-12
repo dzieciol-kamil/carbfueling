@@ -20,8 +20,8 @@ export default function BonkCrisisIt() {
       </p>
       <p style={articleTextStyle}>
         I tuoi muscoli bruciano carboidrati a un ritmo dettato dallo sforzo: ritmo più duro, consumo
-        più veloce. Il tuo intestino può fornire carboidrati solo al proprio ritmo, limitato dalla
-        soglia di assorbimento (vedi{' '}
+        più veloce. Il tuo intestino può fornire carboidrati solo al proprio ritmo, vincolato dal
+        limite di assorbimento (vedi{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           perché non puoi assorbire più di ~90 g/h
         </a>
@@ -36,11 +36,10 @@ export default function BonkCrisisIt() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Il segnale d'allarme è visibile prima che accada: un divario crescente tra «carboidrati
-        bruciati» e «carboidrati forniti» su una linea temporale. Carb Fueling traccia entrambi
-        mentre costruisci un percorso, così puoi vedere il divario aprirsi e reagire — apporti
-        anticipati, un mix più concentrato o un ritmo leggermente più facile — prima che diventi una
-        crisi.
+        Il segnale d'allarme è visibile prima che accada: un divario crescente tra le linee
+        «Fabbisogno» e «Assorbito» su una linea temporale. Carb Fueling traccia entrambe mentre
+        costruisci un percorso, così puoi vedere il divario aprirsi e reagire — apporti anticipati,
+        un mix più concentrato o un ritmo leggermente più facile — prima che diventi una crisi.
       </p>
       <p>
         <a href={appHref('it')} style={articleLinkStyle}>

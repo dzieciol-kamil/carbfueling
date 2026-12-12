@@ -28,10 +28,11 @@ export default function BottleRefillPlanningEn() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        You can place a "shop stop" at each refill point on your route. Carb Fueling then lets you
-        split your whole carb supply across the stretches between stops, so you know exactly how
-        much powder (your carb mix), water, and products (gels, bananas) to carry — or buy — along
-        the way.
+        You can place a "shop stop" at each refill point on your route. Then you can set the bottle
+        refills at those stops yourself, or use the "Suggest a plan" button, which can plan them
+        there. For each fill, Carb Fueling shows, on the printout too, how many grams of powder
+        (your carb mix) to measure out and how much water to add, and you can mark products (gels,
+        bananas) you'll buy along the way as "at a stop".
       </p>
       <p style={articleTextStyle}>
         Put stops before a gap gets too big, not after: refilling at 15-20% supply left is a plan,

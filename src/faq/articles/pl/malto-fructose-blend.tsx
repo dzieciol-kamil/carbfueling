@@ -38,9 +38,9 @@ export default function MaltoFructoseBlendPl() {
       </p>
       <p style={articleTextStyle}>
         Proporcja między nimi ma znaczenie. Dobry punkt wyjścia to ok. 2 części węglowodanu
-        glukozowego na 1 część fruktozy wagowo — ten sam domyślny miks „Izo”, który znajdziesz w tej
-        aplikacji. Taka proporcja wykorzystuje niemal całą przepustowość SGLT1, a jednocześnie
-        dodaje na tyle dużo fruktozy, żeby w pełni zapracował też GLUT5.
+        glukozowego na 1 część fruktozy wagowo — tę samą proporcję ma w tej aplikacji preset „Izo”.
+        Taka proporcja wykorzystuje niemal całą przepustowość SGLT1, a jednocześnie dodaje na tyle
+        dużo fruktozy, żeby w pełni zapracował też GLUT5.
       </p>
       <p style={articleTextStyle}>
         Przesada w drugą stronę też ma swoją cenę. GLUT5 ma niższy sufit niż SGLT1, więc jeśli

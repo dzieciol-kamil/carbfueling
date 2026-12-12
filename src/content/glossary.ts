@@ -61,7 +61,7 @@ export const GLOSSARY: GlossaryEntry[] = [
     concept: ABSORPTION_LIMIT,
     canonical: 'Aufnahmeobergrenze',
     stringsKey: 'legCap',
-    banned: ['Aufnahmegrenze\\p{L}*'],
+    banned: ['Aufnahmegrenze\\p{L}*', 'Aufnahmelimits?'],
   },
   {
     lang: 'es',
@@ -73,9 +73,9 @@ export const GLOSSARY: GlossaryEntry[] = [
   {
     lang: 'it',
     concept: ABSORPTION_LIMIT,
-    canonical: 'Soglia di assorbimento',
+    canonical: 'Limite di assorbimento',
     stringsKey: 'legCap',
-    banned: [],
+    banned: ['sogli[ae] di assorbimento'],
   },
   // Canonical-only: chart lines and labels.
   ...uiTerm('the requirement line, what you need per hour (chart legend)', 'need', {
@@ -105,7 +105,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   ),
   ...uiTerm('the gut lane, what sits in the stomach (chart strip)', 'gutLane', {
     pl: 'W żołądku',
-    en: 'In the gut',
+    en: 'In the stomach',
     de: 'Im Magen',
     es: 'En el estómago',
     it: 'Nello stomaco',

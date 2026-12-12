@@ -59,9 +59,9 @@ export default function CarbsPerHourByIntensityIt() {
         corpulento o con un intestino ben allenato può spesso gestire e usare più carboidrati
         all'ora di quanto suggeriscano questi intervalli. Considera 30-90 g/h come un intervallo di
         partenza da affinare con la pratica, non un obiettivo che va bene per ogni atleta allo
-        stesso modo. L'obiettivo di Carb Fueling si basa solo sulla durata e sull'intensità del tuo
-        giro, non sul tuo peso — se sei un atleta più corpulento, tendi verso l'estremità alta di
-        qualsiasi intervallo ti venga dato.
+        stesso modo. L'obiettivo di Carb Fueling si basa solo sullo sport e sulla durata e
+        sull'intensità del tuo giro, non sul tuo peso — se sei un atleta più corpulento, tendi verso
+        l'estremità alta degli intervalli indicati qui.
       </p>
       <p style={articleTextStyle}>
         Invece di applicare una regola empirica fissa, Carb Fueling calcola i numeri per il tuo giro

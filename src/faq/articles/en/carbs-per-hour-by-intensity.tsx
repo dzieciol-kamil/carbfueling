@@ -52,9 +52,9 @@ export default function CarbsPerHourByIntensityEn() {
         Body size and training status shift the exact number too — a larger rider or someone with a
         well-trained gut can often handle and use more carbs per hour than these ranges suggest.
         Treat 30–90g/h as a starting range to dial in through practice, not a target that fits every
-        rider equally. Carb Fueling's own target is based only on your ride's duration and
-        intensity, not your weight — if you're a larger rider, lean toward the upper end of whatever
-        range it gives you.
+        rider equally. Carb Fueling's own target is based only on your sport and your ride's
+        duration and intensity, not your weight — if you're a larger rider, lean toward the upper
+        end of the ranges given here.
       </p>
       <p style={articleTextStyle}>
         Rather than applying a flat rule of thumb, Carb Fueling runs the numbers for your specific

@@ -36,8 +36,8 @@ export default function MaltoFructoseBlendEn() {
       </p>
       <p style={articleTextStyle}>
         The ratio between the two matters. A good starting point is roughly 2 parts
-        glucose-equivalent carbohydrate to 1 part fructose by weight — the same "Izo" default used
-        elsewhere in this app. That ratio uses almost all of the SGLT1 capacity while adding enough
+        glucose-equivalent carbohydrate to 1 part fructose by weight — the same ratio as the "Izo"
+        preset in this app. That ratio uses almost all of the SGLT1 capacity while adding enough
         fructose to make full use of GLUT5 as well.
       </p>
       <p style={articleTextStyle}>

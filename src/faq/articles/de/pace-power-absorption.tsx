@@ -22,11 +22,11 @@ export default function PacePowerAbsorptionDe() {
         einem ganz anderen Mechanismus ab und skaliert nicht auf die gleiche Weise.
       </p>
       <p style={articleTextStyle}>
-        Die Intensitätseinstellung in Carb Fueling (niedrig, mittel, hoch) verändert genau die
-        Bedarfsseite — sie schätzt, wie viele Kohlenhydrate pro Stunde du bei einem bestimmten Tempo
-        auf einer bestimmten Strecke verbrennst. Das ist aber nur die halbe Wahrheit. Die andere
-        Hälfte ist die Aufnahmeobergrenze deines Darms — ein eigenständiges Limit, das von den
-        Zuckertransportern in der Darmwand bestimmt wird, beschrieben im Artikel darüber,{' '}
+        Die Intensitätseinstellung in Carb Fueling (niedrig, mittel, hoch) verändert vor allem die
+        Bedarfsseite — zusammen mit Sportart und Fahrzeit bestimmt sie, wie viele Kohlenhydrate pro
+        Stunde die App einplant. Das ist aber nur die halbe Wahrheit. Die andere Hälfte ist die
+        Aufnahmeobergrenze deines Darms — ein eigenständiges Limit, das von den Zuckertransportern
+        in der Darmwand bestimmt wird, beschrieben im Artikel darüber,{' '}
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           warum du nicht mehr als ca. 90 g Kohlenhydrate pro Stunde aufnehmen kannst
         </a>
@@ -70,8 +70,9 @@ export default function PacePowerAbsorptionDe() {
       <p style={articleTextStyle}>
         Carb Fueling zeigt beide Größen nebeneinander: Die Intensitätseinstellung bestimmt den
         Kohlenhydratbedarf, und das Mischungsverhältnis legt die Obergrenze fest, wie viel du
-        aufnehmen kannst. Wenn du beide zusammen siehst, erkennst du sofort, wann ein Plan mehr von
-        deinem Darm verlangt, als er liefern kann.
+        aufnehmen kannst. Bei hoher Intensität senkt die App diese Obergrenze zusätzlich. Wenn du
+        beide zusammen siehst, erkennst du sofort, wann ein Plan mehr von deinem Darm verlangt, als
+        er liefern kann.
       </p>
       <p style={articleSourcesStyle}>
         Quellen:{' '}

@@ -58,8 +58,8 @@ export default function CarbsPerHourByIntensityDe() {
         oder Fahrer mit trainiertem Darm können oft mehr Kohlenhydrate pro Stunde aufnehmen und
         nutzen, als diese Spanne nahelegt. Betrachte 30–90 g/h als Ausgangspunkt zum Feinabstimmen
         im Training, nicht als für alle gleiches Ziel. Das von Carb Fueling berechnete Ziel hängt
-        nur von Fahrzeit und Intensität ab, nicht von deinem Gewicht — bist du ein größerer Fahrer,
-        ziel eher auf die obere Grenze des angegebenen Bereichs.
+        nur von Sportart, Fahrzeit und Intensität ab, nicht von deinem Gewicht — bist du ein
+        größerer Fahrer, ziel eher auf die obere Grenze der hier genannten Bereiche.
       </p>
       <p style={articleTextStyle}>
         Statt sich auf eine starre Regel zu verlassen, berechnet Carb Fueling das für deine konkrete

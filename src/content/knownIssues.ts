@@ -15,7 +15,6 @@ export interface KnownIssue {
 export const KNOWN_ISSUES: KnownIssue[] = [
   // dashes
   { file: 'src/faq/articles/de/bonk-crisis.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/de/bottle-refill-planning.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/de/bottle-vs-gel.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/de/carb-transporter-mix.tsx', check: 'dashes', note: '1 paragraph over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/de/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
@@ -48,7 +47,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/en/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/en/what-the-chart-shows.tsx', check: 'dashes', note: '4 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/es/bonk-crisis.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/es/bottle-refill-planning.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/es/bottle-vs-gel.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/es/carb-transporter-mix.tsx', check: 'dashes', note: '2 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/es/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },
@@ -63,7 +61,6 @@ export const KNOWN_ISSUES: KnownIssue[] = [
   { file: 'src/faq/articles/es/sodium-electrolytes-cycling.tsx', check: 'dashes', note: '2 paragraphs over the limit, 5 pause dashes' },
   { file: 'src/faq/articles/es/what-the-chart-shows.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
   { file: 'src/faq/articles/it/bonk-crisis.tsx', check: 'dashes', note: '2 paragraphs over the limit, 4 pause dashes' },
-  { file: 'src/faq/articles/it/bottle-refill-planning.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/it/bottle-vs-gel.tsx', check: 'dashes', note: '1 paragraph over the limit, 2 pause dashes' },
   { file: 'src/faq/articles/it/carb-transporter-mix.tsx', check: 'dashes', note: '2 paragraphs over the limit, 6 pause dashes' },
   { file: 'src/faq/articles/it/carbs-per-hour-by-intensity.tsx', check: 'dashes', note: '3 paragraphs over the limit, 6 pause dashes' },

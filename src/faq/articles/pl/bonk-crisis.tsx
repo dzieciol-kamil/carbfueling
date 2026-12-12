@@ -33,10 +33,11 @@ export default function BonkCrisisPl() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Sygnał ostrzegawczy widać zanim to nastąpi: rosnąca luka między „spalone” a „dostarczone” na
-        osi czasu. Carb Fueling rysuje obie linie podczas planowania trasy, więc widzisz otwierającą
-        się lukę i możesz zareagować — wcześniejszy posiłek, bardziej skoncentrowaną mieszankę
-        węglowodanów albo trochę wolniejsze tempo — zanim zrobi się z tego kryzys.
+        Sygnał ostrzegawczy widać zanim to nastąpi: rosnąca luka między liniami „Zapotrzebowanie” a
+        „Wchłonięte” na osi czasu. Carb Fueling rysuje obie linie podczas planowania trasy, więc
+        widzisz otwierającą się lukę i możesz zareagować — wcześniejszy posiłek, bardziej
+        skoncentrowaną mieszankę węglowodanów albo trochę wolniejsze tempo — zanim zrobi się z tego
+        kryzys.
       </p>
       <p>
         <a href={appHref('pl')} style={articleLinkStyle}>
