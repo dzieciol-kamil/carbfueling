@@ -47,6 +47,13 @@ wording for that sentence.
   `app-claim-verifier` agent checks every such sentence against `src/`.
 - **M9. No moved claims.** A claim stays in its paragraph, on its side of a link or an image. Link text
   keeps its meaning; link text that repeats another article's title keeps matching that title.
+- **M10. Keep ambiguity ambiguous.** When the original can be read two ways ("obu opcji": sugar vs
+  honey, or home-made vs ready-made?), do not pick one by naming it. Keep the vague wording and list
+  the sentence under "vague: author decision" in the report. Choosing a reading is a new claim (PL
+  pilot, honey-sugar-diy-mix).
+- **M11. Overlay examples are not licences.** A rewrite shown in an overlay table was checked for that
+  sentence only. If the "same meaning" column is stronger or weaker than the original you are editing
+  (e.g. „spora część” → „w dużej mierze”), keep the original strength (PL pilot, pace-power-absorption).
 
 ## Do not touch
 

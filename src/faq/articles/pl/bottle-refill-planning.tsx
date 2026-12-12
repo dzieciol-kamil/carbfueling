@@ -12,14 +12,14 @@ export default function BottleRefillPlanningPl() {
     <FaqLayout lang="pl" slug="bottle-refill-planning">
       <h1 style={articleH1Style}>Jak zaplanować uzupełnianie bidonów na długiej trasie</h1>
       <p style={articleTextStyle}>
-        Na dłuższej trasie zapas z paru bidonów już nie wystarczy — nie zmieścisz całego zapasu
-        węglowodanów w bidonach na starcie. Potrzebujesz punktów, w których uzupełnisz zapasy, i
+        Na dłuższej trasie to, co wieziesz w paru bidonach, już nie wystarczy: nie zmieścisz w nich
+        na starcie całego zapasu węglowodanów. Potrzebujesz punktów, w których uzupełnisz zapasy, i
         pomysłu, co wtedy wlejesz do którego bidonu.
       </p>
       <p style={articleTextStyle}>
-        Zacznij od całkowitego zapotrzebowania na węglowodany i płyny na całej trasie — Carb Fueling
-        liczy je na podstawie trasy i warunków. Porównaj to z tym, ile realnie pomieszczą Twoje
-        pojemniki. Brakującą część musisz uzupełnić po drodze: w sklepie, na pit stopie, czy przy
+        Zacznij od całkowitego zapotrzebowania na węglowodany i płyny na całej trasie. Carb Fueling
+        liczy je na podstawie trasy i warunków. Porównaj je z tym, ile realnie pomieszczą Twoje
+        pojemniki. Brakującą część musisz uzupełnić po drodze: w sklepie, na pit stopie albo przy
         źródle wody.
       </p>
       <img
@@ -29,14 +29,13 @@ export default function BottleRefillPlanningPl() {
       />
       <p style={articleTextStyle}>
         W każdym miejscu, w którym planujesz uzupełnić zapasy, możesz dodać punkt zaopatrzenia
-        (stop/sklep). Carb Fueling pozwoli Ci podzielić wtedy cały zapas węglowodanów na porcje
-        przypadające na poszczególne odcinki między punktami, więc dokładnie wiesz, ile proszku
-        (mieszanki węglowodanowej), wody i produktów (żele, banany) zabrać ze sobą — albo dokupić na
-        trasie.
+        (postój/sklep). W Carb Fueling możesz wtedy podzielić cały zapas węglowodanów na porcje dla
+        poszczególnych odcinków między punktami. Dzięki temu dokładnie wiesz, ile proszku (mieszanki
+        węglowodanowej), wody i produktów (żele, banany) zabrać ze sobą albo dokupić na trasie.
       </p>
       <p style={articleTextStyle}>
-        Dodawaj punkty, zanim luka zrobi się zbyt duża, a nie gdy już jest za późno. Pamiętaj, że
-        uzupełnienie przy 15-20% zapasu to plan, uzupełnienie przy zerowym zapasie to kryzys.
+        Dodawaj punkty, zanim luka zrobi się zbyt duża. Uzupełnienie przy 15-20% zapasu mieści się w
+        planie, a przy zerowym zapasie oznacza już kryzys.
       </p>
       <p>
         <a href={appHref('pl')} style={articleLinkStyle}>

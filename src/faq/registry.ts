@@ -268,9 +268,9 @@ export const ARTICLES: FaqArticleMeta[] = [
         'The science behind DIY carb mixes, and how they compare to commercial isotonic powders.',
     },
     pl: {
-      title: 'Miód albo cukier zamiast gotowego proszku — czy to działa tak samo dobrze?',
+      title: 'Miód albo cukier zamiast gotowego proszku: czy to działa tak samo dobrze?',
       description:
-        'Nauka stojąca za domowymi miksami węglowodanowymi i porównanie z gotowymi proszkami izotonicznymi.',
+        'Na czym naukowo opierają się domowe miksy węglowodanowe i jak wypadają w porównaniu z gotowymi proszkami izotonicznymi.',
     },
     de: {
       title: 'Honig oder Haushaltszucker statt fertigem Pulver — funktioniert das genauso gut?',
@@ -355,7 +355,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     pl: {
       title: 'Czy tempo lub moc wpływają na to, ile możesz wchłonąć?',
       description:
-        'Zapotrzebowanie i zdolność wchłaniania to nie to samo — dopóki intensywność nie zrobi się ekstremalna.',
+        'Zapotrzebowanie i zdolność wchłaniania to nie to samo, dopóki intensywność nie zrobi się ekstremalna.',
     },
     de: {
       title: 'Beeinflussen Tempo oder Leistung, wie viel du aufnehmen kannst?',
