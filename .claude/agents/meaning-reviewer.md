@@ -53,7 +53,14 @@ do not have, say so in the table's explanation instead of looking for it.
   register or emphasis only; no change in what is asserted).
 - Weight of a change: **1** physiology, numbers, safety; **2** app behaviour (what Carb Fueling does,
   shows, calculates, lets you do); **3** advice; **4** tone. `same` rows have no weight.
-- Weight 1 and 2 items **block** the change. When unsure between two weights, take the lower number.
+- Weight 1 and 2 items **block** the change. When unsure between two weights, take the lower number,
+  but only when the sentence itself carries both kinds of claim. Weigh a heading or sentence by what it
+  literally says: if it names neither Carb Fueling (or its screens, settings, lines) nor a number, nor a
+  physiological or safety effect, it is weight 3 or 4, even if the article around it is about the app.
+- `added` is a new statement with no counterpart in the old text; `claim-changed` is an existing
+  statement whose actor, modality, scope or relation changed. A change that spans several rows is
+  counted once: give it a full row at its first occurrence and mark later rows `see #n` (same weight),
+  and count it once in the verdict.
 
 ## Output
 
