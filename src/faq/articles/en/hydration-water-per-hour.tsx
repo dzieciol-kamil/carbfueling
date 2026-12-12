@@ -26,12 +26,12 @@ export default function HydrationWaterPerHourEn() {
         fluid. Do this on a warm day and a cool day and you'll see how much the number moves.
       </p>
       <p style={articleTextStyle}>
-        Temperature and humidity both push your sweat rate up, and they do it in different ways.
-        Higher temperature simply makes your body produce more sweat to stay cool. Humidity makes
-        that sweat less useful: cooling depends on sweat evaporating off your skin, and in humid air
-        it evaporates more slowly. That's why a hot, humid day can feel harder to manage than a hot,
-        dry day at the same reading on the thermometer — your body is sweating heavily but getting
-        less cooling benefit from it.
+        Temperature and humidity each push your sweat rate up independently, and they do it in
+        different ways. Higher temperature simply makes your body produce more sweat to stay cool.
+        Humidity makes that sweat less useful: cooling depends on sweat evaporating off your skin,
+        and in humid air it evaporates more slowly. That's why a hot, humid day can feel harder to
+        manage than a hot, dry day at the same reading on the thermometer — your body is sweating
+        just as hard but getting much less cooling benefit from it.
       </p>
       <p style={articleTextStyle}>
         This creates a real tradeoff with your carb mix. If you mix your bottle strong to hit a high
@@ -73,8 +73,8 @@ export default function HydrationWaterPerHourEn() {
         </a>{' '}
         and leads to exercise-associated hyponatraemia — the one acute failure mode in this whole
         subject with a documented path to a hospital bed, and one that typically catches slower
-        finishers who drink at every aid station "to be safe". So the hydration bar turns dark red
-        for a surplus too: there is no prize for drinking more than you lose.
+        finishers of long events who drink at every aid station "to be safe". So the hydration bar
+        turns dark red for a surplus too: there is no prize for drinking more than you lose.
       </p>
       <p style={articleTextStyle}>
         Carb Fueling takes the temperature you set for your route and your riding effort, and uses

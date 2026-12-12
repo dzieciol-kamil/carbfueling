@@ -45,7 +45,7 @@ export default function WhatTheChartShowsPl() {
       </p>
       <img
         src={assetHref('/faq/what-the-chart-shows/absorption-cap.jpg')}
-        alt="Płaska, przerywana linia limitu wchłaniania nad rosnącymi liniami zapotrzebowania i wchłoniętych."
+        alt="Płaska, kropkowana linia limitu wchłaniania nad rosnącymi liniami zapotrzebowania i wchłoniętych."
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>

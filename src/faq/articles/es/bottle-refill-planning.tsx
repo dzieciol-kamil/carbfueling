@@ -13,8 +13,8 @@ export default function BottleRefillPlanningEs() {
       <h1 style={articleH1Style}>Cómo planificar las recargas de bidones en una salida larga</h1>
       <p style={articleTextStyle}>
         En cuanto una salida dura más de lo que dan de sí un par de bidones de mezcla, ya no puedes
-        llevar todo el plan desde la salida. Necesitas puntos de recarga — y un plan de qué va en
-        cada bidón cuando llegues a ellos.
+        llevar en los bidones toda la reserva de carbohidratos desde la salida. Necesitas puntos de
+        recarga — y un plan de qué va en cada bidón cuando llegues a ellos.
       </p>
       <p style={articleTextStyle}>
         Empieza por tu necesidad total de carbohidratos y de líquido para toda la distancia (Carb
@@ -28,19 +28,14 @@ export default function BottleRefillPlanningEs() {
         style={articleImgStyle}
       />
       <p style={articleTextStyle}>
-        Coloca una «parada en tienda» en cada punto de recarga de tu ruta. Carb Fueling reparte
-        entonces tu mezcla total de carbohidratos entre los tramos que hay entre paradas, así que
-        sabes exactamente cuánto polvo (tu mezcla de carbohidratos), cuánta agua y qué productos
-        (geles, plátanos) llevar — o comprar — por el camino.
+        Puedes colocar una «parada en tienda» en cada punto de recarga de tu ruta. Carb Fueling te
+        permite entonces repartir toda tu reserva de carbohidratos entre los tramos que hay entre
+        paradas, así que sabes exactamente cuánto polvo (tu mezcla de carbohidratos), cuánta agua y
+        qué productos (geles, plátanos) llevar — o comprar — por el camino.
       </p>
       <p style={articleTextStyle}>
         Pon las paradas antes de que el hueco sea demasiado grande, no después: recargar con un
         15-20 % de reserva es un plan; recargar al 0 % es una crisis.
-      </p>
-      <p style={articleTextStyle}>
-        En rutas cortas y con buenos servicios, suele bastar con una recarga cerca de la mitad. En
-        salidas más largas o por zonas aisladas, espacia las paradas para que ningún tramo exija a
-        tus bidones más de lo que pueden llevar.
       </p>
       <p>
         <a href={appHref('es')} style={articleLinkStyle}>

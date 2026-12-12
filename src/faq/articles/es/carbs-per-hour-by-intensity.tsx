@@ -24,16 +24,16 @@ export default function CarbsPerHourByIntensityEs() {
         más que los carbohidratos.
       </p>
       <p style={articleTextStyle}>
-        Cuando la salida se alarga a 1–2,5 horas, los carbohidratos empiezan a ganarse su sitio.
-        Unos 30–60 g por hora es el rango útil aquí. El objetivo es ahorrar tus reservas de
+        Cuando la salida se alarga a 1–2,5 horas, los carbohidratos empiezan a ganarse su sitio. El
+        rango útil aquí suele ser de 30–60 g por hora. El objetivo es ahorrar tus reservas de
         glucógeno y mantener la calidad del esfuerzo en la parte final de la salida, no reponer cada
         caloría que quemas.
       </p>
       <p style={articleTextStyle}>
-        A partir de unas 2,5–3 horas, sobre todo si el ritmo es de moderado a alto, puedes subir la
-        ingesta hasta 60–90 g por hora. Llegar tan alto solo funciona bien con una mezcla de glucosa
-        y fructosa, porque una única fuente de carbohidratos — glucosa o maltodextrina solas — suele
-        toparse con un techo de unos 60 g por hora, bebas lo que bebas. Consulta{' '}
+        A partir de unas 2,5–3 horas, sobre todo si el ritmo es de moderado a alto, vale la pena
+        subir la ingesta hasta 60–90 g por hora. Llegar tan alto solo funciona bien con una mezcla
+        de glucosa y fructosa, porque una única fuente de carbohidratos — glucosa o maltodextrina
+        solas — suele toparse con un techo de unos 60 g por hora, bebas lo que bebas. Consulta{' '}
         <a href={faqHref('es', 'carb-transporter-mix')} style={articleLinkStyle}>
           por qué existe ese techo y cómo lo eleva una mezcla de glucosa y fructosa
         </a>
@@ -43,8 +43,8 @@ export default function CarbsPerHourByIntensityEs() {
         La intensidad cambia la urgencia con la que necesitas llegar a la parte alta del rango de
         absorción. Una jornada larga y tranquila a menudo se puede resolver cerca del extremo bajo
         incluso tras varias horas, porque quemas glucógeno más despacio. Un esfuerzo duro o a ritmo
-        de carrera agota el glucógeno más deprisa y exige una ingesta de carbohidratos mayor, aunque
-        la duración sea la misma.
+        de carrera agota el glucógeno mucho más deprisa y exige una ingesta de carbohidratos mayor,
+        aunque la duración sea la misma.
       </p>
       <p style={articleTextStyle}>
         Una forma sencilla de calcular la intensidad sin potenciómetro ni banda de pulso: ¿todavía

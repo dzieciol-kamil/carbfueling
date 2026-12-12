@@ -22,7 +22,7 @@ export default function HeatCarbPlanDe() {
       </p>
       <p style={articleTextStyle}>
         Bei geringerer Durchblutung des Darms verlangsamt sich die Verdauung. Studien zu Belastung
-        in der Hitze zeigen, dass Magenentleerung und Kohlenhydrataufnahme messbar sinken können,
+        in der Hitze zeigen, dass Magenentleerung und Kohlenhydrataufnahme deutlich sinken können,
         wenn die Körperkerntemperatur steigt und der Körper der Kühlung Priorität gibt. Hitze sorgt
         also nicht nur dafür, dass du mehr schwitzt — sie kann auch deinen Darm etwas weniger
         leistungsfähig machen bei der Verarbeitung dessen, was du ihm zuführst.
@@ -31,8 +31,8 @@ export default function HeatCarbPlanDe() {
         Deshalb ist der Rat „trink einfach mehr“ unvollständig. Wenn die Aufnahmefähigkeit deines
         Darms durch den Hitzestress bereits etwas eingeschränkt ist, ist mehr Flüssigkeit zwar gut —
         aber dieselbe hohe Kohlenhydratkonzentration zusätzlich zu dieser zusätzlichen Flüssigkeit
-        beizubehalten, kann nach hinten losgehen. Das Ergebnis sind oft Blähungen, Übelkeit oder
-        Magenkrämpfe.
+        beizubehalten, kann nach hinten losgehen. Das Ergebnis sind manchmal Blähungen, Übelkeit
+        oder Magenkrämpfe.
       </p>
       <p style={articleTextStyle}>
         Ein besserer Ansatz für heiße Fahrten ist es, die Flaschen leicht zu verdünnen. Dein

@@ -30,8 +30,8 @@ export default function Fueling100kmVs300kmEs() {
         enorme, pero tu intensidad media baja de forma natural cuanto más tiempo pasas sobre la
         bici. Menos intensidad significa que tu cuerpo necesita algo menos de carbohidratos por hora
         que al principio, lo que alivia un poco el problema puro del límite de absorción. Los
-        grandes retos pasan a ser otros: horas comiendo y bebiendo sin parar desgastan el intestino,
-        y el mismo gel o la misma bebida que te sentaban bien en la segunda hora pueden resultar
+        grandes retos pasan a ser otros: horas comiendo y bebiendo sin parar cansan el estómago, y
+        el mismo gel o la misma bebida que te sentaban bien en la segunda hora pueden resultar
         difíciles de tragar en la octava. Es lo que a veces se llama fatiga del sabor. La comida de
         verdad y las opciones saladas —{' '}
         <a href={faqHref('es', 'rice-cake-bars')} style={articleLinkStyle}>
@@ -55,10 +55,7 @@ export default function Fueling100kmVs300kmEs() {
         El ritmo y la fatiga también interactúan de una forma que un objetivo fijo por hora pasa por
         alto. Al ir más lento en las últimas horas de una salida larga, tu necesidad de
         carbohidratos baja junto con la intensidad — pero, al mismo tiempo, la fatiga puede quitarte
-        el apetito y hacer que tu intestino tenga menos ganas de procesar comida. Un buen plan tiene
-        que adaptarse en las dos direcciones: bajar el objetivo cuando vas más suave, pero también
-        estar atento al momento en que tu cuerpo simplemente no quiere comer, y ajustar en vez de
-        forzar una cifra fija.
+        el apetito y ralentizar la digestión.
       </p>
       <p style={articleTextStyle}>
         En los esfuerzos realmente largos — pruebas de ultrafondo, jornadas de bikepacking que se
@@ -70,7 +67,7 @@ export default function Fueling100kmVs300kmEs() {
       <p style={articleTextStyle}>
         Carb Fueling puede modelar una salida tanto por duración como por ruta y ritmo, así que la
         misma herramienta sirve desde un rodaje de 3 horas hasta una ultradistancia de todo el día —
-        solo tienes que describir el esfuerzo y dejar que haga los números.
+        solo tienes que describir el esfuerzo y prepararte en consecuencia.
       </p>
       <p>
         <a href={appHref('es')} style={articleLinkStyle}>

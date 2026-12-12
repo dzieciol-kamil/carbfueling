@@ -24,7 +24,7 @@ export default function RunningVsCyclingCarbsDe() {
         Fangen wir mit dem an, was gleich bleibt. Studien, die die Oxidation exogener Kohlenhydrate
         beim Laufen und beim Radfahren bei ähnlicher Intensität direkt verglichen haben, fanden
         keinen relevanten Unterschied darin, wie viele Kohlenhydrate pro Stunde der Körper
-        tatsächlich verarbeiten kann. Die Aufnahmeobergrenze des Darms — bestimmt durch die
+        tatsächlich verarbeitet. Die Aufnahmeobergrenze des Darms — bestimmt durch die
         Zuckertransporter in der Darmwand, beschrieben im Artikel darüber,{' '}
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           warum du nicht mehr als ca. 90 g Kohlenhydrate pro Stunde aufnehmen kannst

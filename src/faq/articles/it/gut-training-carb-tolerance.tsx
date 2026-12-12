@@ -29,8 +29,8 @@ export default function GutTrainingCarbToleranceIt() {
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           ~90 g/h
         </a>{' '}
-        senza questa gradualità spesso finiscono con dolori di stomaco, gonfiore o diarrea invece
-        che con energia in più.
+        senza questa gradualità finiscono più spesso con dolori di stomaco, gonfiore o diarrea
+        invece che con energia in più.
       </p>
       <p style={articleTextStyle}>
         Allenati all'intensità e alla durata a cui prevedi di gareggiare, non solo nei giri facili.
@@ -48,8 +48,8 @@ export default function GutTrainingCarbToleranceIt() {
       </p>
       <p style={articleTextStyle}>
         Anche la stanchezza di gusto è reale — un sapore che va bene per un'ora può diventare
-        difficile da digerire dopo tre o quattro, quindi conviene testarlo anche durante le uscite
-        lunghe. Puoi provare a variare, ad esempio{' '}
+        difficile da mandare giù dopo tre o quattro, quindi conviene testarlo anche durante le
+        uscite lunghe. Puoi provare a variare, ad esempio{' '}
         <a href={faqHref('it', 'diy-flavor-additives')} style={articleLinkStyle}>
           con diverse aggiunte di gusto
         </a>
@@ -72,8 +72,8 @@ export default function GutTrainingCarbToleranceIt() {
       <p style={articleTextStyle}>
         Una volta che conosci la tua soglia allenata attuale, pianifica in base a quella invece di
         indovinare. Carb Fueling mostra la tua soglia di assorbimento in tempo reale mentre imposti
-        il rapporto del mix di borraccia e gel, così puoi farla combaciare con ciò che il tuo
-        intestino ha davvero allenato, e costruire un programma di fueling che resta sotto quella
+        il rapporto del mix di borraccia e gel. Fai combaciare il rapporto con ciò che il tuo
+        intestino ha davvero allenato, e costruisci un programma di fueling che resta sotto quella
         soglia invece di superarla il giorno della gara. Un'avvertenza: qualunque sia il rapporto
         che imposti per borraccia e gel, la soglia di assorbimento di Carb Fueling arriva al massimo
         a circa 92 g/h. È un valore predefinito prudente e deliberato, non un muro fisiologico

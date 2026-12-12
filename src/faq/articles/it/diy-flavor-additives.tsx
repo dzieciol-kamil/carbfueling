@@ -26,16 +26,16 @@ export default function DiyFlavorAdditivesIt() {
         piccola quantità di carboidrati extra, che è un bonus e non un problema. L'unico
         inconveniente è che può fare grumi se la versi direttamente in una borraccia piena. Una
         soluzione semplice: mescola prima la polvere in una piccola quantità d'acqua, finché forma
-        una pasta liscia, poi aggiungila al resto della borraccia. Funziona meglio per una
-        borraccia, o per un gel fatto in casa.
+        una pasta liscia, poi aggiungi il resto del liquido. Funziona meglio per una borraccia, o
+        per un gel fatto in casa.
       </p>
       <p style={articleTextStyle}>
         L'ibisco, o una leggera infusione di tè, vale la pena provarlo se vuoi una nota acidula
-        naturale. L'ibisco è naturalmente aspro, quindi aggiungerne un po' ti permette di ridurre
-        l'acido citrico o il limone aggiunti pur mantenendo una piacevole nota pungente nel mix. È
-        un buon modo per variare il lato acido della tua ricetta oltre il semplice acido citrico — e
-        in Carb Fueling puoi già scegliere limone o lime al posto dell'acido citrico puro per quella
-        parte del mix, quindi l'ibisco è semplicemente un'opzione in più da alternare.
+        naturale. L'ibisco è naturalmente aspro, quindi aggiungerlo ti permette di ridurre l'acido
+        citrico o il limone aggiunti pur mantenendo una piacevole nota pungente nel mix. È un buon
+        modo per variare il lato acido della tua ricetta oltre il semplice acido citrico — e in Carb
+        Fueling puoi già scegliere limone o lime al posto dell'acido citrico puro per quella parte
+        del mix, quindi l'ibisco è semplicemente un'opzione in più da alternare.
       </p>
       <p style={articleTextStyle}>
         Non trascurare il sale in sé. Un pizzico non fa solo da apporto di sodio — funziona anche da
@@ -48,7 +48,7 @@ export default function DiyFlavorAdditivesIt() {
         ).
       </p>
       <p style={articleTextStyle}>
-        Per il lato dolcificante del tuo mix — zucchero, miele o una miscela glucosio-fruttosio
+        Per il lato dolcificante del tuo mix — zucchero, miele o una miscela maltodestrina-fruttosio
         formulata — vedi{' '}
         <a href={faqHref('it', 'honey-sugar-diy-mix')} style={articleLinkStyle}>
           miele o zucchero da tavola al posto di una miscela pronta

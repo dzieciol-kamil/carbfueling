@@ -30,9 +30,9 @@ export default function Fueling100kmVs300kmEn() {
         naturally drops the longer you are out there. Lower intensity means your body actually needs
         somewhat less carbohydrate per hour than it did earlier, which eases the pure
         absorption-limit problem a bit. The bigger challenges become different: hours of continuous
-        eating and drinking wear down your gut, and the same gel or drink mix that tasted fine at
-        hour two can become hard to stomach by hour eight. This is sometimes called flavor fatigue.
-        Real food and savory options —{' '}
+        eating and drinking wear down your stomach, and the same gel or drink mix that tasted fine
+        at hour two can become hard to stomach by hour eight. This is sometimes called flavor
+        fatigue. Real food and savory options —{' '}
         <a href={faqHref('en', 'rice-cake-bars')} style={articleLinkStyle}>
           rice cakes
         </a>
@@ -52,10 +52,7 @@ export default function Fueling100kmVs300kmEn() {
       <p style={articleTextStyle}>
         Pacing and fatigue also interact in a way that a flat hourly target misses. As you slow down
         in the later hours of a long ride, your carbohydrate need drops along with your intensity —
-        but at the same time, fatigue can dull your appetite and make your gut less willing to
-        process food. A good plan has to flex in both directions: lower the target when you are
-        going easier, but also watch for the point where your body simply does not want to eat, and
-        adjust rather than forcing a fixed number.
+        but at the same time, fatigue can kill your appetite and slow your digestion.
       </p>
       <p style={articleTextStyle}>
         For truly long efforts — ultra-endurance events, bikepacking days that run into the night —
@@ -67,7 +64,7 @@ export default function Fueling100kmVs300kmEn() {
       <p style={articleTextStyle}>
         Carb Fueling can model a ride either by duration or by route and pace, so the same tool
         scales from a 3-hour spin to an all-day ultra-distance ride — you just describe the effort
-        and let it work out the numbers.
+        and prepare for it accordingly.
       </p>
       <p>
         <a href={appHref('en')} style={articleLinkStyle}>

@@ -22,15 +22,15 @@ export default function HeatCarbPlanIt() {
       <p style={articleTextStyle}>
         Con meno flusso sanguigno all'intestino, la digestione rallenta. Gli studi sull'esercizio al
         caldo mostrano che lo svuotamento gastrico e l'assorbimento dei carboidrati possono calare
-        in modo misurabile quando la temperatura centrale sale e il corpo dà priorità al
+        in modo marcato quando la temperatura centrale sale e il corpo dà priorità al
         raffreddamento. Quindi il caldo non ti fa solo sudare di più — può anche rendere il tuo
         intestino un po' meno capace di digerire ciò che gli dai.
       </p>
       <p style={articleTextStyle}>
         Ecco perché «bevi di più» è un consiglio incompleto. Se la capacità di assorbimento del tuo
-        intestino è già sotto pressione per lo stress da caldo, aggiungere più liquido va bene, ma
+        intestino è già un po' limitata dallo stress da caldo, aggiungere più liquido va bene, ma
         spingere la stessa concentrazione forte di carboidrati oltre a quel liquido extra può
-        ritorcersi contro. Il risultato è spesso gonfiore, nausea o crampi.
+        ritorcersi contro. Il risultato a volte è gonfiore, nausea o crampi.
       </p>
       <p style={articleTextStyle}>
         Un approccio migliore per i giri caldi è diluire leggermente le borracce. Il tuo fabbisogno
@@ -56,9 +56,9 @@ export default function HeatCarbPlanIt() {
         Conta anche l'acclimatazione al caldo. Gli atleti che si allenano in condizioni calde per
         una o due settimane si adattano: sudano in modo più efficiente, e il loro intestino tende a
         tollerare meglio lo stress da caldo durante l'esercizio. Un atleta che ha pedalato al caldo
-        per tutta l'estate può gestire una giornata calda in modo molto diverso da chi affronta la
-        prima ondata di caldo della stagione — quindi il tuo piano dovrebbe tenere conto di quanto
-        sei davvero acclimatato, non solo della temperatura prevista.
+        per tutta l'estate gestirà una giornata calda in modo molto diverso da chi affronta la prima
+        ondata di caldo della stagione — quindi il tuo piano dovrebbe tenere conto di quanto sei
+        davvero acclimatato, non solo della temperatura prevista.
       </p>
       <p style={articleTextStyle}>
         Niente di tutto questo significa che devi stravolgere il tuo fueling per una normale

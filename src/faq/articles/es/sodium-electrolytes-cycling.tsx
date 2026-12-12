@@ -23,13 +23,14 @@ export default function SodiumElectrolytesCyclingEs() {
         A los ciclistas del extremo alto se les suele llamar «sudadores salados». Normalmente puedes
         detectarlo tú mismo: si después de una salida tu piel o tu ropa muestran un residuo o una
         costra blanca visible, es la sal seca que quedó al evaporarse el sudor. Es una señal
-        sencilla y útil de que pierdes más sodio que la mayoría.
+        sencilla y fiable de que pierdes más sodio que la mayoría.
       </p>
       <p style={articleTextStyle}>
         Para la mayoría de los ciclistas, en la mayoría de las salidas, esto no requiere mucha
         reflexión. Si tu salida dura menos de unas dos o tres horas y las condiciones son normales,
         el sodio que ya tiene tu dieta, más el que ya llevan tus geles o tu mezcla de carbohidratos,
-        suele bastar. Suplementar electrolitos extra encima de eso a menudo no hace falta.
+        suele bastar. Suplementar electrolitos extra encima de eso la mayoría de las veces no hace
+        falta.
       </p>
       <p style={articleTextStyle}>
         Empieza a importar más en algunas situaciones concretas: esfuerzos largos con calor,
@@ -42,8 +43,9 @@ export default function SodiumElectrolytesCyclingEs() {
       <p style={articleTextStyle}>
         Si estás en uno de esos grupos de mayor riesgo, no tienes que adivinar. Los ciclistas que
         saben que sudan mucho o que su sudor es salado, o que van a hacer una salida larga con
-        calor, pueden añadir pastillas de electrolitos o sal extra a su bidón o a su gel. Dos formas
-        sencillas de saber en qué punto estás: busca restos de sal después de una salida, o haz una{' '}
+        calor, pueden añadir pastillas de electrolitos o un poco de sal a su bidón o a su gel. Dos
+        formas sencillas de saber en qué punto estás: busca restos de sal después de una salida, o
+        haz una{' '}
         <a href={faqHref('es', 'hydration-water-per-hour')} style={articleLinkStyle}>
           prueba de pesaje para medir tu tasa de sudoración
         </a>{' '}
@@ -57,8 +59,8 @@ export default function SodiumElectrolytesCyclingEs() {
       </p>
       <p style={articleTextStyle}>
         Si conoces la concentración de sodio de tu sudor — por una prueba de laboratorio, o estimada
-        a partir de las señales de sudador salado de arriba — puedes trasladarla al panel de mezcla
-        de Carb Fueling. El campo «sal» de ese panel son gramos de sal de mesa normal (NaCl) por 100
+        a partir de las señales de sudador salado de arriba — puedes trasladarla al panel Mezcla de
+        Carb Fueling. El campo «sal» de ese panel son gramos de sal de mesa normal (NaCl) por 100
         ml, no de sodio puro — usamos sal porque es lo que realmente añadirías a un bidón; el sodio
         puro es un metal muy reactivo que no puedes comprar ni añadir a una bebida. A grandes
         rasgos, cada 0,1 g de sal por 100 ml de bebida aporta unos 390 mg de sodio por litro. Así

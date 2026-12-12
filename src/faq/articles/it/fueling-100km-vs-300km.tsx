@@ -29,10 +29,10 @@ export default function Fueling100kmVs300kmIt() {
         l'intensità media cala naturalmente più si sta fuori a lungo. Un'intensità più bassa
         significa che il corpo ha effettivamente bisogno di un po' meno carboidrati all'ora rispetto
         a prima, il che allevia un po' il puro problema della soglia di assorbimento. Le sfide
-        maggiori diventano altre: ore di alimentazione e idratazione continue logorano l'intestino,
-        e lo stesso gel o mix da bere che sapeva bene alla seconda ora può diventare difficile da
-        digerire all'ottava. Questo si chiama a volte stanchezza di gusto. Il cibo vero e le opzioni
-        salate —{' '}
+        maggiori diventano altre: ore di alimentazione e idratazione continue affaticano lo stomaco,
+        e lo stesso gel o mix da bere che sapeva bene alla seconda ora può diventare impossibile da
+        mandare giù all'ottava. Questo si chiama a volte stanchezza di gusto. Il cibo vero e le
+        opzioni salate —{' '}
         <a href={faqHref('it', 'rice-cake-bars')} style={articleLinkStyle}>
           rice cake
         </a>
@@ -53,11 +53,8 @@ export default function Fueling100kmVs300kmIt() {
       <p style={articleTextStyle}>
         Ritmo e affaticamento interagiscono anche in un modo che un obiettivo orario fisso non
         coglie. Mentre rallenti nelle ore finali di un giro lungo, il tuo fabbisogno di carboidrati
-        scende insieme all'intensità — ma allo stesso tempo la stanchezza può smorzare l'appetito e
-        rendere l'intestino meno disposto a digerire il cibo. Un buon piano deve flettersi in
-        entrambe le direzioni: abbassare l'obiettivo quando vai più piano, ma anche accorgersi del
-        punto in cui il corpo semplicemente non vuole più mangiare, e adattarsi invece di forzare un
-        numero fisso.
+        scende insieme all'intensità — ma allo stesso tempo la stanchezza può togliere l'appetito e
+        rallentare la digestione.
       </p>
       <p style={articleTextStyle}>
         Per sforzi davvero lunghi — eventi di ultra-endurance, giornate di bikepacking che arrivano
@@ -69,7 +66,7 @@ export default function Fueling100kmVs300kmIt() {
       <p style={articleTextStyle}>
         Carb Fueling può modellare un giro sia per durata sia per percorso e ritmo, quindi lo stesso
         strumento si adatta da un'uscita di 3 ore a un'ultra-distanza di un'intera giornata — tu
-        descrivi lo sforzo e lui calcola i numeri.
+        descrivi lo sforzo e ti prepari di conseguenza.
       </p>
       <p>
         <a href={appHref('it')} style={articleLinkStyle}>

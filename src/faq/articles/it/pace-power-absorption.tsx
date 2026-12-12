@@ -23,8 +23,8 @@ export default function PacePowerAbsorptionIt() {
         L'impostazione di intensità di Carb Fueling (bassa, media, alta) cambia il lato del
         fabbisogno dell'equazione: stima quanti carboidrati brucia un dato percorso all'ora in base
         a quanto stai spingendo. Ma quel numero è solo metà del quadro. L'altra metà è la soglia di
-        assorbimento del tuo intestino — un limite in gran parte separato, fissato dalle proteine di
-        trasporto nella parete intestinale, spiegato in{' '}
+        assorbimento del tuo intestino — un limite separato, fissato dalle proteine di trasporto
+        nella parete intestinale, spiegato in{' '}
         <a href={faqHref('it', 'carb-transporter-mix')} style={articleLinkStyle}>
           perché non puoi assorbire più di circa 90 g di carboidrati all'ora
         </a>
@@ -44,12 +44,11 @@ export default function PacePowerAbsorptionIt() {
         verso i muscoli in lavoro e la pelle. Meno sangue che raggiunge l'intestino significa
         svuotamento gastrico e assorbimento più lenti. Con sforzi davvero massimali, la tua soglia
         può calare proprio quando il fabbisogno è al massimo. Questo disallineamento è gran parte
-        del motivo per cui gli sforzi molto duri hanno molte più probabilità di causare problemi di
-        stomaco.
+        del motivo per cui gli sforzi molto duri finiscono così spesso con problemi di stomaco.
       </p>
       <p style={articleTextStyle}>
         Per la maggior parte del ciclismo di endurance — sforzi costanti, da moderati a duri, di più
-        ore — non si raggiunge mai quella zona estrema. Quindi puoi ragionevolmente assumere che la
+        ore — non si raggiunge mai quella zona estrema. Quindi puoi tranquillamente assumere che la
         tua soglia di assorbimento allenata regga per tutto il giro. È nel correre a un'intensità
         sostenuta molto alta che il fueling diventa davvero più difficile, e non semplicemente
         perché ti servono più carboidrati. La tua capacità di assumerli può ridursi proprio nel

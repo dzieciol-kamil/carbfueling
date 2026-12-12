@@ -24,13 +24,14 @@ export default function SodiumElectrolytesCyclingIt() {
         Gli atleti all'estremità alta vengono spesso chiamati «sudatori salati». Di solito puoi
         accorgertene da solo: se la pelle o i vestiti si ricoprono di una crosta o un residuo bianco
         visibile dopo un giro, è sale secco lasciato dal sudore evaporato. È un segnale semplice e
-        utile che stai perdendo più sodio della maggior parte degli atleti.
+        affidabile che stai perdendo più sodio della maggior parte degli atleti.
       </p>
       <p style={articleTextStyle}>
         Per la maggior parte degli atleti, nella maggior parte dei giri, questo non richiede troppi
-        pensieri. Se il tuo giro dura meno di due-tre ore e le condizioni sono normali, il sodio già
-        presente nella tua dieta, più quello già nei tuoi gel o mix di carboidrati, di solito basta.
-        Un'integrazione extra di elettroliti sopra a quello spesso non serve.
+        pensieri. Se il tuo giro dura meno di circa due-tre ore e le condizioni sono normali, il
+        sodio già presente nella tua dieta, più quello già nei tuoi gel o mix di carboidrati, di
+        solito basta. Un'integrazione extra di elettroliti sopra a quello il più delle volte non
+        serve.
       </p>
       <p style={articleTextStyle}>
         Inizia a contare di più in alcune situazioni specifiche: sforzi lunghi al caldo, atleti che
@@ -43,8 +44,8 @@ export default function SodiumElectrolytesCyclingIt() {
       <p style={articleTextStyle}>
         Se rientri in uno di questi gruppi a rischio più alto, non devi indovinare. Gli atleti che
         sanno di sudare molto o in modo salato, o che vanno a lungo in condizioni calde, possono
-        aggiungere compresse di elettroliti o sale extra alla borraccia o al gel. Due modi semplici
-        per capire a che punto sei: cerca il residuo di sale dopo un giro, oppure fai un{' '}
+        aggiungere compresse di elettroliti o un po' di sale alla borraccia o al gel. Due modi
+        semplici per capire a che punto sei: cerca il residuo di sale dopo un giro, oppure fai un{' '}
         <a href={faqHref('it', 'hydration-water-per-hour')} style={articleLinkStyle}>
           test di pesata del tasso di sudorazione
         </a>{' '}

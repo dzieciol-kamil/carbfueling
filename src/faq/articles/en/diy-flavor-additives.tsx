@@ -23,16 +23,16 @@ export default function DiyFlavorAdditivesEn() {
         Freeze-dried fruit powder is another option. It gives you real fruit flavor, plus a small
         amount of extra carbs, which is a bonus rather than a problem. The one issue is that it can
         clump if you just tip it straight into a full bottle. A simple fix: mix the powder into a
-        small amount of water first, until it forms a smooth paste or slurry, then add that to the
-        rest of your bottle. This works best for a bottle, or a homemade gel.
+        small amount of water first, until it forms a smooth paste or slurry, then pour in the rest
+        of the liquid. This works best for a bottle, or a homemade gel.
       </p>
       <p style={articleTextStyle}>
         Hibiscus, or a light tea infusion, is worth trying if you want a natural sour edge. Hibiscus
-        is naturally tart, so adding a small amount can let you cut back on added citric acid or
-        lemon while still getting a pleasant sharpness in the mix. It is a good way to vary the sour
-        side of your recipe beyond plain citric acid — and in Carb Fueling, you can already choose
-        lemon or lime instead of plain citric acid for that part of the mix, so hibiscus is simply
-        one more option to rotate in.
+        is naturally tart, so adding it lets you cut back on added citric acid or lemon while still
+        getting a pleasant sharpness in the mix. It is a good way to vary the sour side of your
+        recipe beyond plain citric acid — and in Carb Fueling, you can already choose lemon or lime
+        instead of plain citric acid for that part of the mix, so hibiscus is simply one more option
+        to rotate in.
       </p>
       <p style={articleTextStyle}>
         Do not overlook salt itself. A small pinch does more than supply sodium — it also works as a
@@ -45,8 +45,8 @@ export default function DiyFlavorAdditivesEn() {
         ).
       </p>
       <p style={articleTextStyle}>
-        For the sweetener side of your mix — sugar, honey, or a formulated glucose-fructose blend —
-        see{' '}
+        For the sweetener side of your mix — sugar, honey, or a formulated maltodextrin-fructose
+        blend — see{' '}
         <a href={faqHref('en', 'honey-sugar-diy-mix')} style={articleLinkStyle}>
           honey or table sugar instead of a store-bought mix
         </a>

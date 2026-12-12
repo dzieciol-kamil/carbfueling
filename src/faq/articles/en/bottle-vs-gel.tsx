@@ -8,7 +8,7 @@ export default function BottleVsGelEn() {
       <p style={articleTextStyle}>
         Carbs can reach your body in a few different forms: dissolved in a bottle, packed into a
         gel, or eaten as solid food. Each format has a real trade-off. Picking the right one for the
-        moment — not just one format for the whole ride — is what makes a fueling plan work.
+        moment — not just one format for the whole race — is what makes a fueling plan work.
       </p>
       <p style={articleTextStyle}>
         A bottle mix is the easiest format to fuel with continuously. You sip at your own pace, and
@@ -33,16 +33,16 @@ export default function BottleVsGelEn() {
       </p>
       <p style={articleTextStyle}>
         Solid food is the format people forget to plan around, but it earns its place on longer,
-        steadier rides. Chewing and slower digestion aren't a problem when your intensity is low
+        steadier stretches. Chewing and slower digestion aren't a problem when your intensity is low
         enough — and real food adds taste and texture that a ride made only of sweet gels and sports
         drink can't. On very long days, that variety matters a lot, because it "resets" the sweet
         taste in your mouth and lets you keep taking in carbs even when you have no appetite left
-        for sugar. The catch is intensity and terrain: it's hard to chew and swallow while pushing
-        hard, and awkward to eat at all on technical, bumpy terrain where you need both hands on the
-        bar.
+        for sugar. The catch can be intensity and terrain: it's hard to chew and swallow while
+        pushing hard, and awkward to eat at all on technical, bumpy terrain where you need both
+        hands on the bar.
       </p>
       <p style={articleTextStyle}>
-        In practice, most riders don't pick one format for the whole ride — they blend them. A
+        In practice, most riders don't pick one format for the whole race — they blend them. A
         bottle is the base, the steady baseline, sipped throughout. A gel is the fast top-up before
         a hard effort, like a long climb or an attack, when you want carbs in quickly without
         stopping to drink from a bottle. Solid food fills the calm, steady stretches, where chewing
