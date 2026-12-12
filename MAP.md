@@ -19,7 +19,8 @@ moved, trust the filesystem over this file and update it.
   (regenerates the glossary block of each humanizer overlay from `src/content/glossary.ts`),
   `content-stats.mjs` (words, pause dashes and straight quotes of one article before/after a humanizer
   run, per language).
-- `.github/` — CI workflows.
+- `.github/` — CI workflows. `workflows/content-review.yml`: content-diff and a model meaning review on
+  PRs to master that touch site copy (issue #152).
 - `.claude/` — Claude Code project files (the rest of `.claude/` is gitignored: local settings).
   - `skills/humanizer/` — the humanizer skill for site copy (issue #152): `SKILL.md` (entry point,
     read order and precedence), `core.md` + `LICENSE` (blader/humanizer v4.0.0, verbatim; pin and

@@ -1,0 +1,132 @@
+# Checks for pull requests that change site copy (issue #152): content-diff (facts: numbers, links,
+# images, URLs, sources lines) and a model meaning review (.claude/agents/meaning-reviewer.md).
+# `edited` is a trigger because both read the PR description, and a re-run replays the old one.
+name: Content review
+
+on:
+  pull_request:
+    branches: [master]
+    types: [opened, synchronize, reopened, edited]
+    paths:
+      - 'src/faq/**'
+      - 'src/landing/**'
+      - 'src/i18n/strings.ts'
+      - 'scripts/build-static.mjs'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: content-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  content-diff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      # The description is passed through env, never pasted into the script.
+      - name: Write the PR description to a file
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: printf '%s\n' "$PR_BODY" > "$RUNNER_TEMP/pr-body.md"
+      # Reads committed trees via git and imports only src/content/extract.ts: no npm ci needed.
+      - name: content-diff (allow lines come from the PR description)
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: node scripts/content-diff.mjs --base "origin/$BASE_REF" --allow "$RUNNER_TEMP/pr-body.md"
+
+  meaning-review:
+    # Skipped on PRs from forks (no secrets there; the action skips them too).
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pull-requests: write
+    env:
+      HAS_ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    steps:
+      - name: Check for ANTHROPIC_API_KEY
+        if: env.HAS_ANTHROPIC_KEY != 'true'
+        run: echo "::notice::Secret ANTHROPIC_API_KEY is not set; skipping the meaning review."
+      - uses: actions/checkout@v7
+        if: env.HAS_ANTHROPIC_KEY == 'true'
+        with:
+          fetch-depth: 0
+      - name: List changed content files
+        id: files
+        if: env.HAS_ANTHROPIC_KEY == 'true'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          printf '%s\n' "$PR_BODY" > pr-body.md
+          files=$(git diff --name-only --diff-filter=M "origin/$BASE_REF...HEAD" \
+            | grep -E '^(src/faq/articles/.+\.tsx|src/landing/Landing\.[a-z]+\.tsx|src/i18n/strings\.ts)$' || true)
+          echo "${files:-(none)}"
+          if [ -n "$files" ]; then
+            { echo 'list<<EOF'; echo "$files"; echo 'EOF'; } >> "$GITHUB_OUTPUT"
+          fi
+      - name: Meaning review
+        id: review
+        if: env.HAS_ANTHROPIC_KEY == 'true' && steps.files.outputs.list != ''
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            PR NUMBER: ${{ github.event.pull_request.number }}
+            BASE: origin/${{ github.base_ref }} (the PR head is checked out)
+
+            Changed content files:
+            ${{ steps.files.outputs.list }}
+
+            For each file, act as .claude/agents/meaning-reviewer.md (method, categories, weights,
+            output format), with old = `git show origin/${{ github.base_ref }}:<file>` and new = the
+            file in the working tree. Differences from that file:
+            - No fact card is available in CI (cards are gitignored). Judge old against new alone and
+              leave out the fact-card section.
+            - Use `git show` and `git diff` for the old text; read nothing else except pr-body.md.
+            - For src/i18n/strings.ts, review only the changed keys:
+              `git diff origin/${{ github.base_ref }}...HEAD -- src/i18n/strings.ts`.
+            - In the tables, list only rows that are not `same`.
+
+            Then read pr-body.md (the PR description). A weight 1–2 change is covered if the
+            description lists it: as a decision for the owner, as "applied by owner rule", or as
+            "Deliberate PL alignment".
+
+            Return:
+            - report: Markdown, "# Meaning review (CI)", one section per file in the reviewer's
+              format, then "## Weight 1–2 changes not covered by the PR description" (file, row,
+              old → new) or "none".
+            - blocking: the number of weight 1–2 changes.
+            - uncovered: how many of those the PR description does not cover.
+          claude_args: |
+            --permission-mode default
+            --allowedTools "Read,Glob,Grep,Bash(git show:*),Bash(git diff:*)"
+            --json-schema '{"type":"object","properties":{"report":{"type":"string"},"blocking":{"type":"integer"},"uncovered":{"type":"integer"}},"required":["report","blocking","uncovered"]}'
+      - name: Comment and verdict
+        if: steps.review.outcome == 'success'
+        env:
+          OUTPUT: ${{ steps.review.outputs.structured_output }}
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          uncovered=$(printf '%s' "$OUTPUT" | jq -r '.uncovered // empty' 2>/dev/null || true)
+          if [ -z "$uncovered" ]; then
+            echo "::error::The meaning review returned no verdict."
+            exit 1
+          fi
+          jq -r '.report' <<<"$OUTPUT" | head -c 65000 > "$RUNNER_TEMP/review.md"
+          gh pr comment "$PR" --body-file "$RUNNER_TEMP/review.md"
+          if [ "$uncovered" -gt 0 ]; then
+            echo "::error::$uncovered weight 1–2 meaning change(s) are not covered by the PR description."
+            exit 1
+          fi
