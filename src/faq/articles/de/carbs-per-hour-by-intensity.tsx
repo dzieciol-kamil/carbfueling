@@ -14,26 +14,26 @@ export default function CarbsPerHourByIntensityDe() {
       <p style={articleTextStyle}>
         Es gibt keine einzige richtige Zahl an Gramm pro Stunde. Die passende Menge hängt vor allem
         davon ab, wie lange und wie intensiv du fährst. Im Folgenden findest du einen praktischen
-        Bereich für die meisten Radfahrer. Denk daran: Das ist nur ein Ausgangspunkt, den du an dein
-        eigenes Gefühl anpasst.
+        Bereich für die meisten Radfahrer. Das ist nur ein Ausgangspunkt, den du an dein eigenes
+        Gefühl anpasst.
       </p>
       <p style={articleTextStyle}>
         Bei einer lockeren Ausfahrt unter einer Stunde spielen Kohlenhydrate praktisch keine Rolle.
-        Die Glykogenspeicher — der in Muskeln und Leber gespeicherte Zucker — reichen für diese
+        Die Glykogenspeicher, also der in Muskeln und Leber gespeicherte Zucker, reichen für diese
         Belastung völlig aus, deshalb ist Flüssigkeitszufuhr hier wichtiger als Kohlenhydratzufuhr.
       </p>
       <p style={articleTextStyle}>
-        Wenn die Fahrt auf 1–2,5 Stunden anwächst, fangen Kohlenhydrate an, wirklich Sinn zu
-        ergeben. Ein nützlicher Bereich ist meist 30–60 g pro Stunde. Es geht hier vor allem darum,
-        die Glykogenspeicher zu schonen und die Leistungsqualität im späteren Teil der Fahrt zu
+        Verlängert sich die Fahrt auf 1–2,5 Stunden, fangen Kohlenhydrate an, eine Rolle zu spielen.
+        Ein nützlicher Bereich ist meist 30–60 g pro Stunde. Es geht hier vor allem darum, die
+        Glykogenspeicher zu schonen und die Leistungsqualität im späteren Teil der Fahrt zu
         erhalten, nicht darum, jede verbrannte Kalorie zu ersetzen.
       </p>
       <p style={articleTextStyle}>
         Über ca. 2,5–3 Stunden, besonders bei mittlerem bis hohem Tempo, lohnt es sich, die Zufuhr
         auf 60–90 g pro Stunde zu erhöhen. Ein so hohes Niveau lässt sich sinnvoll nur mit einer
-        Glukose-Fruktose-Mischung erreichen — eine einzelne Zuckerart, z. B. Glukose oder
-        Maltodextrin, sättigt normalerweise bei ca. 60 g pro Stunde, egal wie viel du davon trinkst.
-        Siehe{' '}
+        Glukose-Fruktose-Mischung erreichen — bei einer einzelnen Zuckerart, z. B. Glukose oder
+        Maltodextrin, ist die Aufnahme normalerweise bei ca. 60 g pro Stunde gesättigt, egal wie
+        viel du davon trinkst. Mehr dazu,{' '}
         <a href={faqHref('de', 'carb-transporter-mix')} style={articleLinkStyle}>
           warum diese Obergrenze existiert und wie eine Glukose-Fruktose-Mischung sie anhebt
         </a>
@@ -54,17 +54,16 @@ export default function CarbsPerHourByIntensityDe() {
         Intensitätseinstellung in Carb Fueling.
       </p>
       <p style={articleTextStyle}>
-        Körpergewicht und Trainingszustand verschieben die genaue Zahl ebenfalls — größere Fahrer
-        oder Fahrer mit trainiertem Darm können oft mehr Kohlenhydrate pro Stunde aufnehmen und
+        Körpergewicht und Trainingszustand verschieben die genaue Zahl ebenfalls: Größere Fahrer
+        oder solche mit trainiertem Darm können oft mehr Kohlenhydrate pro Stunde aufnehmen und
         nutzen, als diese Spanne nahelegt. Betrachte 30–90 g/h als Ausgangspunkt zum Feinabstimmen
-        im Training, nicht als für alle gleiches Ziel. Das von Carb Fueling berechnete Ziel hängt
-        nur von Sportart, Fahrzeit und Intensität ab, nicht von deinem Gewicht — bist du ein
-        größerer Fahrer, ziel eher auf die obere Grenze der hier genannten Bereiche.
+        im Training, nicht als Ziel, das für alle gleich ist. Das von Carb Fueling berechnete Ziel
+        hängt nur von Sportart, Fahrzeit und Intensität ab, nicht von deinem Gewicht — wiegst du
+        mehr, ziel eher auf die obere Grenze der hier genannten Bereiche.
       </p>
       <p style={articleTextStyle}>
-        Statt sich auf eine starre Regel zu verlassen, berechnet Carb Fueling das für deine konkrete
-        Route — anhand von Fahrzeit und Intensität ermittelt es deinen tatsächlichen
-        Kohlenhydratbedarf pro Stunde.
+        Carb Fueling legt dein Stundenziel anhand von Sportart, Fahrzeit und Intensität fest und
+        nutzt dafür ähnliche Bereiche wie in diesem Artikel.
       </p>
       <p style={articleSourcesStyle}>
         Quellen:{' '}

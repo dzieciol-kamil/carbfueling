@@ -14,11 +14,11 @@ export default function CarbsPerHourByIntensityEn() {
       <p style={articleTextStyle}>
         There's no single correct number of grams per hour. The right amount depends mainly on how
         long you're riding and how hard. What follows is a practical range for most riders, not a
-        strict rule — think of it as a starting point to adjust based on how you feel.
+        strict rule. Think of it as a starting point to adjust based on how you feel.
       </p>
       <p style={articleTextStyle}>
-        For an easy ride under an hour, carbs barely matter. Your body's glycogen stores — the sugar
-        already saved in your muscles and liver — are enough to cover that kind of effort on their
+        For an easy ride under an hour, carbs barely matter. Your body's glycogen stores (the sugar
+        already saved in your muscles and liver) are enough to cover that kind of effort on their
         own, so water or a hydration drink matters more than carb intake.
       </p>
       <p style={articleTextStyle}>
@@ -29,8 +29,8 @@ export default function CarbsPerHourByIntensityEn() {
       <p style={articleTextStyle}>
         Beyond about 2.5–3 hours, especially if the pace is moderate to hard, it's worth pushing
         intake up to 60–90g per hour. Getting that high only works well with a glucose-fructose
-        blend, because a single carb source — glucose or maltodextrin alone — tends to cap out
-        around 60g per hour no matter how much you drink. See{' '}
+        blend, because a single carb source (glucose or maltodextrin alone) tends to cap out around
+        60g per hour no matter how much you drink. See{' '}
         <a href={faqHref('en', 'carb-transporter-mix')} style={articleLinkStyle}>
           why that ceiling exists and how a glucose-fructose mix raises it
         </a>
@@ -49,16 +49,16 @@ export default function CarbsPerHourByIntensityEn() {
         This is the same scale Carb Fueling's intensity setting uses.
       </p>
       <p style={articleTextStyle}>
-        Body size and training status shift the exact number too — a larger rider or someone with a
+        Body size and training status shift the exact number too: a larger rider or someone with a
         well-trained gut can often handle and use more carbs per hour than these ranges suggest.
         Treat 30–90g/h as a starting range to dial in through practice, not a target that fits every
         rider equally. Carb Fueling's own target is based only on your sport and your ride's
-        duration and intensity, not your weight — if you're a larger rider, lean toward the upper
-        end of the ranges given here.
+        duration and intensity, not your weight. If you're a larger rider, lean toward the upper end
+        of the ranges given here.
       </p>
       <p style={articleTextStyle}>
-        Rather than applying a flat rule of thumb, Carb Fueling runs the numbers for your specific
-        ride — using your route duration and intensity to work out your actual hourly carb need.
+        Carb Fueling sets your hourly target from your sport, ride time and intensity, using bands
+        like the ones in this article.
       </p>
       <p style={articleSourcesStyle}>
         Sources:{' '}
