@@ -286,7 +286,7 @@ Entries with "Never" are enforced by the `glossary` content test.
 - **Requirement** (`need`): the requirement line, what you need per hour (chart legend).
 - **Absorbed** (`absorbed`): the absorbed line, what the gut actually takes in (chart legend).
 - **Deficit** (`chartHelpDeficitLabel`): the deficit, hours where you absorb less than you need (chart help).
-- **In the gut** (`gutLane`): the gut lane, what sits in the stomach (chart strip).
+- **In the stomach** (`gutLane`): the gut lane, what sits in the stomach (chart strip).
 - **Bottle** (`setupAddBottle`): bottle (gear type).
 - **Flask** (`setupAddFlask`): soft flask (gear type).
 - **Hydration pack** (`setupAddBladder`): hydration pack / bladder (gear type).
