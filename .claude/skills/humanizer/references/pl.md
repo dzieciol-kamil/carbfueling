@@ -94,8 +94,8 @@ more in a paragraph, or on body parts. 53 hits; 16 on body parts (_Twoje jelito,
 
 **PL-C4. _realny / realnie_ for _real, really, realistic_** · _weak alone_, strong in clusters. 22 hits.
 
-- `running-vs-cycling-carbs.tsx:43-44` „na biegu zaczął sprawiać realne problemy” → „na biegu zaczął
-  sprawiać problemy”.
+- `running-vs-cycling-carbs.tsx:43-44` „na biegu zaczął sprawiać realne problemy”: keep „realne”. Here it
+  marks how serious the problem is, and dropping it weakens the claim (stage-8 meaning review).
 - `gut-training-carb-tolerance.tsx:50` „Zmęczenie smakiem to też realny problem” → „Kłopot sprawia też
   zmęczenie smakiem”.
 - Keep it where it contrasts an estimate with reality: `strings.ts:556` „u konkretnej osoby to realnie

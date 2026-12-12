@@ -56,7 +56,8 @@ _real_ adds nothing (PL-C4 is the same tell in the source).
   tastes fine for one hour can become hard to stomach after three or four"
 - `bottle-vs-gel.tsx:10` "Each format has a real trade-off." → "Each format has its own trade-off." (The
   Polish says „swoje plusy i minusy”; _real_ was added in translation.)
-- `running-vs-cycling-carbs.tsx:41` "into real trouble on foot" → "into trouble on foot".
+- `running-vs-cycling-carbs.tsx:41` "into real trouble on foot": keep "real". Here it marks how serious
+  the trouble is, and dropping it weakens the claim (stage-8 meaning review).
 - `what-the-chart-shows.tsx:27` "There's a real lag between eating something and your body being able to
   use it." → "It takes time between eating something and your body being able to use it."
 - Same tell: `hydration-water-per-hour.tsx:37` "a real tradeoff", `what-the-chart-shows.tsx:73` "a real
