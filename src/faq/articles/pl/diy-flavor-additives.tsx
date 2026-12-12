@@ -38,7 +38,7 @@ export default function DiyFlavorAdditivesPl() {
       </p>
       <p style={articleTextStyle}>
         Nie lekceważ też samej soli. Szczypta soli to nie tylko sód — to również wzmacniacz smaku,
-        dokładnie tak jak w kuchni, gdzie szczypta soli "ożywia" płaskie danie. Jeśli izotonik, czy
+        dokładnie tak jak w kuchni, gdzie szczypta soli „ożywia” płaskie danie. Jeśli izotonik, czy
         żel smakuje mdło i jednowymiarowo, często wystarczy odrobina dodatkowej soli, niezależnie od
         wymaganej ilości sodu dla Twojej trasy (zobacz{' '}
         <a href={faqHref('pl', 'sodium-electrolytes-cycling')} style={articleLinkStyle}>

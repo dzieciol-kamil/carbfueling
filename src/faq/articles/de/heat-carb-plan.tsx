@@ -11,13 +11,13 @@ export default function HeatCarbPlanDe() {
   return (
     <FaqLayout lang="de" slug="heat-carb-plan">
       <h1 style={articleH1Style}>
-        Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur "mehr trinken")
+        Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur „mehr trinken“)
       </h1>
       <p style={articleTextStyle}>
         Hitze erhöht deine Schweißrate, aber das ist nicht alles — sie belastet den Körper
         zusätzlich beim Versuch, die Körpertemperatur zu halten. Um sich abzukühlen, leitet der
         Körper mehr Blut zur Haut. Dieses Blut muss irgendwoher kommen, und einer der Orte, von
-        denen es "geliehen" wird, ist der Darm. Das ist eine normale, gesunde Reaktion, die für die
+        denen es „geliehen“ wird, ist der Darm. Das ist eine normale, gesunde Reaktion, die für die
         Ernährungsplanung relevant ist.
       </p>
       <p style={articleTextStyle}>
@@ -28,7 +28,7 @@ export default function HeatCarbPlanDe() {
         leistungsfähig machen bei der Verarbeitung dessen, was du ihm zuführst.
       </p>
       <p style={articleTextStyle}>
-        Deshalb ist der Rat "trink einfach mehr" unvollständig. Wenn die Aufnahmefähigkeit deines
+        Deshalb ist der Rat „trink einfach mehr“ unvollständig. Wenn die Aufnahmefähigkeit deines
         Darms durch den Hitzestress bereits etwas eingeschränkt ist, ist mehr Flüssigkeit zwar gut —
         aber dieselbe hohe Kohlenhydratkonzentration zusätzlich zu dieser zusätzlichen Flüssigkeit
         beizubehalten, kann nach hinten losgehen. Das Ergebnis sind oft Blähungen, Übelkeit oder

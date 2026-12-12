@@ -16,7 +16,7 @@ export default function MaltoFructoseBlendDe() {
       <p style={articleTextStyle}>
         Maltodextrin klingt nach etwas Besonderem, ist aber einfach eine Kette aneinandergereihter
         Glukosemoleküle. Dein Darm spaltet diese Kette fast sofort auf, sodass an der Darmwand schon
-        ganz normale Glukose ankommt. Die Bezeichnung „komplexes Kohlenhydrat" ist durchaus
+        ganz normale Glukose ankommt. Die Bezeichnung „komplexes Kohlenhydrat“ ist durchaus
         zutreffend, ändert aber nichts daran, über welchen Transporter diese Glukose ins Blut
         gelangt.
       </p>
@@ -39,7 +39,7 @@ export default function MaltoFructoseBlendDe() {
       <p style={articleTextStyle}>
         Das Verhältnis zwischen beiden spielt eine Rolle. Ein guter Ausgangspunkt sind ca. 2 Teile
         glukosebasiertes Kohlenhydrat auf 1 Teil Fruktose nach Gewicht — derselbe
-        Standard-„Izo"-Mix, den du in dieser App findest. Dieses Verhältnis nutzt fast die gesamte
+        Standard-„Izo“-Mix, den du in dieser App findest. Dieses Verhältnis nutzt fast die gesamte
         Kapazität von SGLT1 und fügt gleichzeitig genug Fruktose hinzu, damit auch GLUT5 voll
         ausgelastet wird.
       </p>
@@ -51,8 +51,8 @@ export default function MaltoFructoseBlendDe() {
       </p>
       <p style={articleTextStyle}>
         Deshalb lohnt es sich, die Zutatenliste eines Gels oder Pulvers zu lesen und nicht nur die
-        Werbeaussagen auf der Verpackung. Begriffe wie „komplexe Kohlenhydrate" oder „langsam
-        freigesetzte Energie" auf der Verpackung sagen nicht, ob drin reines Maltodextrin oder eine
+        Werbeaussagen auf der Verpackung. Begriffe wie „komplexe Kohlenhydrate“ oder „langsam
+        freigesetzte Energie“ auf der Verpackung sagen nicht, ob drin reines Maltodextrin oder eine
         Maltodextrin-Fruktose-Mischung steckt — und genau dieser Unterschied entscheidet, wie viel
         du tatsächlich pro Stunde aufnimmst.
       </p>

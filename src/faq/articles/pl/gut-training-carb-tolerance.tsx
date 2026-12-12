@@ -17,7 +17,7 @@ export default function GutTrainingCarbTolerancePl() {
         Zdolność jelita do wchłaniania węglowodanów podczas wysiłku nie jest stała — można ją
         wytrenować, podobnie jak mięsień. Regularne przyjmowanie węglowodanów na treningach uczy
         jelito szybszego transportu cukru, przy minimalizowaniu wzdęć i mniejszym ryzyku skurczów.
-        Ta adaptacja wymaga jednak tygodni systematycznej pracy — nie da się jej "włączyć" rano
+        Ta adaptacja wymaga jednak tygodni systematycznej pracy — nie da się jej „włączyć” rano
         przed startem, po prostu pijąc więcej.
       </p>
       <p style={articleTextStyle}>

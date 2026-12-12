@@ -51,9 +51,9 @@ export default function RunningVsCyclingCarbsPl() {
         — bo sam sport jest częścią obciążenia, nie tylko wysiłek.
       </p>
       <p style={articleTextStyle}>
-        Praktyczny wniosek nie brzmi "jedz mniej, bo Twoje jelito jest słabsze". Brzmi raczej "jedz
+        Praktyczny wniosek nie brzmi „jedz mniej, bo Twoje jelito jest słabsze”. Brzmi raczej „jedz
         z mniejszym marginesem błędu, bo ten sam plan gram w gram ma mniej miejsca, żeby coś poszło
-        nie tak". Widełki węglowodanów na godzinę wg intensywności i czasu trwania z artykułu{' '}
+        nie tak”. Widełki węglowodanów na godzinę wg intensywności i czasu trwania z artykułu{' '}
         <a href={faqHref('pl', 'carbs-per-hour-by-intensity')} style={articleLinkStyle}>
           ile węglowodanów na godzinę naprawdę potrzebujesz
         </a>{' '}

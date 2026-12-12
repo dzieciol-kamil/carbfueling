@@ -21,7 +21,7 @@ export default function SodiumElectrolytesCyclingDe() {
         in Fitness oder Training.
       </p>
       <p style={articleTextStyle}>
-        Fahrer am oberen Ende dieser Skala werden oft "Salty Sweaters" genannt. Meistens erkennst du
+        Fahrer am oberen Ende dieser Skala werden oft „Salty Sweaters“ genannt. Meistens erkennst du
         das selbst: Wenn nach dem Training ein sichtbarer weißer Belag oder eingetrocknete Kristalle
         auf Haut oder Kleidung zurückbleiben, ist das getrocknetes Natrium, das nach dem Verdunsten
         des Schweißes übrig geblieben ist. Ein einfaches, verlässliches Zeichen, dass du mehr
@@ -36,7 +36,7 @@ export default function SodiumElectrolytesCyclingDe() {
       </p>
       <p style={articleTextStyle}>
         Relevant wird es in ein paar konkreten Situationen: bei langen Belastungen in der Hitze, bei
-        Fahrern, die wissen, dass sie stark oder "salzig" schwitzen, sowie bei mehrstündigen oder
+        Fahrern, die wissen, dass sie stark oder „salzig“ schwitzen, sowie bei mehrstündigen oder
         mehrtägigen Events. Dann summieren sich die Natriumverluste über die Zeit. In Extremfällen
         droht ein ernster Zustand namens belastungsbedingte Hyponatriämie — ein gefährlich niedriger
         Natriumspiegel im Blut, der entsteht, wenn er über viele Stunden durch zu viel reine
@@ -53,8 +53,8 @@ export default function SodiumElectrolytesCyclingDe() {
         machen (dich vor und nach einer Stunde im gleichmäßigen Tempo wiegen).
       </p>
       <p style={articleTextStyle}>
-        Die Erkenntnis lautet nicht "immer zusätzliches Natrium dazugeben", sondern "kenne dein
-        eigenes Schweißprofil und passe es an die Bedingungen an". Die meisten Freizeitfahrer bei
+        Die Erkenntnis lautet nicht „immer zusätzliches Natrium dazugeben“, sondern „kenne dein
+        eigenes Schweißprofil und passe es an die Bedingungen an“. Die meisten Freizeitfahrer bei
         moderaten Ausfahrten können das Thema ganz beiseitelassen. Am meisten profitieren
         diejenigen, die lange, bei Hitze oder mehrtägig fahren — besonders wenn sie bereits
         vermuten, salzig zu schwitzen.
@@ -62,7 +62,7 @@ export default function SodiumElectrolytesCyclingDe() {
       <p style={articleTextStyle}>
         Wenn du deine eigene Schweiß-Natriumkonzentration kennst — aus einem Labortest oder
         geschätzt anhand der oben beschriebenen Salty-Sweater-Anzeichen —, kannst du das direkt ins
-        Mix-Panel von Carb Fueling übertragen. Das Feld "Salz" dort meint Gramm gewöhnliches
+        Mix-Panel von Carb Fueling übertragen. Das Feld „Salz“ dort meint Gramm gewöhnliches
         Kochsalz (NaCl) pro 100 ml, nicht reines Natrium — wir verwenden Salz, weil genau das
         tatsächlich in die Flasche kommt; reines Natrium als Element ist ein hochreaktives Metall,
         das du weder kaufen noch einem Getränk zusetzen kannst. Grob gilt: jedes 0,1 g Salz pro 100

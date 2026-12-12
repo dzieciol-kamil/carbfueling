@@ -53,9 +53,9 @@ export default function RunningVsCyclingCarbsDe() {
         nur die Anstrengung.
       </p>
       <p style={articleTextStyle}>
-        Die praktische Schlussfolgerung lautet nicht „iss weniger, weil dein Darm schwächer ist".
+        Die praktische Schlussfolgerung lautet nicht „iss weniger, weil dein Darm schwächer ist“.
         Sie lautet eher „iss mit weniger Fehlermarge, weil derselbe Plan Gramm für Gramm weniger
-        Spielraum hat, bevor etwas schiefgeht". Die Kohlenhydrat-pro-Stunde-Spannen nach Intensität
+        Spielraum hat, bevor etwas schiefgeht“. Die Kohlenhydrat-pro-Stunde-Spannen nach Intensität
         und Dauer aus dem Artikel{' '}
         <a href={faqHref('de', 'carbs-per-hour-by-intensity')} style={articleLinkStyle}>
           wie viele Kohlenhydrate du pro Stunde wirklich brauchst

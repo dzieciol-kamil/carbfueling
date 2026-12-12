@@ -44,7 +44,7 @@ export const ARTICLES: FaqArticleMeta[] = [
       description: 'The gap between carbs burned and carbs delivered, and how to watch it.',
     },
     pl: {
-      title: 'Co się dzieje, gdy "łapiesz bombę" — i jak to przewidzieć',
+      title: 'Co się dzieje, gdy „łapiesz bombę” — i jak to przewidzieć',
       description: 'Luka między spalanymi a dostarczanymi węglowodanami i jak ją obserwować.',
     },
     de: {
@@ -246,7 +246,7 @@ export const ARTICLES: FaqArticleMeta[] = [
     de: {
       title: 'Natrium auf dem Rad: wann zusätzliche Elektrolyte wirklich einen Unterschied machen',
       description:
-        'Wie du erkennst, ob du zu den "Salty Sweaters" gehörst, und wann sich zusätzliches Natrium lohnt.',
+        'Wie du erkennst, ob du zu den „Salty Sweaters“ gehörst, und wann sich zusätzliches Natrium lohnt.',
     },
     it: {
       title: 'Sodio in bici: quando gli elettroliti extra fanno davvero la differenza',
@@ -293,17 +293,17 @@ export const ARTICLES: FaqArticleMeta[] = [
     slug: 'heat-carb-plan',
     datePublished: '2026-08-08',
     en: {
-      title: "How heat changes your carb plan (it's not just 'drink more')",
+      title: 'How heat changes your carb plan (it\'s not just "drink more")',
       description:
         'Why hot-weather riding shifts what and how much you should take in, not just how much you drink.',
     },
     pl: {
-      title: "Jak upał zmienia Twój plan węglowodanowy (to nie tylko 'pij więcej')",
+      title: 'Jak upał zmienia Twój plan węglowodanowy (to nie tylko „pij więcej”)',
       description:
         'Dlaczego jazda w upale zmienia to, co i ile powinieneś przyjmować — nie tylko ile pijesz.',
     },
     de: {
-      title: "Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur 'mehr trinken')",
+      title: 'Wie Hitze deinen Kohlenhydratplan verändert (es ist nicht nur „mehr trinken“)',
       description:
         'Warum Hitze nicht nur mehr Schweiß bedeutet, sondern auch die Kohlenhydrataufnahme deines Darms bremst.',
     },
