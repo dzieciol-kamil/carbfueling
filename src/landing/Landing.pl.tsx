@@ -502,7 +502,7 @@ export default function LandingPl() {
           <span className="landing-cue" aria-hidden="true" />
           <div className="landing-cluster">
             <h2 className="landing-q">
-              Odczuwasz po kieszeni ceny żeli czy izotoników, <br />a nie chcesz z nich rezygnować?
+              Żele i izotoniki sporo kosztują, <br />a nie chcesz z nich rezygnować?
             </h2>
             <figure className="landing-shot">
               <figcaption className="landing-cap">
