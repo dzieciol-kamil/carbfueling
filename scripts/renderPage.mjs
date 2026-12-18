@@ -317,3 +317,35 @@ export function renderRedirectStub({ targetPath, lang = 'en', base = '', noindex
 `;
   return prefixInternalUrls(html, base);
 }
+
+/** A short, language-free address (`/100km/`) that forwards to the visitor's language: each
+ *  `targets` entry is `lang -> path`, with `en` as the default, so a browser in no language we
+ *  ship, or one without JS, still lands on the English page. Same mechanism as `/`
+ *  (lang-redirect.js), which also carries the query and fragment across, so a tracked link keeps
+ *  its UTM parameters. Always noindex, with the canonical on the English page: the stub is a door,
+ *  never a page to rank. */
+export function renderLangStub({ targets, base = '' }) {
+  const others = Object.entries(targets)
+    .filter(([lang]) => lang !== 'en')
+    .map(([lang, target]) => ` data-${lang}-target="__BASE__${target}"`)
+    .join('');
+  const attrs = `data-target="__BASE__${targets.en}"${others}`;
+  const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://kddudi.goatcounter.com; connect-src 'self' https://kddudi.goatcounter.com; base-uri 'self'; form-action 'self';"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href="${SITE}${targets.en}" />
+    <title>Carb Fueling</title>
+    <script src="__BASE__/lang-redirect.js" ${attrs}></script>
+    <noscript><meta http-equiv="refresh" content="0;url=__BASE__${targets.en}" /></noscript>
+  </head>
+  <body></body>
+</html>
+`;
+  return prefixInternalUrls(html, base);
+}

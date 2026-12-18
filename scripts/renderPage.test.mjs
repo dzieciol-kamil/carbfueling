@@ -1,5 +1,10 @@
 import { describe, expect, test } from 'vitest';
-import { prefixInternalUrls, renderPage, renderRedirectStub } from './renderPage.mjs';
+import {
+  prefixInternalUrls,
+  renderLangStub,
+  renderPage,
+  renderRedirectStub,
+} from './renderPage.mjs';
 
 describe('prefixInternalUrls', () => {
   test('replaces every __BASE__ marker with the given base', () => {
@@ -202,5 +207,44 @@ describe('renderPage — base-aware asset references', () => {
     expect(html).toContain('href="/preview/favicon.svg"');
     expect(html).toContain('src="/preview/count.js"');
     expect(html).toContain("url('/preview/fonts/archivo-latin.woff2')");
+  });
+});
+
+describe('renderLangStub', () => {
+  const args = {
+    targets: { en: '/en/planner/100km/', pl: '/pl/planner/100km/' },
+    base: '',
+  };
+
+  test('sends each language to its own page through lang-redirect.js, English as the default', () => {
+    const html = renderLangStub(args);
+    expect(html).toContain(
+      '<script src="/lang-redirect.js" data-target="/en/planner/100km/" data-pl-target="/pl/planner/100km/"></script>',
+    );
+  });
+
+  test('canonical is the English page, and the stub is never indexed', () => {
+    const html = renderLangStub(args);
+    expect(html).toContain(
+      '<link rel="canonical" href="https://carbfueling.com/en/planner/100km/" />',
+    );
+    expect(html).toContain('<meta name="robots" content="noindex, nofollow" />');
+  });
+
+  test('without JS the visitor still lands on the English page', () => {
+    expect(renderLangStub(args)).toContain(
+      '<noscript><meta http-equiv="refresh" content="0;url=/en/planner/100km/" /></noscript>',
+    );
+  });
+
+  test('under a base path every target carries it', () => {
+    const html = renderLangStub({ ...args, base: '/preview' });
+    expect(html).toContain('data-target="/preview/en/planner/100km/"');
+    expect(html).toContain('data-pl-target="/preview/pl/planner/100km/"');
+    expect(html).toContain('src="/preview/lang-redirect.js"');
+  });
+
+  test('carries the same CSP as every other generated page', () => {
+    expect(renderLangStub(args)).toContain("script-src 'self'");
   });
 });
