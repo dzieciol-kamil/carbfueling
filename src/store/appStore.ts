@@ -21,7 +21,7 @@ import { startFillOf } from '../domain/combinedRefill';
 import { clampWeightKg, dist, presetTagFor, SPORT_DEFAULT_SPEED } from '../domain/fuel';
 import { loadGpxFile } from '../domain/gpx';
 import type { SettingsExportData } from '../domain/settingsExport';
-import { TOUR_DEMO } from '../domain/tourDemo';
+import { TOUR_DEMO, type TourDemo } from '../domain/tourDemo';
 import { LANGS, t, type Lang } from '../i18n/strings';
 import { createDebouncedLocalStorage } from './persistStorage';
 import {
@@ -138,6 +138,12 @@ interface UiState {
   tab: MobileTab;
   tourStep: number | null;
   tourDemoFid: number | null;
+  /** Slug of the distance page (`/planner/100km/`) whose sample plan was last loaded, or `null`.
+   *  Stays after "Restore my plan" or "Keep", so a reload of that page does not load the sample
+   *  over the plan the rider chose; only the tour's own sample or another page's clears it. */
+  samplePreset: string | null;
+  /** The distance page's welcome modal. Opened by App when the URL is a distance page. */
+  distanceIntro: boolean;
   /** The newest first-run flow (see `ONBOARDING_VERSION`) this rider has been through. */
   onboardingVersion: number;
   /** The first-run hint on screen, or `null` once the sequence is over or was closed. */
@@ -222,9 +228,12 @@ interface AppState {
   closeTour: () => void;
   setTourStep: (n: number) => void;
   loadTourDemoData: () => void;
+  loadSamplePlan: (demo: TourDemo, presetSlug: string | null) => void;
   restorePreTourPlan: () => void;
   dismissSample: () => void;
 
+  openDistanceIntro: () => void;
+  closeDistanceIntro: () => void;
   openSetup: () => void;
   /** Closes "Set me up" without changing anything — Skip, ×, or after `applySetup`. */
   closeSetup: () => void;
@@ -489,6 +498,8 @@ export const useAppStore = create<AppState>()(
         tab: 'plan',
         tourStep: null,
         tourDemoFid: null,
+        samplePreset: null,
+        distanceIntro: false,
         onboardingVersion: 0,
         onboardingHint: null,
         setupOpen: false,
@@ -614,6 +625,7 @@ export const useAppStore = create<AppState>()(
               chartHelp: false,
               tourStep: null,
               tourDemoFid: null,
+              samplePreset: null,
             },
             preTourDoc: null,
           };
@@ -652,43 +664,55 @@ export const useAppStore = create<AppState>()(
       // The rider's own document is kept aside the first time, so "Restore my plan" can bring it
       // back however much the sample was played with — and a replay while the sample is still up
       // keeps that first copy rather than saving the sample over it.
-      loadTourDemoData: () =>
+      loadTourDemoData: () => get().loadSamplePlan(TOUR_DEMO, null),
+      // `presetSlug` is the distance page the sample belongs to, or null for the tour's own. A page's
+      // sample replaces whatever sample is up (the first saved copy of the rider's plan survives)
+      // but not itself, so a reload keeps their edits to it. The tour on a page's sample stays on
+      // that plan and only points at its iso fill, instead of swapping it for the 90 km one.
+      loadSamplePlan: (demo, presetSlug) =>
         set((s) => {
-          if (s.ui.tourDemoFid !== null) return {};
-          const gids = new Map(TOUR_DEMO.gear.map((v, i) => [v.gid, 'g' + (s.nextGid + i)]));
+          if (presetSlug === null && s.preTourDoc !== null && s.ui.samplePreset !== null) {
+            const iso = s.fills.find((f) => f.content === 'izo');
+            return { ui: { ...s.ui, tourDemoFid: iso?.fid ?? null } };
+          }
+          if (presetSlug === null ? s.ui.tourDemoFid !== null : s.ui.samplePreset === presetSlug) {
+            return {};
+          }
+          const gids = new Map(demo.gear.map((v, i) => [v.gid, 'g' + (s.nextGid + i)]));
           const gidOf = (gid: string) => gids.get(gid) ?? gid;
-          const fills = TOUR_DEMO.fills.map((f) => ({
+          const fills = demo.fills.map((f) => ({
             ...f,
             fid: s.nextFid + f.fid,
             gid: gidOf(f.gid),
           }));
           const lib = new Map(DEFAULT_FOOD_LIB.map((e) => [e.key, e]));
-          const foods = TOUR_DEMO.foods.map((f) => {
+          const foods = demo.foods.map((f) => {
             const entry = lib.get(f.key);
             return { ...f, id: s.nextFoodId + f.id, name: entry ? entry[s.ui.lang] : f.name };
           });
           const stopName = t(s.ui.lang).shopDefaultName;
-          const shops = TOUR_DEMO.shops.map((sh, i) => ({
+          const shops = demo.shops.map((sh, i) => ({
             id: s.nextShopId + i,
             at: sh.at,
             name: stopName,
           }));
           return {
-            route: TOUR_DEMO.route,
-            mix: TOUR_DEMO.mix,
-            gear: TOUR_DEMO.gear.map((v) => ({ ...v, gid: gidOf(v.gid) })),
+            route: demo.route,
+            mix: demo.mix,
+            gear: demo.gear.map((v) => ({ ...v, gid: gidOf(v.gid) })),
             fills,
             foods,
             shops,
             combinedFillIds: [],
             preTourDoc: s.preTourDoc ?? planDocOf(s),
-            nextGid: s.nextGid + TOUR_DEMO.gear.length,
+            nextGid: s.nextGid + demo.gear.length,
             nextFid: s.nextFid + fills.length,
             nextFoodId: s.nextFoodId + foods.length,
             nextShopId: s.nextShopId + shops.length,
             ui: {
               ...s.ui,
-              tourDemoFid: fills[TOUR_DEMO.targetFill].fid,
+              tourDemoFid: fills[demo.targetFill].fid,
+              samplePreset: presetSlug,
               selKey: null,
               hoverKey: null,
               dragKey: null,
@@ -709,6 +733,8 @@ export const useAppStore = create<AppState>()(
         }),
       dismissSample: () => set((s) => ({ preTourDoc: null, ui: { ...s.ui, tourDemoFid: null } })),
 
+      openDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: true } })),
+      closeDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: false } })),
       openSetup: () => set((s) => ({ ui: { ...s.ui, setupOpen: true, tourStep: null } })),
       closeSetup: () => set((s) => ({ ui: finishSetup(s.ui) })),
       // One write for the whole dialog, so it is one undo step. Vessels and products left out
@@ -1051,6 +1077,7 @@ export const useAppStore = create<AppState>()(
             hoverKey: null,
             dragKey: null,
             tourDemoFid: null,
+            samplePreset: null,
           },
         })),
     }),
@@ -1172,6 +1199,7 @@ export const useAppStore = create<AppState>()(
             // long as it has not been finished.
             tourStep: currentState.ui.tourStep,
             tourDemoFid: currentState.ui.tourDemoFid,
+            distanceIntro: currentState.ui.distanceIntro,
             setupOpen: currentState.ui.setupOpen,
             mixSheet: currentState.ui.mixSheet,
             routeSheet: currentState.ui.routeSheet,

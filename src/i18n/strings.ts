@@ -252,6 +252,13 @@ export interface StringTable {
   tourRestore: string;
   tourKeepSample: string;
   sampleBarText: string;
+  distanceH1: string;
+  distanceSummary: string;
+  distanceBody1: string;
+  distanceBody2: string;
+  distanceBody3: string;
+  distanceStartTour: string;
+  distanceToPlanner: string;
   sampleBarKeep: string;
   setupTitle: string;
   setupIntro: string;
@@ -766,7 +773,15 @@ export const STR: Record<Lang, StringTable> = {
     tourConfirmStart: 'Uruchom tour',
     tourRestore: 'Przywróć mój plan',
     tourKeepSample: 'Zostaw przykład',
-    sampleBarText: 'Oglądasz przykładowy plan z samouczka.',
+    sampleBarText: 'Oglądasz przykładowy plan.',
+    distanceH1: 'Plan żywienia na {dist}',
+    distanceSummary:
+      'Na ok. {hours} h jazdy ({speed} km/h) zabierz około {carbs} g węglowodanów i {fluid} L płynu. Bidony: {bottles}, postoje z uzupełnieniem: {stops}.',
+    distanceBody1: 'Dokładne ilości zależą od Twojej trasy, tempa i pogody.',
+    distanceBody2: 'Skoro tu jesteś, to pewnie pierwszy raz tak długi dystans — oto plan na start.',
+    distanceBody3: 'Planer pokaże, jak rozłożyć to w czasie, i pozwoli dopasować plan do Ciebie.',
+    distanceStartTour: 'Oprowadź mnie',
+    distanceToPlanner: 'Przejdź do plannera',
     sampleBarKeep: 'Zostaw przykład',
     setupTitle: 'Ty i Twój sprzęt',
     setupIntro: 'Trzy szybkie pytania o Ciebie i Twój sprzęt. Na nich opiera się każdy plan.',
@@ -1348,7 +1363,16 @@ export const STR: Record<Lang, StringTable> = {
     tourConfirmStart: 'Start tour',
     tourRestore: 'Restore my plan',
     tourKeepSample: 'Keep exploring the sample',
-    sampleBarText: 'You’re looking at the tour’s sample plan.',
+    sampleBarText: 'You’re looking at a sample plan.',
+    distanceH1: 'Fueling plan for {dist}',
+    distanceSummary:
+      'For about {hours} h in the saddle ({speed} km/h), carry around {carbs} g of carbs and {fluid} L of fluid. Bottles: {bottles}, refill stops: {stops}.',
+    distanceBody1: 'The exact amounts depend on your route, pace and weather.',
+    distanceBody2:
+      'If you are here, this is probably your first ride this long — so here is a plan to start from.',
+    distanceBody3: 'The planner shows how to spread it over time and lets you adjust it to you.',
+    distanceStartTour: 'Show me around',
+    distanceToPlanner: 'Go to the planner',
     sampleBarKeep: 'Keep the sample',
     setupTitle: 'You & your kit',
     setupIntro: 'Three quick things about you and your kit. Every plan is built from them.',
@@ -1927,7 +1951,17 @@ export const STR: Record<Lang, StringTable> = {
     tourConfirmStart: 'Tour starten',
     tourRestore: 'Meinen Plan zurückholen',
     tourKeepSample: 'Beispiel weiter erkunden',
-    sampleBarText: 'Du siehst den Beispielplan aus der Tour.',
+    sampleBarText: 'Du siehst einen Beispielplan.',
+    distanceH1: 'Verpflegungsplan für {dist}',
+    distanceSummary:
+      'Für etwa {hours} h Fahrt ({speed} km/h) nimm rund {carbs} g Kohlenhydrate und {fluid} L Flüssigkeit mit. Flaschen: {bottles}, Auffüllstopps: {stops}.',
+    distanceBody1: 'Die genauen Mengen hängen von Strecke, Tempo und Wetter ab.',
+    distanceBody2:
+      'Wenn du hier bist, ist es wohl dein erstes Mal auf so einer Distanz — hier ein Plan zum Starten.',
+    distanceBody3:
+      'Der Planer zeigt, wie du das über die Zeit verteilst, und lässt dich den Plan an dich anpassen.',
+    distanceStartTour: 'Zeig mir alles',
+    distanceToPlanner: 'Zum Planer',
     sampleBarKeep: 'Beispiel behalten',
     setupTitle: 'Du & deine Ausrüstung',
     setupIntro: 'Drei kurze Fragen zu dir und deiner Ausrüstung. Jeder Plan baut darauf auf.',
@@ -2513,7 +2547,16 @@ export const STR: Record<Lang, StringTable> = {
     tourConfirmStart: 'Avvia il tour',
     tourRestore: 'Ripristina il mio piano',
     tourKeepSample: 'Continua con l’esempio',
-    sampleBarText: 'Stai guardando il piano di esempio del tour.',
+    sampleBarText: 'Stai guardando un piano di esempio.',
+    distanceH1: 'Piano di alimentazione per {dist}',
+    distanceSummary:
+      'Per circa {hours} h di uscita ({speed} km/h) porta circa {carbs} g di carboidrati e {fluid} L di liquidi. Borracce: {bottles}, soste per rifornirsi: {stops}.',
+    distanceBody1: 'Le quantità esatte dipendono da percorso, ritmo e meteo.',
+    distanceBody2:
+      'Se sei qui, probabilmente è la prima volta che affronti una distanza così lunga: ecco un piano da cui partire.',
+    distanceBody3: 'Il planner mostra come distribuirlo nel tempo e ti lascia adattarlo a te.',
+    distanceStartTour: 'Fammi fare un giro',
+    distanceToPlanner: 'Vai al planner',
     sampleBarKeep: 'Tieni l’esempio',
     setupTitle: 'Tu e la tua attrezzatura',
     setupIntro: 'Tre domande veloci su di te e sulla tua attrezzatura. Ogni piano parte da qui.',
@@ -3099,7 +3142,17 @@ export const STR: Record<Lang, StringTable> = {
     tourConfirmStart: 'Empezar',
     tourRestore: 'Recuperar mi plan',
     tourKeepSample: 'Seguir explorando el ejemplo',
-    sampleBarText: 'Estás viendo el plan de ejemplo del recorrido.',
+    sampleBarText: 'Estás viendo un plan de ejemplo.',
+    distanceH1: 'Plan de alimentación para {dist}',
+    distanceSummary:
+      'Para unas {hours} h de ruta ({speed} km/h) lleva unos {carbs} g de carbohidratos y {fluid} L de líquido. Bidones: {bottles}, paradas para rellenar: {stops}.',
+    distanceBody1: 'Las cantidades exactas dependen de tu ruta, tu ritmo y el tiempo.',
+    distanceBody2:
+      'Si estás aquí, seguramente es la primera vez que haces una distancia así: este es un plan para empezar.',
+    distanceBody3:
+      'El planificador te muestra cómo repartirlo en el tiempo y te deja adaptarlo a ti.',
+    distanceStartTour: 'Hazme un recorrido',
+    distanceToPlanner: 'Ir al planificador',
     sampleBarKeep: 'Quedarme el ejemplo',
     setupTitle: 'Tú y tu equipo',
     setupIntro: 'Tres datos rápidos sobre ti y tu equipo. Todos los planes se basan en ellos.',

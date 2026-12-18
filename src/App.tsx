@@ -14,12 +14,14 @@ import { RoutePanel } from './components/RoutePanel';
 import { hasPendingSharedPlan, SharedPlanPrompt } from './components/SharedPlanPrompt';
 import { SharePanel } from './components/share/SharePanel';
 import { SummaryCards } from './components/SummaryCards';
+import { DistanceIntroModal } from './components/onboarding/DistanceIntroModal';
 import { OnboardingHints } from './components/onboarding/OnboardingHints';
-import { shouldOpenSetup } from './components/onboarding/onboardingFlow';
+import { shouldAutoOpenSetup } from './components/onboarding/onboardingFlow';
 import { SetMeUpDialog } from './components/onboarding/SetMeUpDialog';
 import { SampleBar } from './components/tour/SampleBar';
 import { TourOverlay } from './components/tour/TourOverlay';
 import { usePlanHistoryKeys } from './components/ui/UndoRedo';
+import { presetForPath } from './domain/distancePresets';
 import { DESKTOP_BREAKPOINT, isDesktopView, resolveTheme, useAppStore } from './store/appStore';
 import { nextLangPath } from './urls';
 import { LANGS, type Lang } from './i18n/strings';
@@ -28,6 +30,10 @@ function App() {
   const panel = useAppStore((s) => s.ui.panel);
   const onboardingVersion = useAppStore((s) => s.ui.onboardingVersion);
   const openSetup = useAppStore((s) => s.openSetup);
+  const distanceIntro = useAppStore((s) => s.ui.distanceIntro);
+  const tourStep = useAppStore((s) => s.ui.tourStep);
+  const loadSamplePlan = useAppStore((s) => s.loadSamplePlan);
+  const openDistanceIntro = useAppStore((s) => s.openDistanceIntro);
   const lang = useAppStore((s) => s.ui.lang);
   const viewMode = useAppStore((s) => s.ui.viewMode);
   const autoView = useAppStore((s) => s.ui.autoView);
@@ -42,16 +48,36 @@ function App() {
   // First run opens "Set me up", not the tour (plan 2.1). Someone arriving on a share link is
   // asked about that plan instead; the setup waits for their next visit.
   useEffect(() => {
-    if (!shouldOpenSetup(onboardingVersion)) return;
+    if (!shouldAutoOpenSetup({ seenVersion: onboardingVersion, distanceIntro, tourStep })) return;
     let cancelled = false;
     const id = setTimeout(async () => {
-      if (!(await hasPendingSharedPlan()) && !cancelled) openSetup();
+      if ((await hasPendingSharedPlan()) || cancelled) return;
+      // Asked again after the wait: a distance page's welcome opens off that same wait, and a
+      // tour may have started meanwhile. Closing either re-runs this effect.
+      const { ui } = useAppStore.getState();
+      if (shouldAutoOpenSetup({ seenVersion: ui.onboardingVersion, ...ui })) openSetup();
     }, 400);
     return () => {
       cancelled = true;
       clearTimeout(id);
     };
-  }, [onboardingVersion, openSetup]);
+  }, [onboardingVersion, openSetup, distanceIntro, tourStep]);
+
+  // A distance page (/planner/100km/) opens on a sample plan for that ride and a welcome modal.
+  // Someone arriving on a share link is asked about that plan instead.
+  useEffect(() => {
+    const preset = presetForPath(location.pathname);
+    if (!preset) return;
+    let cancelled = false;
+    void hasPendingSharedPlan().then((pending) => {
+      if (pending || cancelled) return;
+      loadSamplePlan(preset.demo, preset.slug);
+      openDistanceIntro();
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [loadSamplePlan, openDistanceIntro]);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -106,6 +132,7 @@ function App() {
         <div className="app-shell">
           <MobileApp />
           <TourOverlay />
+          <DistanceIntroModal />
           <SetMeUpDialog />
           <OnboardingHints />
           <SharedPlanPrompt />
@@ -157,6 +184,7 @@ function App() {
         </div>
         <Footer />
         <TourOverlay />
+        <DistanceIntroModal />
         <SetMeUpDialog />
         <OnboardingHints />
         <SharedPlanPrompt />

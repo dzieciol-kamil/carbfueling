@@ -11,6 +11,7 @@ import { WEIGHT_MAX_KG, WEIGHT_MIN_KG } from '../domain/fuel';
 import { DEFAULT_AUTOPLAN_OPTIONS } from '../components/autoplan/autoplanOptions';
 import type { AutoplanResult } from '../domain/autoplan/types';
 import { TOUR_DEMO } from '../domain/tourDemo';
+import { presetForPath } from '../domain/distancePresets';
 import { ONBOARDING_VERSION } from '../components/onboarding/onboardingFlow';
 import type { Fill, RouteInput } from '../domain/types';
 
@@ -242,6 +243,72 @@ describe('loadTourDemoData', () => {
     const s = useAppStore.getState();
     expect(s.fills).toHaveLength(TOUR_DEMO.fills.length);
     expect(s.fills.some((f) => f.fid === s.ui.tourDemoFid)).toBe(true);
+  });
+});
+
+describe('loadSamplePlan with a distance preset', () => {
+  const preset = (slug: string) => presetForPath(`/en/planner/${slug}/`)!;
+
+  test("loads the preset and keeps the rider's own plan aside", () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(100);
+    expect(s.ui.samplePreset).toBe('100km');
+    expect(s.preTourDoc?.route.distance).toBe(120);
+  });
+
+  test('another preset replaces the sample but keeps the first saved copy', () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().loadSamplePlan(preset('150km').demo, '150km');
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(150);
+    expect(s.fills).toHaveLength(preset('150km').demo.fills.length);
+    expect(s.preTourDoc?.route.distance).toBe(120);
+  });
+
+  test("the same preset again leaves the rider's edits to the sample alone", () => {
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().setSpeed(30);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    expect(useAppStore.getState().route.speed).toBe(30);
+  });
+
+  test('after "Restore my plan" a reload of the same page leaves the restored plan alone', () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().restorePreTourPlan();
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(120);
+    expect(s.preTourDoc).toBeNull();
+  });
+
+  test('after "Keep" the edited sample survives a reload too', () => {
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().setSpeed(30);
+    useAppStore.getState().dismissSample();
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    expect(useAppStore.getState().route.speed).toBe(30);
+  });
+
+  test("after restoring, the tour brings its own sample rather than touching the rider's plan", () => {
+    useAppStore.getState().setDistance(120);
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().restorePreTourPlan();
+    useAppStore.getState().startTour();
+    useAppStore.getState().loadTourDemoData();
+    expect(useAppStore.getState().route.distance).toBe(TOUR_DEMO.route.distance);
+  });
+
+  test('the tour keeps the preset plan and points at its iso fill', () => {
+    useAppStore.getState().loadSamplePlan(preset('100km').demo, '100km');
+    useAppStore.getState().startTour();
+    useAppStore.getState().loadTourDemoData();
+    const s = useAppStore.getState();
+    expect(s.route.distance).toBe(100);
+    expect(s.fills.find((f) => f.fid === s.ui.tourDemoFid)?.content).toBe('izo');
   });
 });
 
@@ -1052,6 +1119,35 @@ describe('persisted ui merge — the calculator always opens on the plan', () =>
     ) as typeof currentState;
     expect(merged.ui.panel).toBeNull();
     expect(merged.ui.tab).toBe('plan');
+  });
+});
+
+describe('persisted ui merge — distance pages', () => {
+  test('the intro modal never comes back on its own', () => {
+    const merge = useAppStore.persist.getOptions().merge!;
+    const currentState = useAppStore.getState();
+    const merged = merge(
+      { ui: { ...currentState.ui, distanceIntro: true } },
+      currentState,
+    ) as typeof currentState;
+    expect(merged.ui.distanceIntro).toBe(false);
+  });
+
+  test('which page the sample plan came from survives a reload', () => {
+    const merge = useAppStore.persist.getOptions().merge!;
+    const currentState = useAppStore.getState();
+    const merged = merge(
+      { ui: { ...currentState.ui, samplePreset: '100km' } },
+      currentState,
+    ) as typeof currentState;
+    expect(merged.ui.samplePreset).toBe('100km');
+  });
+
+  test('the intro opens and closes', () => {
+    useAppStore.getState().openDistanceIntro();
+    expect(useAppStore.getState().ui.distanceIntro).toBe(true);
+    useAppStore.getState().closeDistanceIntro();
+    expect(useAppStore.getState().ui.distanceIntro).toBe(false);
   });
 });
 

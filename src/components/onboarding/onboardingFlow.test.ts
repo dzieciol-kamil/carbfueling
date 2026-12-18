@@ -1,5 +1,27 @@
 import { describe, expect, test } from 'vitest';
-import { nextHint, ONBOARDING_VERSION, shouldOpenSetup } from './onboardingFlow';
+import {
+  nextHint,
+  ONBOARDING_VERSION,
+  shouldAutoOpenSetup,
+  shouldOpenSetup,
+} from './onboardingFlow';
+
+describe('shouldAutoOpenSetup', () => {
+  const idle = { seenVersion: 0, distanceIntro: false, tourStep: null };
+
+  test('opens for a first run with nothing else on screen', () => {
+    expect(shouldAutoOpenSetup(idle)).toBe(true);
+  });
+
+  test('waits while a distance page welcome or a tour is up, so neither cancels the other', () => {
+    expect(shouldAutoOpenSetup({ ...idle, distanceIntro: true })).toBe(false);
+    expect(shouldAutoOpenSetup({ ...idle, tourStep: 0 })).toBe(false);
+  });
+
+  test('never opens once the flow has been seen', () => {
+    expect(shouldAutoOpenSetup({ ...idle, seenVersion: ONBOARDING_VERSION })).toBe(false);
+  });
+});
 
 describe('shouldOpenSetup', () => {
   test('opens for a rider below the current version', () => {

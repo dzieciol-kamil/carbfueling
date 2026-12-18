@@ -14,7 +14,8 @@ moved, trust the filesystem over this file and update it.
   `scripts/build-static.mjs`, per ADR 0001 (language-prefixed static routing). Generated, but tracked in git.
 - `public/` — static assets served as-is by Vite.
 - `scripts/` — `dev.sh` (start dev server), `build-static.mjs` (prerender `en/`/`pl/`/`de/`/`es/`/`it/`), `renderPage.mjs`,
-  `content-diff.mjs` (fact-preservation check for copy edits: numbers, links, images, URLs and sources
+  `generateDistancePages.mjs` (`npm run gen:distance`: writes the committed `{lang}/planner/<distance>/index.html`
+  entries from `src/domain/distancePresets.ts`; a test fails if they are stale), `content-diff.mjs` (fact-preservation check for copy edits: numbers, links, images, URLs and sources
   lines of each changed content file vs a base ref; usage in its header), `gen-glossary.mjs`
   (regenerates the glossary block of each humanizer overlay from `src/content/glossary.ts`),
   `content-stats.mjs` (words, pause dashes and straight quotes of one article before/after a humanizer
@@ -64,6 +65,8 @@ moved, trust the filesystem over this file and update it.
   - `shareSummary.ts` — the figures the share blurb/badge/chart PNG all quote.
   - `shareQr.ts` — QR module matrix for the share panel's image formats.
   - `tourDemo.ts` — the tour's sample plan (90 km, green on both badges; its test keeps it so).
+  - `distancePresets.ts` — the sample plans behind the `/planner/<distance>/` pages (50/100/150/200 km,
+    50/100 mi), each green on both badges (its test keeps it so), plus `presetForPath` and `distanceTotals`.
   - `types.ts` — shared domain types.
   - `__fixtures__/` — sample route data (e.g. `kielceMarkiEle.ts`) used by domain tests;
     `pacing194.ts` (route/mix/gear/foodLib/selection for the rider's 194km ride, shared by
@@ -92,7 +95,7 @@ moved, trust the filesystem over this file and update it.
     "sample plan / Restore my plan" strip while the tour's sample stands in for the rider's plan),
     `placement.ts` (card placement shared with the onboarding hints).
   - `onboarding/` — first run: `SetMeUpDialog.tsx` (weight, gear, products; opens by itself at
-    first run), `OnboardingHints.tsx` (the three one-off hints that follow it), `onboardingFlow.ts`
+    first run), `DistanceIntroModal.tsx` (the welcome on a distance page, shown before it), `OnboardingHints.tsx` (the three one-off hints that follow it), `onboardingFlow.ts`
     (`ONBOARDING_VERSION`, hint sequencing).
   - `print/` — printable plan sheet (`PrintSheet.tsx`, `PrintIcon.tsx`).
   - `share/` — share panel and the canvas renderer behind its PNG formats
@@ -113,7 +116,8 @@ moved, trust the filesystem over this file and update it.
   one overlay per content language; overlay glossary blocks match `glossary.ts`); unit tests in
   `extract.test.ts`, `policy.test.ts`, `checks.test.ts`.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
-- `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`).
+- `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`) and
+  `distanceCopy.ts` (headline + totals sentence of a distance page, shared by its modal and its HTML).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
 - `static/` — components shared by the prerendered static pages (`LangMenu.tsx`, `ThemeToggle.tsx`).
 - `styles/`, `assets/` — CSS and static assets bundled into the app.
