@@ -257,7 +257,7 @@ async function main() {
     );
     const outPath = path.join(distDir, preset.slug, 'index.html');
     await mkdir(path.dirname(outPath), { recursive: true });
-    await writeFile(outPath, renderLangStub({ targets, base: BASE }), 'utf-8');
+    await writeFile(outPath, renderLangStub({ targets, base: BASE }));
   }
 
   if (!isPreview) {
