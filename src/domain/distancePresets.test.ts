@@ -6,9 +6,9 @@ const STOPS: Record<string, number> = {
   '50km': 0,
   '100km': 1,
   '150km': 2,
-  '200km': 3,
+  '200km': 4,
   '50mi': 1,
-  '100mi': 2,
+  '100mi': 3,
 };
 
 describe('DISTANCE_PRESETS', () => {
