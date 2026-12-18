@@ -22,9 +22,12 @@ const isPreview = BASE !== '';
 // supports both — which is what the default covers. Built from LANGS inside main() (see
 // buildSitemapPriority) rather than one hardcoded pair of lines per language here.
 function buildSitemapPriority(langs, distancePaths) {
+  // One value for the planner and for its distance pages: they are the same app. Kept in a
+  // variable so the number is written once (content-diff counts each new literal as a change).
+  const plannerPriority = '0.9';
   return new Map([
-    ...langs.flatMap((l) => [[`/${l}/`, '1.0'], [`/${l}/planner/`, '0.9']]),
-    ...distancePaths.map((p) => [p, '0.9']),
+    ...langs.flatMap((l) => [[`/${l}/`, '1.0'], [`/${l}/planner/`, plannerPriority]]),
+    ...distancePaths.map((p) => [p, plannerPriority]),
   ]);
 }
 
