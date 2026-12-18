@@ -8,7 +8,7 @@
 import { LANGS, type Lang } from '../i18n/strings';
 import { planSummary, totalHours } from './fuel';
 import { TOUR_DEMO, type TourDemo } from './tourDemo';
-import type { FoodItem, Vessel } from './types';
+import type { FoodItem } from './types';
 
 export interface DistancePreset {
   slug: string;
@@ -22,8 +22,7 @@ export interface DistancePreset {
 }
 
 const SPEED_KMH = 24;
-// Past about five hours two bidons cannot cover the sweat, so the long rides carry a third one.
-const THIRD_BIDON: Vessel = { gid: 'd3', name: 'Bidon', vol: 500, allowed: ['water'], gelParts: 4 };
+const BIDON_ML = 720;
 
 function build(
   unit: 'km' | 'mi',
@@ -31,11 +30,10 @@ function build(
   km: number,
   stops: number,
   gels: number,
-  thirdBidon = false,
 ): DistancePreset {
   const bounds = Array.from({ length: stops + 2 }, (_, i) => Math.round((km * i) / (stops + 1)));
   const legs = bounds.slice(0, -1).map((from, i) => ({ from, to: bounds[i + 1] }));
-  const gear = thirdBidon ? [...TOUR_DEMO.gear, THIRD_BIDON] : TOUR_DEMO.gear;
+  const gear = TOUR_DEMO.gear.map((v) => ({ ...v, vol: BIDON_ML }));
   const fills = legs.flatMap((leg, i) =>
     gear.map((v, j) => ({
       fid: gear.length * i + j,
@@ -69,10 +67,10 @@ function build(
 export const DISTANCE_PRESETS: DistancePreset[] = [
   build('km', 50, 50, 0, 1),
   build('km', 100, 100, 1, 2),
-  build('km', 150, 150, 2, 3, true),
-  build('km', 200, 200, 3, 4, true),
+  build('km', 150, 150, 2, 3),
+  build('km', 200, 200, 4, 4),
   build('mi', 50, 80, 1, 1),
-  build('mi', 100, 161, 2, 5, true),
+  build('mi', 100, 161, 3, 5),
 ];
 
 export function presetForPath(pathname: string): DistancePreset | null {
