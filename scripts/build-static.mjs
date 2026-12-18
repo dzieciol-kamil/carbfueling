@@ -6,7 +6,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { renderPage, renderRedirectStub, SITE } from './renderPage.mjs';
+import { renderLangStub, renderPage, renderRedirectStub, SITE } from './renderPage.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distDir = path.join(rootDir, 'dist');
@@ -26,7 +26,10 @@ function buildSitemapPriority(langs, distancePaths) {
   // variable so the number is written once (content-diff counts each new literal as a change).
   const plannerPriority = '0.9';
   return new Map([
-    ...langs.flatMap((l) => [[`/${l}/`, '1.0'], [`/${l}/planner/`, plannerPriority]]),
+    ...langs.flatMap((l) => [
+      [`/${l}/`, '1.0'],
+      [`/${l}/planner/`, plannerPriority],
+    ]),
     ...distancePaths.map((p) => [p, plannerPriority]),
   ]);
 }
@@ -61,7 +64,7 @@ const LANDING_META = {
     description:
       'Pianifica quanti carboidrati e quanto liquido portare su un giro, e come distribuirli nel tempo. Gratis, senza account, funziona nel browser.',
     jsonLdDescription:
-      "Pianifica quanti carboidrati e quanto liquido portare su un giro, e come distribuirli tra borracce, flask e cibo nel tempo.",
+      'Pianifica quanti carboidrati e quanto liquido portare su un giro, e come distribuirli tra borracce, flask e cibo nel tempo.',
   },
   es: {
     title: 'Carb Fueling — planificador de carbohidratos e hidratación',
@@ -246,6 +249,17 @@ async function main() {
     );
   }
 
+  // Short, language-free addresses for the distance pages: /100km/ forwards to the visitor's
+  // language (see renderLangStub). Not in `pages`, not in the sitemap: they are doors, not pages.
+  for (const preset of DISTANCE_PRESETS) {
+    const targets = Object.fromEntries(
+      preset.langs.map((lang) => [lang, `/${lang}/planner/${preset.slug}/`]),
+    );
+    const outPath = path.join(distDir, preset.slug, 'index.html');
+    await mkdir(path.dirname(outPath), { recursive: true });
+    await writeFile(outPath, renderLangStub({ targets, base: BASE }));
+  }
+
   if (!isPreview) {
     // The calculator's pages come from Vite, not from this script, so they never enter
     // `pages` — and without these entries the site's main destination would be missing
@@ -262,7 +276,9 @@ async function main() {
   }
 
   await server.close();
-  console.log(`build-static: built ${pages.length + 1 + stubs.length} pages`);
+  console.log(
+    `build-static: built ${pages.length + 1 + stubs.length + DISTANCE_PRESETS.length} pages`,
+  );
 }
 
 main().catch((err) => {
