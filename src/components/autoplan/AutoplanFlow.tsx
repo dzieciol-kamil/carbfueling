@@ -91,6 +91,8 @@ function noteStyle(variant: 'desktop' | 'mobile'): CSSProperties {
     bottom: variant === 'mobile' ? 76 : 20,
     transform: 'translateX(-50%)',
     zIndex: 210,
+    // Without a width, `left: 50%` leaves the note only the right half of the screen to fit in.
+    width: 'max-content',
     maxWidth: 'calc(100vw - 28px)',
     background: 'var(--selected-bg)',
     color: 'var(--on-brand)',
