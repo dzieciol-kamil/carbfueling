@@ -459,3 +459,37 @@ describe('sharedPlanToSettingsData', () => {
     expect(merged.nextShopId).toBe(40);
   });
 });
+
+describe('product names across two browsers', () => {
+  const entry = (key: string, name: string) => ({
+    key,
+    pl: name,
+    en: name,
+    de: name,
+    es: name,
+    it: name,
+    carbs: 40,
+  });
+  const food = (key: string, name: string) => ({ id: 7, key, name, carbs: 40, from: 10, to: 10 });
+
+  test("a sender's own product does not turn into the recipient's product with the same key", () => {
+    const sender = baseData({ foodLib: [entry('u1', 'Maurten')], foods: [food('u1', 'Maurten')] });
+    const recipient = baseData({ foodLib: [entry('u1', 'Snickers')] });
+    const { foods, foodLib } = sharedPlanToSettingsData(buildSharedPlan(sender, false), recipient);
+    expect(foodLib.some((e) => e.key === foods[0].key)).toBe(false);
+    expect(foods[0].name).toBe('Maurten');
+  });
+
+  test('a product both have stays linked to the library, whatever the language', () => {
+    const lib = [{ ...entry('gel', 'Energy gel'), pl: 'Żel energetyczny' }];
+    const sender = baseData({ foodLib: lib, foods: [food('gel', 'Żel energetyczny')] });
+    const recipient = baseData({ foodLib: lib });
+    const { foods } = sharedPlanToSettingsData(buildSharedPlan(sender, false), recipient);
+    expect(foods[0].key).toBe('gel');
+  });
+
+  test('the link carries the current name of a product renamed after it was placed', () => {
+    const sender = baseData({ foodLib: [entry('gel', 'SiS')], foods: [food('gel', 'Energy gel')] });
+    expect(buildSharedPlan(sender, false).foods[0].name).toBe('SiS');
+  });
+});
