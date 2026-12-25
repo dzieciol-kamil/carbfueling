@@ -283,7 +283,7 @@ Entries with "Never" are enforced by the `glossary` content test.
 
 <!-- Generated from src/content/glossary.ts by `node scripts/gen-glossary.mjs`; do not edit. -->
 
-- **Absorption limit** (`legCap`): the absorption limit, the dashed line on the carb chart (legend, summary card). Never: `absorption[ -](?:ceiling|cap)s?` (regex, checked by the tests).
+- **Absorption limit** (`legCap`): the absorption limit, the dotted line on the carb chart (legend, summary card). Never: `absorption[ -](?:ceiling|cap)s?` (regex, checked by the tests).
 - **Requirement** (`need`): the requirement line, what you need per hour (chart legend).
 - **Absorbed** (`absorbed`): the absorbed line, what the gut actually takes in (chart legend).
 - **Deficit** (`chartHelpDeficitLabel`): the deficit, hours where you absorb less than you need (chart help).
