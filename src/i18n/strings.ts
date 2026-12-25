@@ -560,7 +560,7 @@ export const STR: Record<Lang, StringTable> = {
     capNote2:
       ' — tyle maksymalnie na godzinę wchłonie jelito, obojętnie ile zjesz; nadwyżka nie znika, tylko czeka w żołądku. Limit rośnie, gdy mieszasz glukozę z fruktozą, bo mają osobne drogi wchłaniania (glukoza ok. 60 g/h, fruktoza dokłada do tego ok. 30 g/h), dlatego liczę go z Twojej proporcji maltodekstryna:fruktoza (Jeukendrup, przegląd 2010–2014).',
     capNoteFluid:
-      'Limit wchłaniania: ok. 900 ml/h — tyle żołądek średnio oddaje do jelita w wysiłku (przerywana linia); u konkretnej osoby to realnie ±kilkaset ml, zależnie od intensywności i wytrenowania jelita. Powyżej tego tempa linia robi się coraz bardziej żółta, potem pomarańczowa i czerwona — to sygnał rosnącego ryzyka zalegania i dyskomfortu, nie twardy limit. Do sumy nawodnienia i tak liczy się tylko tyle, ile żołądek zdążył przepuścić, zanim trasa się skończyła.',
+      'Limit wchłaniania: ok. 900 ml/h — tyle żołądek średnio oddaje do jelita w wysiłku (kropkowana linia); u konkretnej osoby to realnie ±kilkaset ml, zależnie od intensywności i wytrenowania jelita. Powyżej tego tempa linia robi się coraz bardziej żółta, potem pomarańczowa i czerwona — to sygnał rosnącego ryzyka zalegania i dyskomfortu, nie twardy limit. Do sumy nawodnienia i tak liczy się tylko tyle, ile żołądek zdążył przepuścić, zanim trasa się skończyła.',
     tAbsorbed: 'Wchłonięte',
     tCap: 'Limit wchłaniania',
     tGutPeak: 'Max w żołądku',
@@ -1152,7 +1152,7 @@ export const STR: Record<Lang, StringTable> = {
     capNote2:
       ". That's the most your gut can absorb per hour no matter how much you eat; anything above it doesn't vanish but waits in the stomach. The limit goes up when you mix glucose and fructose, since they're absorbed through separate routes (glucose ~60 g/h, fructose adds ~30 g/h on top), which is why it's derived from your maltodextrin:fructose ratio (Jeukendrup, 2010–2014 reviews).",
     capNoteFluid:
-      'Absorption limit: ~900 ml/h — roughly how fast the stomach passes fluid on to the gut under load (dashed line); the real number varies by a few hundred ml either way depending on intensity and gut training. Above that pace the line shifts from yellow to orange to red — a comfort-risk signal, not a hard cutoff. Your hydration total still only counts what the stomach had time to clear before the ride ended.',
+      'Absorption limit: ~900 ml/h — roughly how fast the stomach passes fluid on to the gut under load (dotted line); the real number varies by a few hundred ml either way depending on intensity and gut training. Above that pace the line shifts from yellow to orange to red — a comfort-risk signal, not a hard cutoff. Your hydration total still only counts what the stomach had time to clear before the ride ended.',
     tAbsorbed: 'Absorbed',
     tCap: 'Absorption limit',
     tGutPeak: 'Peak in stomach',
@@ -1738,7 +1738,7 @@ export const STR: Record<Lang, StringTable> = {
     capNote2:
       ' — so viel nimmt dein Darm maximal pro Stunde auf, egal wie viel du isst; der Überschuss verschwindet nicht, sondern wartet im Magen. Die Obergrenze steigt, wenn du Glukose und Fruktose mischst, da beide über getrennte Wege aufgenommen werden (Glukose ca. 60 g/h, Fruktose legt ca. 30 g/h obendrauf). Deshalb wird sie aus deinem Verhältnis Maltodextrin:Fruktose berechnet (Jeukendrup, Übersichtsarbeiten 2010–2014).',
     capNoteFluid:
-      'Aufnahmeobergrenze: ca. 900 ml/h — so schnell gibt der Magen unter Belastung im Schnitt Flüssigkeit an den Darm weiter (gestrichelte Linie); real schwankt das je nach Intensität und Darmtraining um einige hundert ml. Oberhalb dieses Tempos wird die Linie zunehmend gelb, dann orange und rot — ein Signal für steigendes Risiko, kein harter Grenzwert. In die Flüssigkeitssumme zählt trotzdem nur, was der Magen bis zum Ende der Strecke tatsächlich weitergeben konnte.',
+      'Aufnahmeobergrenze: ca. 900 ml/h — so schnell gibt der Magen unter Belastung im Schnitt Flüssigkeit an den Darm weiter (gepunktete Linie); real schwankt das je nach Intensität und Darmtraining um einige hundert ml. Oberhalb dieses Tempos wird die Linie zunehmend gelb, dann orange und rot — ein Signal für steigendes Risiko, kein harter Grenzwert. In die Flüssigkeitssumme zählt trotzdem nur, was der Magen bis zum Ende der Strecke tatsächlich weitergeben konnte.',
     tAbsorbed: 'Aufgenommen',
     tCap: 'Aufnahmeobergrenze',
     tGutPeak: 'Max. im Magen',
@@ -2334,7 +2334,7 @@ export const STR: Record<Lang, StringTable> = {
     capNote2:
       " — è il massimo che il tuo intestino può assorbire in un'ora, indipendentemente da quanto mangi; l'eccedenza non sparisce, resta ad aspettare nello stomaco. Il limite sale se mescoli glucosio e fruttosio, perché vengono assorbiti attraverso due vie separate (glucosio ca. 60 g/h, il fruttosio aggiunge ca. 30 g/h). Per questo è calcolato dal tuo rapporto maltodestrine:fruttosio (Jeukendrup, rassegne 2010–2014).",
     capNoteFluid:
-      "Limite di assorbimento: ca. 900 ml/h — è più o meno la velocità con cui lo stomaco passa liquido all'intestino sotto sforzo (linea tratteggiata); nella pratica varia di qualche centinaio di ml a seconda di intensità e allenamento intestinale. Sopra questo ritmo la linea passa dal giallo all'arancione al rosso — un segnale di rischio crescente, non un limite netto. Nel totale di idratazione conta comunque solo ciò che lo stomaco ha fatto in tempo a smaltire prima della fine del percorso.",
+      "Limite di assorbimento: ca. 900 ml/h — è più o meno la velocità con cui lo stomaco passa liquido all'intestino sotto sforzo (linea punteggiata); nella pratica varia di qualche centinaio di ml a seconda di intensità e allenamento intestinale. Sopra questo ritmo la linea passa dal giallo all'arancione al rosso — un segnale di rischio crescente, non un limite netto. Nel totale di idratazione conta comunque solo ciò che lo stomaco ha fatto in tempo a smaltire prima della fine del percorso.",
     tAbsorbed: 'Assorbito',
     tCap: 'Limite di assorbimento',
     tGutPeak: 'Picco nello stomaco',
@@ -2928,7 +2928,7 @@ export const STR: Record<Lang, StringTable> = {
     capNote2:
       ' — es lo máximo que tu intestino puede absorber por hora, por mucho que comas; lo que lo supera no desaparece, sino que espera en el estómago. El límite sube cuando combinas glucosa y fructosa, porque se absorben por vías distintas (glucosa ~60 g/h, la fructosa suma ~30 g/h más). Por eso se calcula a partir de tu proporción maltodextrina:fructosa (revisiones de Jeukendrup, 2010–2014).',
     capNoteFluid:
-      'Límite de absorción: ~900 ml/h — aproximadamente la velocidad a la que el estómago pasa líquido al intestino durante el esfuerzo (línea discontinua); la cifra real varía unos cientos de ml arriba o abajo según la intensidad y el entrenamiento intestinal. Por encima de ese ritmo la línea pasa de amarillo a naranja y a rojo — una señal de riesgo de molestias, no un corte estricto. Tu total de hidratación solo cuenta lo que el estómago tuvo tiempo de vaciar antes de terminar.',
+      'Límite de absorción: ~900 ml/h — aproximadamente la velocidad a la que el estómago pasa líquido al intestino durante el esfuerzo (línea punteada); la cifra real varía unos cientos de ml arriba o abajo según la intensidad y el entrenamiento intestinal. Por encima de ese ritmo la línea pasa de amarillo a naranja y a rojo — una señal de riesgo de molestias, no un corte estricto. Tu total de hidratación solo cuenta lo que el estómago tuvo tiempo de vaciar antes de terminar.',
     tAbsorbed: 'Absorbido',
     tCap: 'Límite de absorción',
     tGutPeak: 'Pico en el estómago',
