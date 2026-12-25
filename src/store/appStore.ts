@@ -541,7 +541,14 @@ export const useAppStore = create<AppState>()(
       // value on every keystroke (for live chart feedback), so these rescale against transient
       // in-progress digits too — e.g. typing "50" over "90" passes through "5". That is safe
       // precisely because scaling composes: 90→5→50 lands exactly where 90→50 does.
-      setDistance: (n) => set((s) => withRoute(s, { ...s.route, distance: clamp(n, 0, 2000) })),
+      // A GPX can be longer than the 2000 km one can type: editing it must not cut it to 2000.
+      setDistance: (n) =>
+        set((s) =>
+          withRoute(s, {
+            ...s.route,
+            distance: clamp(n, 0, Math.max(2000, s.route.distance)),
+          }),
+        ),
       setSpeed: (n) => set((s) => ({ route: { ...s.route, speed: clamp(n, 0, 100) } })),
       setHours: (n) => set((s) => withRoute(s, { ...s.route, hours: clamp(n, 0, 999) })),
       // Deliberately unclamped — see normalizeHoursMinutes, applied on commit via reconcilePlan.

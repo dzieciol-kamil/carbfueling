@@ -93,6 +93,14 @@ describe('rescaling the plan when the distance domain moves', () => {
     expect(useAppStore.getState().fills[0]).toMatchObject({ from: 17, to: 34 });
   });
 
+  test('a GPX route over 2000 km steps by what was asked, not down to 2000', () => {
+    useAppStore.setState({ route: route({ distance: 3400 }), fills: [] });
+    useAppStore.getState().setDistance(3399);
+    expect(useAppStore.getState().route.distance).toBe(3399);
+    useAppStore.getState().setDistance(5000);
+    expect(useAppStore.getState().route.distance).toBe(3399);
+  });
+
   test('typing digit by digit lands where the finished number would', () => {
     // "100" overtyped as "50" passes through 5 (and an empty field, committed as 0). Scaling
     // composes, so those transient values cost nothing — unlike the clamping this replaced.

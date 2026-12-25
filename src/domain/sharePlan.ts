@@ -1,5 +1,6 @@
 import { LANGS } from '../i18n/strings';
 import { clampWeightKg } from './fuel';
+import { MAX_ROUTE_KM } from './gpx';
 import { foodName } from './printSheet';
 import type { SettingsExportData } from './settingsExport';
 import type {
@@ -54,8 +55,8 @@ export const SHARE_CONTAINER_DEFLATE = 1;
 
 // A shared link is untrusted input from the address bar, so every list is bounded
 // before anything renders it — same reasoning as MAX_IMPORT_ARRAY_LENGTH in
-// settingsExport.ts, with a tighter bound because a URL cannot legitimately be long.
-const MAX_SHARED_ARRAY_LENGTH = 200;
+// settingsExport.ts, and the same bound: a 5000 km ride needs over 200 fills.
+const MAX_SHARED_ARRAY_LENGTH = 500;
 
 interface Limit {
   readonly min: number;
@@ -74,7 +75,7 @@ interface Limit {
  *  a link that degrades (the 200-character bottle name arrives cut to 60) is far better than
  *  a link that silently does nothing. */
 const LIMITS = {
-  km: { min: 0, max: 2000 },
+  km: { min: 0, max: MAX_ROUTE_KM },
   speed: { min: 0, max: 100 },
   hours: { min: 0, max: 999 },
   minutes: { min: 0, max: 1440 },

@@ -1,5 +1,6 @@
 import { LANGS, type Lang } from '../i18n/strings';
 import { clampWeightKg } from './fuel';
+import { MAX_ROUTE_KM } from './gpx';
 import type {
   Content,
   Fill,
@@ -124,7 +125,7 @@ function isValidRoute(v: unknown): v is RouteInput {
   if (v.mode !== 'route' && v.mode !== 'time') return false;
   if (v.sport !== undefined && v.sport !== 'cycling' && v.sport !== 'running') return false;
   if (
-    !isInRange(v.distance, 0, 2000) ||
+    !isInRange(v.distance, 0, MAX_ROUTE_KM) ||
     !isInRange(v.speed, 0, 100) ||
     !isInRange(v.weight, 20, 300) ||
     !isInRange(v.hours, 0, 999) ||

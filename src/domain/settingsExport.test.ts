@@ -9,6 +9,7 @@ import {
   type SettingsExportData,
 } from './settingsExport';
 import { WEIGHT_MAX_KG, WEIGHT_MIN_KG } from './fuel';
+import { MAX_ROUTE_KM } from './gpx';
 import type { FoodLibEntry } from './types';
 
 function makeData(overrides: Partial<SettingsExportData> = {}): SettingsExportData {
@@ -126,11 +127,17 @@ describe('settingsExport', () => {
     }
   });
 
+  test('reads back a plan from a GPX longer than the 2000 km the distance field takes', () => {
+    const data = makeData({ route: { ...makeData().route, distance: 3400 } });
+    const result = parseSettingsImport(serializeSettingsExport(buildSettingsExport(data)));
+    expect(result.ok && result.data.route.distance).toBe(3400);
+  });
+
   test('rejects a route with out-of-range numeric fields', () => {
     const file = buildSettingsExport(makeData());
     const badRoutes = [
       { ...file.data.route, distance: -1 },
-      { ...file.data.route, distance: 2001 },
+      { ...file.data.route, distance: MAX_ROUTE_KM + 1 },
       { ...file.data.route, speed: -1 },
       { ...file.data.route, speed: 101 },
       { ...file.data.route, weight: 19 },
