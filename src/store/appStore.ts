@@ -42,6 +42,12 @@ import {
   type XUnit,
 } from '../domain/types';
 
+/** The language of the page's own `<html lang>`, when it is one of ours (see `merge` below). */
+function pageLang(): Lang | undefined {
+  const attrLang = typeof document !== 'undefined' ? document.documentElement.lang : '';
+  return LANGS.includes(attrLang as Lang) ? (attrLang as Lang) : undefined;
+}
+
 function defaultLang(): Lang {
   const browserLang = typeof navigator !== 'undefined' ? navigator.language.toLowerCase() : '';
   // Add a `case` here, not a new branch, when a language ships — `default` (English) covers
@@ -314,6 +320,7 @@ export const PLAN_DOC_KEYS = [
   'combinedFillIds',
 ] as const;
 type PlanDocKey = (typeof PLAN_DOC_KEYS)[number];
+const LIST_KEYS = ['gear', 'fills', 'foods', 'shops', 'foodLib', 'combinedFillIds'] as const;
 export type PlanDoc = Pick<AppState, PlanDocKey>;
 
 /**
@@ -483,7 +490,8 @@ export const useAppStore = create<AppState>()(
       combinedFillIds: defaultCombinedFillIds,
       preTourDoc: null,
       ui: {
-        lang: defaultLang(),
+        // `merge` applies the page's language too, but never runs on a save that cannot be parsed.
+        lang: pageLang() ?? defaultLang(),
         viewMode: 'auto',
         autoView: defaultAutoView(),
         themeMode: 'auto',
@@ -1156,11 +1164,16 @@ export const useAppStore = create<AppState>()(
         // the translation's language. Accepting it unchecked would put e.g. `fr` into ui.lang,
         // which nextLangPath() then pushes into the address bar as /fr/planner/ — a URL that
         // 404s on reload — and merge's result goes straight back to localStorage, so it sticks.
-        const attrLang = typeof document !== 'undefined' ? document.documentElement.lang : '';
-        const htmlLang = LANGS.includes(attrLang as Lang) ? (attrLang as Lang) : undefined;
+        const htmlLang = pageLang();
+        // A damaged save must not leave a blank page on every visit, so a list that is not a list
+        // falls back to the default.
+        const lists = Object.fromEntries(
+          LIST_KEYS.filter((k) => !Array.isArray(persisted?.[k])).map((k) => [k, currentState[k]]),
+        );
         return {
           ...currentState,
           ...persisted,
+          ...lists,
           route: { ...currentState.route, ...persisted?.route },
           // Deep-merge mix so fields added after a user's data was already persisted (e.g.
           // citricSource) fall back to the current default instead of coming back undefined.
