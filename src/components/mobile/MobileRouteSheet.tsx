@@ -66,6 +66,8 @@ export function MobileRouteSheet() {
   const lang = useAppStore((s) => s.ui.lang);
   const setDistance = useAppStore((s) => s.setDistance);
   const setSpeed = useAppStore((s) => s.setSpeed);
+  const setHours = useAppStore((s) => s.setHours);
+  const setMinutes = useAppStore((s) => s.setMinutes);
   const setSport = useAppStore((s) => s.setSport);
   const setPreMealCarbs = useAppStore((s) => s.setPreMealCarbs);
   const setPreMealMinutes = useAppStore((s) => s.setPreMealMinutes);
@@ -151,36 +153,61 @@ export function MobileRouteSheet() {
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-          <MobileStepper
-            label={strings.distance + ' (km)'}
-            value={route.distance}
-            min={0}
-            max={600}
-            smallStep={1}
-            bigStep={5}
-            onChange={setDistance}
-          />
-          {route.sport === 'running' ? (
-            <MobileStepper
-              label={strings.pace}
-              value={paceSec}
-              min={150}
-              max={900}
-              smallStep={5}
-              bigStep={30}
-              format={(v) => Math.floor(v / 60) + ':' + String(v % 60).padStart(2, '0')}
-              onChange={(totalSec) => setSpeed(paceToSpeed(0, totalSec))}
-            />
+          {route.mode === 'time' ? (
+            <>
+              <MobileStepper
+                label={strings.hours}
+                value={route.hours}
+                min={0}
+                max={999}
+                smallStep={1}
+                bigStep={5}
+                onChange={setHours}
+              />
+              <MobileStepper
+                label={strings.minutes}
+                value={route.minutes}
+                min={0}
+                max={59}
+                smallStep={1}
+                bigStep={5}
+                onChange={setMinutes}
+              />
+            </>
           ) : (
-            <MobileStepper
-              label={strings.speed + ' (km/h)'}
-              value={route.speed}
-              min={8}
-              max={50}
-              smallStep={1}
-              bigStep={5}
-              onChange={setSpeed}
-            />
+            <>
+              <MobileStepper
+                label={strings.distance + ' (km)'}
+                value={route.distance}
+                min={0}
+                max={600}
+                smallStep={1}
+                bigStep={5}
+                onChange={setDistance}
+              />
+              {route.sport === 'running' ? (
+                <MobileStepper
+                  label={strings.pace}
+                  value={paceSec}
+                  min={150}
+                  max={900}
+                  smallStep={5}
+                  bigStep={30}
+                  format={(v) => Math.floor(v / 60) + ':' + String(v % 60).padStart(2, '0')}
+                  onChange={(totalSec) => setSpeed(paceToSpeed(0, totalSec))}
+                />
+              ) : (
+                <MobileStepper
+                  label={strings.speed + ' (km/h)'}
+                  value={route.speed}
+                  min={8}
+                  max={50}
+                  smallStep={1}
+                  bigStep={5}
+                  onChange={setSpeed}
+                />
+              )}
+            </>
           )}
 
           <div style={sectionTitleStyle}>{strings.routeSheetPreStart}</div>
