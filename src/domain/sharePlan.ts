@@ -55,8 +55,8 @@ export const SHARE_CONTAINER_DEFLATE = 1;
 
 // A shared link is untrusted input from the address bar, so every list is bounded
 // before anything renders it — same reasoning as MAX_IMPORT_ARRAY_LENGTH in
-// settingsExport.ts, with a tighter bound because a URL cannot legitimately be long.
-const MAX_SHARED_ARRAY_LENGTH = 200;
+// settingsExport.ts, and the same bound: a 5000 km ride needs over 200 fills.
+const MAX_SHARED_ARRAY_LENGTH = 500;
 
 interface Limit {
   readonly min: number;

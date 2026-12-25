@@ -211,6 +211,17 @@ describe('encode/decode round trip', () => {
     expect(decoded.fills[0]).toMatchObject({ from: 2500, to: 3400 });
   });
 
+  test('a very long ride with over 200 fills still opens', async () => {
+    const data = baseData();
+    data.fills = Array.from({ length: 400 }, (_, i) => ({
+      ...data.fills[0],
+      fid: i + 1,
+      from: i * 10,
+      to: i * 10 + 10,
+    }));
+    expect((await roundTrip(buildSharedPlan(data, true))).fills).toHaveLength(400);
+  });
+
   test('preserves non-ASCII names', async () => {
     const decoded = await roundTrip(buildSharedPlan(baseData(), true));
     expect(decoded.gear[1].name).toBe('Flask ż');
