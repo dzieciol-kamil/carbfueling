@@ -19,6 +19,24 @@ describe('countedNoun', () => {
   });
 });
 
+describe('hydration chart note', () => {
+  // The chart draws the absorption limit dotted; the dashed line is sweat loss.
+  test('calls the absorption limit line dotted in every language', () => {
+    const dotted = {
+      pl: 'kropkowana',
+      en: 'dotted',
+      de: 'gepunktete',
+      es: 'punteada',
+      it: 'punteggiata',
+    };
+    const dashed = /przerywan|dashed|gestrichelt|discontinua|tratteggiat/;
+    for (const lang of LANGS) {
+      expect(STR[lang].capNoteFluid, lang).toContain(dotted[lang]);
+      expect(STR[lang].capNoteFluid, lang).not.toMatch(dashed);
+    }
+  });
+});
+
 describe('tour copy', () => {
   // Plan 2.2: a tour card is read in passing, over the thing it points at — each step's body
   // stays short enough to take in at a glance.

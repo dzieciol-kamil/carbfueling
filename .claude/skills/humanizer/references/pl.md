@@ -443,7 +443,7 @@ The app's own labels from `strings.ts`. When prose names this element of the app
 
 <!-- Generated from src/content/glossary.ts by `node scripts/gen-glossary.mjs`; do not edit. -->
 
-- **Limit wchłaniania** (`legCap`): the absorption limit, the dashed line on the carb chart (legend, summary card). Never: `sufit\p{L}* wchłaniania` (regex, checked by the tests).
+- **Limit wchłaniania** (`legCap`): the absorption limit, the dotted line on the carb chart (legend, summary card). Never: `sufit\p{L}* wchłaniania` (regex, checked by the tests).
 - **Zapotrzebowanie** (`need`): the requirement line, what you need per hour (chart legend).
 - **Wchłonięte** (`absorbed`): the absorbed line, what the gut actually takes in (chart legend).
 - **Niedobór** (`chartHelpDeficitLabel`): the deficit, hours where you absorb less than you need (chart help).

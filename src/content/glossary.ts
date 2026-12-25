@@ -38,10 +38,10 @@ function uiTerm(
 }
 
 const ABSORPTION_LIMIT =
-  'the absorption limit, the dashed line on the carb chart (legend, summary card)';
+  'the absorption limit, the dotted line on the carb chart (legend, summary card)';
 
 export const GLOSSARY: GlossaryEntry[] = [
-  // The chart's dashed line and its legend (legCap / tCap / capNote).
+  // The chart's dotted line and its legend (legCap / tCap / capNote).
   {
     lang: 'pl',
     concept: ABSORPTION_LIMIT,

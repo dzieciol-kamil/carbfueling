@@ -73,3 +73,44 @@ describe('parseGpxXml', () => {
     expect(largeMs).toBeLessThan(Math.max(smallMs * 25, 200));
   });
 });
+
+describe('parseGpxXml on valid files written another way', () => {
+  const wrap = (body: string) =>
+    `<?xml version="1.0"?><gpx><trk><trkseg>${body}</trkseg></trk></gpx>`;
+
+  test('reads points without elevation written as self-closing tags', () => {
+    const xml = wrap(
+      linePoints(8)
+        .map((p) => `<trkpt lat="${p.lat}" lon="${p.lon}"/>`)
+        .join(''),
+    );
+    expect(parseGpxXml(xml).distanceKm).toBeCloseTo(parseGpxXml(trkGpx(linePoints(8))).distanceKm);
+  });
+
+  test('a self-closing point does not swallow the one after it', () => {
+    const [first, ...rest] = linePoints(9);
+    const xml = wrap(
+      `<trkpt lat="${first.lat}" lon="${first.lon}" />` +
+        rest
+          .map((p) => `<trkpt lat="${p.lat}" lon="${p.lon}"><ele>${p.ele}</ele></trkpt>`)
+          .join(''),
+    );
+    expect(parseGpxXml(xml).distanceKm).toBeCloseTo(parseGpxXml(trkGpx(linePoints(9))).distanceKm);
+  });
+
+  test('reads attributes in single quotes', () => {
+    const xml = trkGpx(linePoints(8)).replace(/"/g, "'");
+    expect(parseGpxXml(xml)).toEqual(parseGpxXml(trkGpx(linePoints(8))));
+  });
+
+  test('a point without elevation takes the last known one instead of dropping to sea level', () => {
+    const points = linePoints(10).map((p) => ({ ...p, ele: 500 }));
+    const xml = trkGpx(points)
+      .split('\n')
+      .map((line, i) => (i === 0 || i === 5 ? line.replace(/<ele>.*<\/ele>/, '') : line))
+      .join('\n');
+    const { ele } = parseGpxXml(xml);
+    expect(Math.min(...ele)).toBe(500);
+    expect(Math.max(...ele)).toBe(500);
+  });
+});

@@ -165,7 +165,11 @@ export function bestGapSpan(
   if (!gapsArr.length) return null;
   const best = gapsArr.slice().sort((a, b) => b[1] - b[0] - (a[1] - a[0]))[0];
   const span = Math.min(best[1] - best[0], Math.max(20, Math.round(distanceKm * 0.28)));
-  return { from: Math.round(best[0]), to: Math.round(best[0] + span) };
+  // Whole km, but never past the gap itself: its ends are fractional after a route is rescaled.
+  return {
+    from: Math.max(best[0], Math.round(best[0])),
+    to: Math.min(best[1], Math.round(best[0] + span)),
+  };
 }
 
 export function dragGelPart(

@@ -1,5 +1,6 @@
 import { useRef, useState, type CSSProperties } from 'react';
 import { carbsFill, dist, partArray, rangeLabel } from '../../domain/fuel';
+import { foodName } from '../../domain/printSheet';
 import type { Content } from '../../domain/types';
 import { t } from '../../i18n/strings';
 import { useAppStore } from '../../store/appStore';
@@ -48,6 +49,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
   const gear = useAppStore((s) => s.gear);
   const fills = useAppStore((s) => s.fills);
   const foods = useAppStore((s) => s.foods);
+  const foodLib = useAppStore((s) => s.foodLib);
   const shops = useAppStore((s) => s.shops);
   const updateShop = useAppStore((s) => s.updateShop);
   const removeShop = useAppStore((s) => s.removeShop);
@@ -183,7 +185,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
             {n <= 1 ? (
               <>
                 <MobileStepper
-                  label="od"
+                  label={strings.stepFrom}
                   value={fill.from}
                   min={0}
                   max={distanceKm - (fill.to - fill.from)}
@@ -203,7 +205,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
                   }}
                 />
                 <MobileStepper
-                  label="do"
+                  label={strings.stepTo}
                   value={fill.to}
                   min={fill.from + 1}
                   max={rightBound}
@@ -221,7 +223,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
                   return (
                     <MobileStepper
                       key={k}
-                      label={'od (porcja 1)'}
+                      label={`${strings.stepFrom} (${strings.stepPortion} 1)`}
                       value={fill.from}
                       min={0}
                       max={distanceKm - (fill.to - fill.from)}
@@ -251,7 +253,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
                   return (
                     <MobileStepper
                       key={k}
-                      label={'do (porcja ' + n + ')'}
+                      label={`${strings.stepTo} (${strings.stepPortion} ${n})`}
                       value={fill.to}
                       min={fill.from + 0.5}
                       max={rightBound}
@@ -408,7 +410,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
             </label>
 
             <MobileStepper
-              label="na"
+              label={strings.stepAt}
               value={shop.at}
               min={0}
               max={distanceKm}
@@ -461,7 +463,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
           }}
         />
         <span style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ fontSize: 13, fontWeight: 600 }}>{food.name}</div>
+          <div style={{ fontSize: 13, fontWeight: 600 }}>{foodName(food, foodLib, lang)}</div>
           <div
             style={{
               fontFamily: "'JetBrains Mono', monospace",
@@ -498,7 +500,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
           {food.cont ? (
             <>
               <MobileStepper
-                label="na"
+                label={strings.stepAt}
                 value={food.from}
                 min={0}
                 max={distanceKm - (food.to - food.from)}
@@ -507,7 +509,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
                 onChange={(from) => updateFood(food.id, { from, to: from + (food.to - food.from) })}
               />
               <MobileStepper
-                label="do"
+                label={strings.stepTo}
                 value={food.to}
                 min={food.from + 1}
                 max={distanceKm}
@@ -518,7 +520,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
             </>
           ) : (
             <MobileStepper
-              label="na"
+              label={strings.stepAt}
               value={food.from}
               min={0}
               max={distanceKm}

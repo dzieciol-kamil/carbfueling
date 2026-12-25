@@ -57,7 +57,8 @@ moved, trust the filesystem over this file and update it.
     `ORACLE=1`); `exhaustive.measure.test.ts` (timing probe for `improve()` on the 194km pacing
     ride, run with `MEASURE=1`).
   - `combinedRefill.ts` — combined stop/refill logic.
-  - `printSheet.ts` — printable one-page plan (schedule strip + bottle recipes).
+  - `printSheet.ts` — printable one-page plan (schedule strip + bottle recipes); also `foodName`, the
+    name the UI shows for a placed product.
   - `gpx.ts` — GPX file parsing.
   - `dragMath.ts` — drag-and-drop geometry for lanes/timeline.
   - `laneLayout.ts` — lane layout calculations.
@@ -106,6 +107,7 @@ moved, trust the filesystem over this file and update it.
     opens a short action menu, `planIcons.tsx` — the Planning row's shared icons, etc.).
   - `Header.tsx`, `Footer.tsx`, `SummaryCards.tsx`, `FoodLibraryChips.tsx`, `RoutePanel.tsx`,
     `SharedPlanPrompt.tsx`, `usePlanFileTransfer.ts` — top-level shared components.
+    `foodRename.test.tsx` — renaming a product, in both food libraries (desktop and phone).
 - `content/` — **content checks over the site copy** (issue #152), framework-free and loadable by plain Node:
   `extract.ts` (visible text, numbers, links, images, sources lines from a TSX content file),
   `policy.ts` (per-language quote/dash/form-of-address rules), `glossary.ts` (canonical UI terms from

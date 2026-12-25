@@ -1502,3 +1502,54 @@ describe('migrate: tourSeen -> onboardingVersion (v6 -> v7)', () => {
     expect(ui(migrate({ ui: { tourSeen: false } }, 6)).onboardingVersion).toBe(0);
   });
 });
+
+describe('addFillInGap on a route that is not a whole number of km', () => {
+  test('the new fill stays inside the free stretch', () => {
+    useAppStore.setState({
+      ...initialState,
+      route: { ...initialState.route, mode: 'route', distance: 15.6, speed: 25 },
+      fills: [],
+    });
+    useAppStore.getState().addFillInGap('g1');
+    expect(useAppStore.getState().fills[0]).toMatchObject({ from: 0, to: 15.6 });
+
+    useAppStore.setState({
+      route: { ...initialState.route, mode: 'route', distance: 30, speed: 25 },
+      fills: [{ fid: 1, gid: 'g1', content: 'izo', from: 0, to: 10.4 }],
+    });
+    useAppStore.getState().addFillInGap('g1');
+    expect(useAppStore.getState().fills[1].from).toBe(10.4);
+  });
+});
+
+describe('damaged localStorage', () => {
+  const merge = useAppStore.persist.getOptions().merge!;
+
+  test.each(['gear', 'fills', 'foods', 'shops', 'foodLib', 'combinedFillIds'] as const)(
+    '%s that is not a list falls back to the default instead of crashing the app',
+    (key) => {
+      for (const broken of [null, {}, 'x']) {
+        const merged = merge({ [key]: broken }, initialState) as typeof initialState;
+        expect(merged[key]).toEqual(initialState[key]);
+      }
+      expect((merge({ [key]: [] }, initialState) as typeof initialState)[key]).toEqual([]);
+    },
+  );
+
+  test('a save that cannot be parsed keeps the language of the page', async () => {
+    vi.resetModules();
+    vi.stubGlobal('document', { documentElement: { lang: 'pl' } });
+    vi.stubGlobal('localStorage', {
+      getItem: () => '{not json',
+      setItem: () => {},
+      removeItem: () => {},
+    });
+    try {
+      const fresh = await import('./appStore');
+      expect(fresh.useAppStore.getState().ui.lang).toBe('pl');
+    } finally {
+      vi.unstubAllGlobals();
+      vi.resetModules();
+    }
+  });
+});

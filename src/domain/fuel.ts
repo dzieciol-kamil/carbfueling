@@ -192,7 +192,7 @@ function tier(pct: number, targetPct: number, shortPct: number): CoverageStatus 
  * carbs and water each get their own numbers, but neither layout gets to invent its own.
  *
  * Takes the realised delivery rate (g/h — `PlanSummary.carbRateGph`) and the rider's own target
- * rate (g/h — `PlanSummary.carbTargetGph`, itself already shaped by duration/intensity/weight),
+ * rate (g/h — `PlanSummary.carbTargetGph`, itself already shaped by sport, duration and intensity),
  * mirroring `hydrationStatus`'s (value, context) shape. Graded against `min(targetGph,
  * CARB_PLATEAU_GPH)` — see that constant for why a flat absolute floor and a flat percent-of-target
  * both failed live tests before this. Below 1h the rate doesn't get graded at all.

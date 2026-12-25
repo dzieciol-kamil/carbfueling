@@ -358,6 +358,11 @@ export function MobileRouteSheet() {
               </button>
             )}
           </div>
+          {route.gpxError && (
+            <p role="alert" style={{ margin: 0, fontSize: 11, color: 'var(--food)' }}>
+              {strings.gpxBad}
+            </p>
+          )}
           {hasTrack && (
             <p style={{ margin: 0, fontSize: 11, color: 'var(--muted-3)' }}>
               {strings.routeSheetGpxNote}
