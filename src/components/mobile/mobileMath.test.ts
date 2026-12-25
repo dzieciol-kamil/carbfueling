@@ -27,6 +27,15 @@ describe('clampStepValue', () => {
   it('clamps at the max', () => {
     expect(clampStepValue(98, 5, 0, 100)).toBe(100);
   });
+  // A GPX file or the desktop view can set a value the stepper itself does not reach.
+  it('never jumps back to the max from a value above it', () => {
+    expect(clampStepValue(800, 1, 0, 600)).toBe(800);
+    expect(clampStepValue(800, -1, 0, 600)).toBe(799);
+  });
+  it('never jumps up to the min from a value below it', () => {
+    expect(clampStepValue(5, -1, 8, 50)).toBe(5);
+    expect(clampStepValue(0, 1, 8, 50)).toBe(8);
+  });
 });
 
 describe('clampGelPortion', () => {
