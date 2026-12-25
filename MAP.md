@@ -57,7 +57,8 @@ moved, trust the filesystem over this file and update it.
     `ORACLE=1`); `exhaustive.measure.test.ts` (timing probe for `improve()` on the 194km pacing
     ride, run with `MEASURE=1`).
   - `combinedRefill.ts` — combined stop/refill logic.
-  - `printSheet.ts` — printable one-page plan (schedule strip + bottle recipes).
+  - `printSheet.ts` — printable one-page plan (schedule strip + bottle recipes); also `foodName`, the
+    name the UI shows for a placed product.
   - `gpx.ts` — GPX file parsing.
   - `dragMath.ts` — drag-and-drop geometry for lanes/timeline.
   - `laneLayout.ts` — lane layout calculations.

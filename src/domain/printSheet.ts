@@ -93,7 +93,9 @@ export function vesselLabels(gear: Vessel[]): Map<string, string> {
   return labels;
 }
 
-function foodName(item: FoodItem, foodLib: FoodLibEntry[], lang: Lang): string {
+/** What the UI calls a placed product: its library name in `lang`, or the name it was placed
+ *  under once it is no longer in the library. */
+export function foodName(item: FoodItem, foodLib: FoodLibEntry[], lang: Lang): string {
   const entry = foodLib.find((x) => x.key === item.key);
   return (entry && (entry[lang] || entry.en)) || item.name || '—';
 }
