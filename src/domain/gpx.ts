@@ -16,16 +16,24 @@ export interface GpxParseResult {
 
 function extractPoints(xml: string, tag: 'trkpt' | 'rtept'): RawPoint[] {
   const points: RawPoint[] = [];
-  const re = new RegExp(`<${tag}\\b([^>]*)>([\\s\\S]*?)</${tag}>`, 'g');
+  // A point with nothing inside it may be written as a self-closing tag.
+  const re = new RegExp(`<${tag}\\b([^>]*?)(?:/>|>([\\s\\S]*?)</${tag}>)`, 'g');
   let m: RegExpExecArray | null;
   while ((m = re.exec(xml))) {
     const attrs = m[1];
-    const body = m[2];
-    const lat = parseFloat(attrs.match(/\blat="([-0-9.eE]+)"/)?.[1] ?? '');
-    const lon = parseFloat(attrs.match(/\blon="([-0-9.eE]+)"/)?.[1] ?? '');
+    const body = m[2] ?? '';
+    const lat = parseFloat(attrs.match(/\blat=["']([-0-9.eE]+)["']/)?.[1] ?? '');
+    const lon = parseFloat(attrs.match(/\blon=["']([-0-9.eE]+)["']/)?.[1] ?? '');
     const eleMatch = body.match(/<ele>([^<]*)<\/ele>/);
-    const ele = eleMatch ? parseFloat(eleMatch[1]) || 0 : 0;
+    const ele = eleMatch ? parseFloat(eleMatch[1]) : NaN;
     if (Number.isFinite(lat) && Number.isFinite(lon)) points.push({ lat, lon, ele });
+  }
+  // A point recorded without elevation keeps the last known one; reading it as 0 m would put a
+  // cliff in the profile. A track with no elevation at all is flat.
+  let last = points.find((p) => Number.isFinite(p.ele))?.ele ?? 0;
+  for (const p of points) {
+    if (Number.isFinite(p.ele)) last = p.ele;
+    else p.ele = last;
   }
   return points;
 }
