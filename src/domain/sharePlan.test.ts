@@ -480,6 +480,17 @@ describe('product names across two browsers', () => {
     expect(foods[0].name).toBe('Maurten');
   });
 
+  test("a sender's own product does not turn into the one the recipient adds next", () => {
+    const sender = baseData({ foodLib: [entry('u1', 'Maurten')], foods: [food('u1', 'Maurten')] });
+    const recipient = baseData({ foodLib: [entry('gel', 'Energy gel')], nextFoodKey: 1 });
+    const { foods, nextFoodKey } = sharedPlanToSettingsData(
+      buildSharedPlan(sender, false),
+      recipient,
+    );
+    expect(foods[0].key).not.toBe('u' + nextFoodKey);
+    expect(foods[0].name).toBe('Maurten');
+  });
+
   test('a product both have stays linked to the library, whatever the language', () => {
     const lib = [{ ...entry('gel', 'Energy gel'), pl: 'Żel energetyczny' }];
     const sender = baseData({ foodLib: lib, foods: [food('gel', 'Żel energetyczny')] });

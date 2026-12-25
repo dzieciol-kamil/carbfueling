@@ -391,11 +391,13 @@ export function sharedPlanToSettingsData(
 
 /** Library keys are per browser: `u1` is one product on the sender's side and may be another here,
  *  and a stock product may have been renamed on either side. The app names a placed product after
- *  its library entry, so an entry under the same key but another name must not claim it. */
+ *  its library entry, so an entry under the same key but another name must not claim it. Neither may
+ *  a product the recipient adds later: a `u` key with no entry here is one they have yet to use. */
 function unlinkForeignProduct(food: FoodItem, foodLib: FoodLibEntry[]): FoodItem {
   const entry = foodLib.find((e) => e.key === food.key);
-  if (!entry || LANGS.some((lang) => entry[lang] === food.name)) return food;
-  let key = food.key;
+  const keep = entry ? LANGS.some((lang) => entry[lang] === food.name) : !/^u\d+$/.test(food.key);
+  if (keep) return food;
+  let key = `x-${food.key}`;
   while (foodLib.some((e) => e.key === key)) key = `x-${key}`;
   return { ...food, key: truncate(key, MAX_LEN.foodKey) };
 }
