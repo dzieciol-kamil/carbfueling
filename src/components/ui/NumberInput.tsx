@@ -54,12 +54,15 @@ export function NumberInput({
 }: NumberInputProps) {
   const [text, setText] = useState(display(value, zeroAsEmpty, round));
   const focused = useRef(false);
+  // Bumped on blur so the effect below re-reads `value`: the store may have clamped what was typed
+  // to the value it already had, which changes no prop.
+  const [commits, setCommits] = useState(0);
 
   useEffect(() => {
     if (!focused.current) setText(display(value, zeroAsEmpty, round));
     // round is applied as a pure formatting step, not tracked as a dependency — same pattern
     // already used here for onChange, which isn't tracked either.
-  }, [value, zeroAsEmpty]);
+  }, [value, zeroAsEmpty, commits]);
 
   return (
     <input
@@ -87,6 +90,7 @@ export function NumberInput({
         setText(display(committed, zeroAsEmpty, round));
         if (committed !== value) onChange(committed);
         onCommit?.();
+        setCommits((c) => c + 1);
       }}
     />
   );
