@@ -341,7 +341,7 @@ describe('decodeSharedPlan rejects bad input', () => {
 
   test('rejects an over-long list', async () => {
     const plan = buildSharedPlan(baseData(), true);
-    const many = Array.from({ length: 300 }, (_, i) => ({ id: i, at: 1, name: 'x' }));
+    const many = Array.from({ length: 501 }, (_, i) => ({ id: i, at: 1, name: 'x' }));
     expect(await decodeSharedPlan(await encodeSharedPlan({ ...plan, shops: many }))).toBeNull();
   });
 });
