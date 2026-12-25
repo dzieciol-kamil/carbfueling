@@ -373,6 +373,11 @@ export function withColaAtStop(foodLib: FoodLibEntry[]): FoodLibEntry[] {
   );
 }
 
+/** A name the rider typed is theirs in every language, so a rename replaces all the translations. */
+export function foodNameInAllLangs(name: string): Record<Lang, string> {
+  return Object.fromEntries(LANGS.map((lang) => [lang, name])) as Record<Lang, string>;
+}
+
 export const DEFAULT_FOOD_LIB: FoodLibEntry[] = [
   {
     key: 'gel',
