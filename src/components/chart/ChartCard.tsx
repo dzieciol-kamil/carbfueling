@@ -252,7 +252,7 @@ export function ChartCard() {
           style={{
             width: SIDE_COL_W,
             flex: `0 0 ${SIDE_COL_W}px`,
-            height: CHART_HEIGHT,
+            minHeight: CHART_HEIGHT,
             display: 'flex',
             flexDirection: 'column',
           }}
@@ -279,7 +279,15 @@ export function ChartCard() {
               bottom regardless of how tall the prose above ends up (varies by yMode/lang) —
               the help button used to sit here absolutely positioned on its own; now it sits
               below the legend it used to overlap. */}
-          <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 10 }}>
+          <div
+            style={{
+              marginTop: 'auto',
+              paddingTop: 8,
+              display: 'flex',
+              flexDirection: 'column',
+              gap: 10,
+            }}
+          >
             <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
               <span style={legendItemStyle}>
                 <span style={{ width: 14, height: 3, borderRadius: 2, background: legMainColor }} />

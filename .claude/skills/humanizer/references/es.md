@@ -316,7 +316,7 @@ The app's own labels from `strings.ts`. When prose names this element of the app
 
 <!-- Generated from src/content/glossary.ts by `node scripts/gen-glossary.mjs`; do not edit. -->
 
-- **Límite de absorción** (`legCap`): the absorption limit, the dashed line on the carb chart (legend, summary card). Never: `techos? de absorción` (regex, checked by the tests).
+- **Límite de absorción** (`legCap`): the absorption limit, the dotted line on the carb chart (legend, summary card). Never: `techos? de absorción` (regex, checked by the tests).
 - **Necesidad** (`need`): the requirement line, what you need per hour (chart legend).
 - **Absorbido** (`absorbed`): the absorbed line, what the gut actually takes in (chart legend).
 - **Déficit** (`chartHelpDeficitLabel`): the deficit, hours where you absorb less than you need (chart help).

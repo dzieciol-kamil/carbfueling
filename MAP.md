@@ -106,6 +106,7 @@ moved, trust the filesystem over this file and update it.
     opens a short action menu, `planIcons.tsx` — the Planning row's shared icons, etc.).
   - `Header.tsx`, `Footer.tsx`, `SummaryCards.tsx`, `FoodLibraryChips.tsx`, `RoutePanel.tsx`,
     `SharedPlanPrompt.tsx`, `usePlanFileTransfer.ts` — top-level shared components.
+    `foodRename.test.tsx` — renaming a product, in both food libraries (desktop and phone).
 - `content/` — **content checks over the site copy** (issue #152), framework-free and loadable by plain Node:
   `extract.ts` (visible text, numbers, links, images, sources lines from a TSX content file),
   `policy.ts` (per-language quote/dash/form-of-address rules), `glossary.ts` (canonical UI terms from

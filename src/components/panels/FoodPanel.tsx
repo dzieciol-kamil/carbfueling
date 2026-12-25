@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { t } from '../../i18n/strings';
-import { useAppStore } from '../../store/appStore';
+import { foodNameInAllLangs, useAppStore } from '../../store/appStore';
 import { NumberInput } from '../ui/NumberInput';
 import { PanelShell } from './PanelShell';
 
@@ -103,9 +103,7 @@ export function FoodPanel() {
             <input
               type="text"
               value={entry[lang] || entry.en}
-              onChange={(e) =>
-                updateFoodLibEntry(entry.key, { pl: e.target.value, en: e.target.value })
-              }
+              onChange={(e) => updateFoodLibEntry(entry.key, foodNameInAllLangs(e.target.value))}
               style={textInputStyle}
             />
             <span style={numberFieldStyle}>

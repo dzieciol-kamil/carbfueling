@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { t } from '../../i18n/strings';
-import { useAppStore } from '../../store/appStore';
+import { foodNameInAllLangs, useAppStore } from '../../store/appStore';
 import { NumberInput } from '../ui/NumberInput';
 
 const fieldWrapStyle: CSSProperties = {
@@ -101,7 +101,7 @@ export function MobileFoodLibrary() {
                   type="text"
                   value={entry[lang] || entry.en}
                   onChange={(e) =>
-                    updateFoodLibEntry(entry.key, { pl: e.target.value, en: e.target.value })
+                    updateFoodLibEntry(entry.key, foodNameInAllLangs(e.target.value))
                   }
                   style={{
                     flex: 1,
