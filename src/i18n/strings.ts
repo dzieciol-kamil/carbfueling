@@ -367,6 +367,11 @@ export interface StringTable {
   addLandmark: string;
   noGap: string;
   noRoomHint: string;
+  /** The stepper labels on a phone plan card; the mobile tour quotes From and To. */
+  stepFrom: string;
+  stepTo: string;
+  stepAt: string;
+  stepPortion: string;
   rateInSegmentSuffix: string;
   eatenOnceLabel: string;
   carbCardTitle: string;
@@ -912,6 +917,10 @@ export const STR: Record<Lang, StringTable> = {
     addLandmark: 'Dodaj punkt orientacyjny',
     noGap: 'brak wolnego odcinka',
     noRoomHint: 'Brak miejsca',
+    stepFrom: 'od',
+    stepTo: 'do',
+    stepAt: 'na',
+    stepPortion: 'porcja',
     rateInSegmentSuffix: ' g/h w tym odcinku',
     eatenOnceLabel: 'zjedzone jednorazowo',
     carbCardTitle: 'Węglowodany',
@@ -1501,6 +1510,10 @@ export const STR: Record<Lang, StringTable> = {
     addLandmark: 'Add landmark',
     noGap: 'no free gap',
     noRoomHint: 'No room',
+    stepFrom: 'from',
+    stepTo: 'to',
+    stepAt: 'at',
+    stepPortion: 'portion',
     rateInSegmentSuffix: ' g/h in this stretch',
     eatenOnceLabel: 'eaten once',
     carbCardTitle: 'Carbs',
@@ -2182,6 +2195,10 @@ export const STR: Record<Lang, StringTable> = {
     addLandmark: 'Orientierungspunkt hinzufügen',
     noGap: 'keine freie Lücke',
     noRoomHint: 'Kein Platz',
+    stepFrom: 'von',
+    stepTo: 'bis',
+    stepAt: 'bei km',
+    stepPortion: 'Portion',
     rateInSegmentSuffix: ' g/h in diesem Abschnitt',
     eatenOnceLabel: 'einmalig gegessen',
     carbCardTitle: 'Kohlenhydrate',
@@ -2777,6 +2794,10 @@ export const STR: Record<Lang, StringTable> = {
     addLandmark: 'Aggiungi punto di riferimento',
     noGap: 'nessuno spazio libero',
     noRoomHint: 'Nessuno spazio',
+    stepFrom: 'da',
+    stepTo: 'a',
+    stepAt: 'al km',
+    stepPortion: 'porzione',
     rateInSegmentSuffix: ' g/h in questo tratto',
     eatenOnceLabel: 'mangiato una volta',
     carbCardTitle: 'Carboidrati',
@@ -3286,6 +3307,10 @@ export const STR: Record<Lang, StringTable> = {
     addLandmark: 'Añadir punto de referencia',
     noGap: 'sin hueco libre',
     noRoomHint: 'Sin sitio',
+    stepFrom: 'desde',
+    stepTo: 'hasta',
+    stepAt: 'en el km',
+    stepPortion: 'porción',
     rateInSegmentSuffix: ' g/h en este tramo',
     eatenOnceLabel: 'de una vez',
     carbCardTitle: 'Carbohidratos',
