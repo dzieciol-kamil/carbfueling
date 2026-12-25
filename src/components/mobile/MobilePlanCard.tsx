@@ -1,5 +1,6 @@
 import { useRef, useState, type CSSProperties } from 'react';
 import { carbsFill, dist, partArray, rangeLabel } from '../../domain/fuel';
+import { foodName } from '../../domain/printSheet';
 import type { Content } from '../../domain/types';
 import { t } from '../../i18n/strings';
 import { useAppStore } from '../../store/appStore';
@@ -48,6 +49,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
   const gear = useAppStore((s) => s.gear);
   const fills = useAppStore((s) => s.fills);
   const foods = useAppStore((s) => s.foods);
+  const foodLib = useAppStore((s) => s.foodLib);
   const shops = useAppStore((s) => s.shops);
   const updateShop = useAppStore((s) => s.updateShop);
   const removeShop = useAppStore((s) => s.removeShop);
@@ -461,7 +463,7 @@ export function MobilePlanCard({ item }: { item: PlanCardItem }) {
           }}
         />
         <span style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ fontSize: 13, fontWeight: 600 }}>{food.name}</div>
+          <div style={{ fontSize: 13, fontWeight: 600 }}>{foodName(food, foodLib, lang)}</div>
           <div
             style={{
               fontFamily: "'JetBrains Mono', monospace",

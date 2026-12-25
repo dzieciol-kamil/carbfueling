@@ -1,10 +1,13 @@
+import { LANGS } from '../i18n/strings';
 import { clampWeightKg } from './fuel';
+import { foodName } from './printSheet';
 import type { SettingsExportData } from './settingsExport';
 import type {
   CitricSource,
   Content,
   Fill,
   FoodItem,
+  FoodLibEntry,
   Intensity,
   MixSettings,
   Mode,
@@ -165,7 +168,9 @@ export function buildSharedPlan(data: SettingsExportData, includeWeight: boolean
       gelParts: clampTo(v.gelParts, LIMITS.gelParts),
     })),
     fills: data.fills.map(boundFill),
-    foods: data.foods.map(boundFood),
+    foods: data.foods.map((f) =>
+      boundFood({ ...f, name: foodName(f, data.foodLib, data.ui.lang) }),
+    ),
     shops: data.shops.map((s) => ({
       ...s,
       at: clampTo(s.at, LIMITS.km),
@@ -363,7 +368,7 @@ export function sharedPlanToSettingsData(
     mix: plan.mix,
     gear: plan.gear,
     fills: plan.fills,
-    foods: plan.foods,
+    foods: plan.foods.map((f) => unlinkForeignProduct(f, base.foodLib)),
     shops: plan.shops,
     foodLib: base.foodLib,
     ui: base.ui,
@@ -382,6 +387,19 @@ export function sharedPlanToSettingsData(
       plan.shops.map((s) => s.id),
     ),
   };
+}
+
+/** Library keys are per browser: `u1` is one product on the sender's side and may be another here,
+ *  and a stock product may have been renamed on either side. The app names a placed product after
+ *  its library entry, so an entry under the same key but another name must not claim it. Neither may
+ *  a product the recipient adds later: a `u` key with no entry here is one they have yet to use. */
+function unlinkForeignProduct(food: FoodItem, foodLib: FoodLibEntry[]): FoodItem {
+  const entry = foodLib.find((e) => e.key === food.key);
+  const keep = entry ? LANGS.some((lang) => entry[lang] === food.name) : !/^u\d+$/.test(food.key);
+  if (keep) return food;
+  let key = `x-${food.key}`;
+  while (foodLib.some((e) => e.key === key)) key = `x-${key}`;
+  return { ...food, key: truncate(key, MAX_LEN.foodKey) };
 }
 
 function liftCounter(current: number, ids: number[]): number {

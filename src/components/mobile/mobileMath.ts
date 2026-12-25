@@ -3,7 +3,12 @@ export function stepperStep(distanceKm: number): number {
 }
 
 export function clampStepValue(value: number, delta: number, min: number, max: number): number {
-  return Math.max(min, Math.min(max, value + delta));
+  const next = Math.max(min, Math.min(max, value + delta));
+  // A value already outside the range (an 800 km GPX on a stepper that ends at 600) must not jump
+  // to the bound: it stays put on the way out and moves by one step on the way back in.
+  if (value > max) return delta > 0 ? value : Math.max(min, value + delta);
+  if (value < min && delta < 0) return value;
+  return next;
 }
 
 export function clampGelPortion(
