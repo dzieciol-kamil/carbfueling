@@ -3,6 +3,11 @@ import type { GpxTrack } from './types';
 const RESAMPLE_POINTS = 400;
 const EARTH_RADIUS_KM = 6371;
 
+/** The longest route a plan can hold: about once around the Earth. The GPX loader, the settings
+ *  file and the share link all use this one number, so a route that loads can also be saved and
+ *  sent. The distance field keeps its own, lower limit for typing. */
+export const MAX_ROUTE_KM = 40000;
+
 interface RawPoint {
   lat: number;
   lon: number;
@@ -50,6 +55,7 @@ export function parseGpxXml(xml: string): GpxParseResult {
 
   const total = cum[cum.length - 1];
   if (!(total > 1)) throw new Error('no distance');
+  if (total > MAX_ROUTE_KM) throw new Error('too long');
 
   const ele: number[] = [];
   for (let i = 0; i <= RESAMPLE_POINTS; i++) {

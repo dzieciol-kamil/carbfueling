@@ -13,6 +13,13 @@ function linePoints(n: number) {
 }
 
 describe('parseGpxXml', () => {
+  test('refuses a track longer than a saved plan can hold', () => {
+    const zigzag = (n: number) =>
+      trkGpx(Array.from({ length: n }, (_, i) => ({ lat: i % 2 ? 80 : -80, lon: 19, ele: 0 })));
+    // Each leg is 160 degrees of latitude, about 17 800 km.
+    expect(() => parseGpxXml(zigzag(8))).toThrow('too long');
+  });
+
   test('resamples elevation to 401 points spanning the track', () => {
     const result = parseGpxXml(trkGpx(linePoints(8)));
     expect(result.ele).toHaveLength(401);

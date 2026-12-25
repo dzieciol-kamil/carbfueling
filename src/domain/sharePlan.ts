@@ -1,4 +1,5 @@
 import { clampWeightKg } from './fuel';
+import { MAX_ROUTE_KM } from './gpx';
 import type { SettingsExportData } from './settingsExport';
 import type {
   CitricSource,
@@ -71,7 +72,7 @@ interface Limit {
  *  a link that degrades (the 200-character bottle name arrives cut to 60) is far better than
  *  a link that silently does nothing. */
 const LIMITS = {
-  km: { min: 0, max: 2000 },
+  km: { min: 0, max: MAX_ROUTE_KM },
   speed: { min: 0, max: 100 },
   hours: { min: 0, max: 999 },
   minutes: { min: 0, max: 1440 },

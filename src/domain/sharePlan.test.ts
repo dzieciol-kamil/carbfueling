@@ -202,6 +202,15 @@ describe('encode/decode round trip', () => {
     expect(await roundTrip(plan)).toEqual(plan);
   });
 
+  test('keeps the distance and positions of a route longer than 2000 km', async () => {
+    const data = baseData();
+    data.route.distance = 3400;
+    data.fills[0] = { ...data.fills[0], from: 2500, to: 3400 };
+    const decoded = await roundTrip(buildSharedPlan(data, true));
+    expect(decoded.route.distance).toBe(3400);
+    expect(decoded.fills[0]).toMatchObject({ from: 2500, to: 3400 });
+  });
+
   test('preserves non-ASCII names', async () => {
     const decoded = await roundTrip(buildSharedPlan(baseData(), true));
     expect(decoded.gear[1].name).toBe('Flask ż');
