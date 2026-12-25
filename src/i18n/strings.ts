@@ -52,8 +52,6 @@ export interface StringTable {
   savedLocally: string;
   canCarry: string;
   gelPartsLabel: string;
-  gearHint: string;
-  settingsHint: string;
   curve: string;
   gutHint: string;
   curveHint: string;
@@ -81,7 +79,6 @@ export interface StringTable {
   tCap: string;
   tGutPeak: string;
   timelineHint: string;
-  dragHint: string;
   addFuel: string;
   removeItem?: string;
   addShopStop: string;
@@ -138,11 +135,7 @@ export interface StringTable {
   tabGear: string;
   tabFood: string;
   tabMe: string;
-  ok: string;
-  low2: string;
-  over: string;
   dip: string;
-  hydOk: string;
   hydLow: string;
   gpx: string;
   gpxNone: string;
@@ -211,7 +204,6 @@ export interface StringTable {
   mixHintMid3: string;
   mixHintLink4: string;
   mixHintPost: string;
-  notes: { title: string; body: string }[];
   ftAboutBody: string;
   ftSources2: string;
   ftPrivacy: string;
@@ -535,10 +527,6 @@ export const STR: Record<Lang, StringTable> = {
     savedLocally: 'Zapisane lokalnie',
     canCarry: 'Może zawierać:',
     gelPartsLabel: 'porcje',
-    gearHint:
-      'Nazwa, pojemność i to, co dany bidon może wozić. Żel dzieli się na tyle porcji, ile tu ustawisz.',
-    settingsHint:
-      'Wszystko zapisuje się w tej przeglądarce (localStorage) — bez konta, bez backendu.',
     curve: 'Planowanie',
     gutHint:
       'To Twój żołądek: górny pasek pokazuje, co w nim zalega i jak szybko się trawi, aż do górnego limitu pojemności.',
@@ -571,8 +559,6 @@ export const STR: Record<Lang, StringTable> = {
     tGutPeak: 'Max w żołądku',
     timelineHint:
       'Podgląd: pozycję, zakres i zawartość każdej dolewki ustawiasz na wykresie powyżej.',
-    dragHint:
-      'Paski nie nachodzą na siebie — w ciasnej luce przeciągany pasek się skraca. Kreski porcji żelu przesuwasz osobno.',
     addFuel: 'Dodaj jedzenie:',
     removeItem: 'Usuń',
     addShopStop: 'Dodaj sklep',
@@ -630,11 +616,7 @@ export const STR: Record<Lang, StringTable> = {
     tabGear: 'Sprzęt',
     tabFood: 'Produkty',
     tabMe: 'Ja',
-    ok: 'Plan pokrywa zapotrzebowanie równomiernie. Największy dołek: ',
-    low2: 'Za mało cukru — dołóż element w drugiej połowie trasy.',
-    over: 'Powyżej zapotrzebowania — ryzyko problemów żołądkowych.',
     dip: ' g poniżej krzywej ok. ',
-    hydOk: 'Płyny pokrywają utratę. Uzupełniaj równomiernie.',
     hydLow: 'Zaplanuj dolewkę lub dodatkowy bidon.',
     gpx: 'Profil GPX',
     gpxNone: 'Brak pliku GPX · płaski profil',
@@ -707,24 +689,6 @@ export const STR: Record<Lang, StringTable> = {
     mixHintLink4: 'dodatek smakowy',
     mixHintPost:
       '. Wartości podajesz na 100 ml, więc z nich liczone są gramy dla każdego napełnienia w planie.',
-    notes: [
-      {
-        title: 'Linia na każdy bidon',
-        body: 'Bidon 720, bidon 610, flask — każdy ma własną linię i nie da się wrzucić żelu do bidonu z izo.',
-      },
-      {
-        title: 'Dolewka po wyczerpaniu',
-        body: 'Napełnienia nie zachodzą na siebie: pasek zatrzymuje się na sąsiedzie, a + wstawia dolewkę w wolnej luce.',
-      },
-      {
-        title: 'Jedzenie osobno',
-        body: 'Banan i żelki mogą się nakładać, piwo zero bierzesz jednorazowo na stacji — dlatego mają własną linię.',
-      },
-      {
-        title: 'Skład na bidon',
-        body: 'Karta „Skład bidonów” liczy gramy maltodekstryny, fruktozy, soli i kwasku dla każdego napełnienia osobno.',
-      },
-    ],
     ftAboutBody:
       'Carb Fueling liczy, ile węglowodanów i płynów zabrać na trasę (z dystansu, tempa i intensywności, a płyny także z wagi i temperatury), a potem rozkłada je na bidony, flaski i jedzenie w czasie. Plan, sprzęt i lista produktów zapisują się w tej przeglądarce.',
     ftPrivacy:
@@ -1132,9 +1096,6 @@ export const STR: Record<Lang, StringTable> = {
     savedLocally: 'Saved locally',
     canCarry: 'Can carry:',
     gelPartsLabel: 'portions',
-    gearHint:
-      'Name, capacity and what this bottle may carry. Gel splits into as many portions as you set here.',
-    settingsHint: 'Everything is stored in this browser (localStorage) — no account, no backend.',
     curve: 'Planning',
     gutHint:
       "This is your stomach: the top strip shows what's sitting in it and how fast it's digesting, up to its capacity limit.",
@@ -1166,8 +1127,6 @@ export const STR: Record<Lang, StringTable> = {
     tCap: 'Absorption limit',
     tGutPeak: 'Peak in stomach',
     timelineHint: "Preview: you set each refill's position, range and contents on the chart above.",
-    dragHint:
-      'Bars never overlap — a dragged bar shortens to fit a tight gap. Gel portion marks drag on their own.',
     addFuel: 'Add food:',
     removeItem: 'Remove',
     addShopStop: 'Add shop stop',
@@ -1225,11 +1184,7 @@ export const STR: Record<Lang, StringTable> = {
     tabGear: 'Gear',
     tabFood: 'Products',
     tabMe: 'Me',
-    ok: 'Intake tracks the requirement evenly. Biggest dip: ',
-    low2: 'Not enough carbs — add an item in the second half.',
-    over: 'Above requirement — risk of stomach trouble.',
     dip: ' g below the curve around ',
-    hydOk: 'Fluids cover the loss. Sip steadily.',
     hydLow: 'Plan a refill or an extra bottle.',
     gpx: 'GPX profile',
     gpxNone: 'No GPX file · flat profile',
@@ -1301,24 +1256,6 @@ export const STR: Record<Lang, StringTable> = {
     mixHintMid3: ', and a ',
     mixHintLink4: 'flavor additive',
     mixHintPost: '. Values are per 100 ml, so per-fill grams in the plan are derived from them.',
-    notes: [
-      {
-        title: 'A lane per bottle',
-        body: 'Big bottle, small bottle, flask — each has its own lane, so gel cannot land in the izo bottle.',
-      },
-      {
-        title: 'Refill once empty',
-        body: 'Fills never overlap: a bar stops at its neighbour and + inserts a refill into a free gap.',
-      },
-      {
-        title: 'Food apart',
-        body: 'Banana and chews may overlap, a zero beer is one stop — hence their own lane.',
-      },
-      {
-        title: 'Per-bottle recipe',
-        body: 'The recipe card computes maltodextrin, fructose, salt and citric grams for every single fill.',
-      },
-    ],
     ftAboutBody:
       'Carb Fueling works out how many carbs and how much fluid to take on a ride (from distance, pace and intensity, plus weight and temperature for fluid), then spreads them across bottles, flasks and food over time. Your plan, gear and product list are saved in this browser.',
     ftPrivacy:
@@ -1721,10 +1658,6 @@ export const STR: Record<Lang, StringTable> = {
     savedLocally: 'Lokal gespeichert',
     canCarry: 'Kann enthalten:',
     gelPartsLabel: 'Portionen',
-    gearHint:
-      'Name, Fassungsvermögen und Inhalt dieser Flasche. Gel wird in so viele Portionen aufgeteilt, wie du hier festlegst.',
-    settingsHint:
-      'Alles wird in diesem Browser gespeichert (localStorage) — kein Konto, kein Backend.',
     curve: 'Planung',
     gutHint:
       'Das ist dein Magen: Der obere Streifen zeigt, was gerade drin liegt und wie schnell es verdaut wird, bis zur Kapazitätsgrenze.',
@@ -1757,8 +1690,6 @@ export const STR: Record<Lang, StringTable> = {
     tGutPeak: 'Max. im Magen',
     timelineHint:
       'Vorschau: Position, Bereich und Inhalt jeder Nachfüllung stellst du oben im Diagramm ein.',
-    dragHint:
-      'Balken überlappen nie — ein gezogener Balken verkürzt sich, wenn die Lücke eng wird. Gel-Portionsmarken lassen sich einzeln verschieben.',
     addFuel: 'Essen hinzufügen:',
     removeItem: 'Entfernen',
     addShopStop: 'Stopp hinzufügen',
@@ -1817,11 +1748,7 @@ export const STR: Record<Lang, StringTable> = {
     tabGear: 'Ausrüstung',
     tabFood: 'Produkte',
     tabMe: 'Ich',
-    ok: 'Die Zufuhr folgt dem Bedarf gleichmäßig. Größter Einbruch: ',
-    low2: 'Zu wenig Kohlenhydrate — füge im zweiten Streckenteil ein Element hinzu.',
-    over: 'Über dem Bedarf — Risiko für Magenprobleme.',
     dip: ' g unter der Kurve bei ca. ',
-    hydOk: 'Die Flüssigkeitszufuhr deckt den Verlust. Gleichmäßig trinken.',
     hydLow: 'Plane eine Nachfüllung oder eine zusätzliche Flasche.',
     gpx: 'GPX-Profil',
     gpxNone: 'Keine GPX-Datei · flaches Profil',
@@ -1893,24 +1820,6 @@ export const STR: Record<Lang, StringTable> = {
     mixHintLink4: 'Geschmackszusatz',
     mixHintPost:
       '. Die Werte gibst du pro 100 ml an, daraus werden die Gramm für jede Füllung im Plan berechnet.',
-    notes: [
-      {
-        title: 'Eine Spur pro Flasche',
-        body: 'Große Flasche, kleine Flasche, Flask — jede hat ihre eigene Spur, Gel kann also nicht in der Izo-Flasche landen.',
-      },
-      {
-        title: 'Nachfüllen, sobald leer',
-        body: 'Füllungen überlappen sich nie: Ein Balken endet an seinem Nachbarn, und + fügt eine Nachfüllung in eine freie Lücke ein.',
-      },
-      {
-        title: 'Essen getrennt',
-        body: 'Banane und Gummibärchen dürfen sich überlappen, ein alkoholfreies Bier nimmst du einmalig an der Station — deshalb haben sie ihre eigene Spur.',
-      },
-      {
-        title: 'Rezept pro Flasche',
-        body: 'Die Karte „Flaschenrezepte“ berechnet Gramm für Maltodextrin, Fruktose, Salz und Säure für jede einzelne Füllung.',
-      },
-    ],
     ftAboutBody:
       'Carb Fueling berechnet, wie viele Kohlenhydrate und wie viel Flüssigkeit auf die Strecke mitzunehmen sind (aus Distanz, Tempo und Intensität, für die Flüssigkeit auch aus Gewicht und Temperatur), und verteilt sie dann zeitlich auf Flaschen, Flasks und Essen. Dein Plan, deine Ausrüstung und deine Produktliste bleiben in diesem Browser gespeichert.',
     ftSources2: 'Schweißverlust: eine Schätzung aus Gewicht, Intensität und Temperatur.',
@@ -2321,10 +2230,6 @@ export const STR: Record<Lang, StringTable> = {
     savedLocally: 'Salvato localmente',
     canCarry: 'Può contenere:',
     gelPartsLabel: 'porzioni',
-    gearHint:
-      'Nome, capacità e cosa può contenere questa borraccia. Il gel si divide in tante porzioni quante ne imposti qui.',
-    settingsHint:
-      'Tutto viene salvato in questo browser (localStorage) — nessun account, nessun server.',
     curve: 'Pianificazione',
     gutHint:
       'Questo è il tuo stomaco: la fascia in alto mostra cosa contiene e quanto velocemente viene digerito, fino al limite di capacità.',
@@ -2357,8 +2262,6 @@ export const STR: Record<Lang, StringTable> = {
     tGutPeak: 'Picco nello stomaco',
     timelineHint:
       'Anteprima: posizione, estensione e contenuto di ogni ricarica si impostano sul grafico sopra.',
-    dragHint:
-      'Le barre non si sovrappongono mai — una barra trascinata si accorcia per stare in uno spazio stretto. I trattini delle porzioni di gel si spostano separatamente.',
     addFuel: 'Aggiungi cibo:',
     removeItem: 'Rimuovi',
     addShopStop: 'Aggiungi tappa',
@@ -2417,11 +2320,7 @@ export const STR: Record<Lang, StringTable> = {
     tabGear: 'Attrezzatura',
     tabFood: 'Prodotti',
     tabMe: 'Io',
-    ok: "L'apporto segue il fabbisogno in modo regolare. Calo maggiore: ",
-    low2: 'Pochi carboidrati — aggiungi un elemento nella seconda metà del percorso.',
-    over: 'Sopra il fabbisogno — rischio di problemi di stomaco.',
     dip: ' g sotto la curva verso ',
-    hydOk: 'I liquidi coprono la perdita. Bevi con regolarità.',
     hydLow: 'Pianifica una ricarica o una borraccia in più.',
     gpx: 'Profilo GPX',
     gpxNone: 'Nessun file GPX · profilo piatto',
@@ -2493,24 +2392,6 @@ export const STR: Record<Lang, StringTable> = {
     mixHintLink4: 'aggiunta di gusto',
     mixHintPost:
       '. I valori sono per 100 ml, da qui vengono calcolati i grammi per ogni ricarica del piano.',
-    notes: [
-      {
-        title: 'Una corsia per ogni borraccia',
-        body: "Borraccia grande, borraccia piccola, flask — ognuna ha la sua corsia, quindi il gel non può finire nella borraccia dell'izo.",
-      },
-      {
-        title: 'Ricarica quando è vuota',
-        body: 'Le ricariche non si sovrappongono mai: una barra si ferma accanto a quella vicina, e + inserisce una ricarica in uno spazio libero.',
-      },
-      {
-        title: 'Cibo a parte',
-        body: 'Banana e caramelle gommose possono sovrapporsi, una birra analcolica la prendi una volta sola al punto di ristoro — per questo hanno una corsia propria.',
-      },
-      {
-        title: 'Ricetta per borraccia',
-        body: 'La scheda «Ricette per borraccia» calcola i grammi di maltodestrine, fruttosio, sale e acido citrico per ogni singola ricarica.',
-      },
-    ],
     ftAboutBody:
       "Carb Fueling calcola quanti carboidrati e quanto liquido portare su un percorso (in base a distanza, ritmo e intensità, e per il liquido anche a peso e temperatura), e poi li distribuisce nel tempo tra borracce, flask e cibo. Il tuo piano, l'attrezzatura e la lista prodotti restano salvati in questo browser.",
     ftPrivacy:
@@ -2920,9 +2801,6 @@ export const STR: Record<Lang, StringTable> = {
     savedLocally: 'Guardado localmente',
     canCarry: 'Puede llevar:',
     gelPartsLabel: 'porciones',
-    gearHint:
-      'Nombre, capacidad y qué puede llevar este bidón. El gel se divide en tantas porciones como indiques aquí.',
-    settingsHint: 'Todo se guarda en este navegador (localStorage) — sin cuenta y sin servidor.',
     curve: 'Planificación',
     gutHint:
       'Este es tu estómago: la franja superior muestra lo que hay en él y a qué ritmo se digiere, hasta su límite de capacidad.',
@@ -2955,8 +2833,6 @@ export const STR: Record<Lang, StringTable> = {
     tGutPeak: 'Pico en el estómago',
     timelineHint:
       'Vista previa: la posición, el tramo y el contenido de cada recarga se ajustan en el gráfico de arriba.',
-    dragHint:
-      'Las barras nunca se solapan — una barra arrastrada se acorta para caber en un hueco estrecho. Las marcas de porciones de gel se arrastran por separado.',
     addFuel: 'Añadir comida:',
     removeItem: 'Eliminar',
     addShopStop: 'Añadir parada en tienda',
@@ -3015,11 +2891,7 @@ export const STR: Record<Lang, StringTable> = {
     tabGear: 'Equipo',
     tabFood: 'Productos',
     tabMe: 'Yo',
-    ok: 'La ingesta sigue la necesidad de forma regular. Mayor bajón: ',
-    low2: 'Faltan carbohidratos — añade algo en la segunda mitad.',
-    over: 'Por encima de la necesidad — riesgo de problemas de estómago.',
     dip: ' g por debajo de la curva hacia ',
-    hydOk: 'Los líquidos cubren la pérdida. Bebe a sorbos de forma constante.',
     hydLow: 'Planifica una recarga o un bidón extra.',
     gpx: 'Perfil GPX',
     gpxNone: 'Sin archivo GPX · perfil llano',
@@ -3092,24 +2964,6 @@ export const STR: Record<Lang, StringTable> = {
     mixHintLink4: 'aditivo de sabor',
     mixHintPost:
       '. Los valores son por 100 ml, así que los gramos de cada llenado del plan se calculan a partir de ellos.',
-    notes: [
-      {
-        title: 'Un carril por bidón',
-        body: 'Bidón grande, bidón pequeño, flask — cada uno tiene su propio carril, así que el gel no puede acabar en el bidón de izo.',
-      },
-      {
-        title: 'Recargar al vaciarse',
-        body: 'Los llenados nunca se solapan: una barra se detiene en la vecina y + inserta una recarga en un hueco libre.',
-      },
-      {
-        title: 'La comida, aparte',
-        body: 'El plátano y las gominolas pueden solaparse, una cerveza sin alcohol es una parada — por eso tienen su propio carril.',
-      },
-      {
-        title: 'Receta por bidón',
-        body: 'La tarjeta de recetas calcula los gramos de maltodextrina, fructosa, sal y cítrico para cada llenado.',
-      },
-    ],
     ftAboutBody:
       'Carb Fueling calcula cuántos carbohidratos y cuánto líquido llevar en una salida (a partir de la distancia, el ritmo y la intensidad, y para el líquido también del peso y la temperatura), y luego los reparte en el tiempo entre bidones, flasks y comida. Tu plan, tu equipo y tu lista de productos se guardan en este navegador.',
     ftPrivacy:
