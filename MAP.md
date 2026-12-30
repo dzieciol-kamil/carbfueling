@@ -39,6 +39,7 @@ moved, trust the filesystem over this file and update it.
 ## src/
 
 - `App.tsx`, `main.tsx` — app entry/root.
+- `conversions.ts`, `conversions.test.ts` — per-page planner events and source labels. Static planner links are tagged by `scripts/renderPage.mjs`. Preserve the query and click guards in `public/count.js` when updating GoatCounter.
 - `urls.ts` — URL/route helpers (language-prefixed routing).
 - `domain/` — **pure calculation logic, no React**, unit-tested (`*.test.ts` next to each file):
   - `fuel.ts` — supply/demand fueling math (the core model).

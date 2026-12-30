@@ -248,3 +248,19 @@ describe('renderLangStub', () => {
     expect(renderLangStub(args)).toContain("script-src 'self'");
   });
 });
+
+describe('conversion labels on static pages', () => {
+  const bodyHtml =
+    '<a href="__BASE__/en/planner/">Plan</a><a href="__BASE__/en/faq/">FAQ</a><a href="__BASE__/en/planner/100km/">100 km</a>';
+  test.each([
+    ['/en/', 'landing'],
+    ['/en/faq/', 'faq'],
+    ['/en/faq/bottle-vs-gel/', 'article'],
+  ])('tags only planner links from %s', (urlPath, kind) => {
+    const args = { ...basePageArgs, bodyHtml, urlPath };
+    const html = renderPage(args);
+    expect(html.match(/data-goatcounter-click=/g)).toHaveLength(2);
+    expect(html).toContain(`data-goatcounter-click="${kind}_planner_click${urlPath.slice(0, -1)}"`);
+    expect(renderPage({ ...args, base: '/preview' })).not.toContain('data-goatcounter-click');
+  });
+});

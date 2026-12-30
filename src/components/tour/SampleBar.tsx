@@ -1,4 +1,6 @@
-import type { CSSProperties } from 'react';
+import { useEffect, type CSSProperties } from 'react';
+import { track } from '../../conversions';
+import { shouldOpenSetup } from '../onboarding/onboardingFlow';
 import { t } from '../../i18n/strings';
 import { useAppStore } from '../../store/appStore';
 import { tourGhostBtn, tourPrimaryBtn } from './tourStyles';
@@ -12,6 +14,31 @@ export function SampleBar({ style }: { style?: CSSProperties }) {
   const lang = useAppStore((s) => s.ui.lang);
   const restorePreTourPlan = useAppStore((s) => s.restorePreTourPlan);
   const dismissSample = useAppStore((s) => s.dismissSample);
+  // The setup dialog opens on a delay after the welcome or tour closes.
+  // Wait for that decision, and for a foreground tab, before counting exposure.
+  const exposed = useAppStore(
+    (s) =>
+      // Saving setup accepts the sample (clearing preTourDoc) but leaves its plan visible.
+      (s.preTourDoc !== null || s.ui.tourDemoFid !== null) &&
+      s.ui.tourStep === null &&
+      !s.ui.distanceIntro &&
+      !s.ui.setupOpen &&
+      !shouldOpenSetup(s.ui.onboardingVersion) &&
+      !s.ui.panel &&
+      !s.ui.routeSheet,
+  );
+  useEffect(() => {
+    if (!exposed) return;
+    const visible = () => {
+      if (document.visibilityState === 'visible') track('sample_visible');
+    };
+    const frame = requestAnimationFrame(visible);
+    document.addEventListener('visibilitychange', visible);
+    return () => {
+      cancelAnimationFrame(frame);
+      document.removeEventListener('visibilitychange', visible);
+    };
+  }, [exposed]);
   if (!active) return null;
   const strings = t(lang);
 

@@ -227,6 +227,21 @@ export function renderPage({
   canonicalOverride,
   langRedirectTargets,
 }) {
+  // React static markup has no runtime handlers. Use the self-hosted counter's
+  // link binding and a build-time source label, never a visitor-supplied URL.
+  if (!base && !noindex && urlPath !== '/') {
+    const kind = urlPath.includes('/faq/')
+      ? urlPath.endsWith('/faq/')
+        ? 'faq'
+        : 'article'
+      : 'landing';
+    const event = kind + '_planner_click';
+    const source = escapeHtml(urlPath.slice(0, -1));
+    bodyHtml = bodyHtml.replace(
+      /<a\b(?=[^>]*\bhref="__BASE__\/[a-z]+\/planner\/)/g,
+      `<a data-goatcounter-click="${event}${source}" data-goatcounter-title="${event}" data-goatcounter-referrer=""`,
+    );
+  }
   const canonical = canonicalOverride ?? `${SITE}${urlPath}`;
   // Every language version of this page, including its own — this is what hreflang and
   // og:locale:alternate both need: the full set, not just "the other one".

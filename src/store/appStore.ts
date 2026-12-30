@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { track } from '../conversions';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import {
   DEFAULT_AUTOPLAN_OPTIONS,
@@ -18,7 +19,7 @@ import {
   scalePlan,
 } from '../domain/dragMath';
 import { startFillOf } from '../domain/combinedRefill';
-import { clampWeightKg, dist, presetTagFor, SPORT_DEFAULT_SPEED } from '../domain/fuel';
+import { clampWeightKg, dist, presetTagFor, SPORT_DEFAULT_SPEED, totalHours } from '../domain/fuel';
 import { loadGpxFile } from '../domain/gpx';
 import type { SettingsExportData } from '../domain/settingsExport';
 import { TOUR_DEMO, type TourDemo } from '../domain/tourDemo';
@@ -482,6 +483,15 @@ function finishSetup(ui: UiState): UiState {
   return { ...ui, setupOpen: false, onboardingVersion: ONBOARDING_VERSION, onboardingHint: 1 };
 }
 
+// Only explicit additions qualify. Loading, restoring, keeping or rescaling a
+// sample (and importing a shared plan) must never look like creating a plan.
+function recordPlan(s: AppState, event: 'first_manual_plan' | 'first_autoplan') {
+  if (s.preTourDoc || s.ui.tourStep !== null || totalHours(s.route) <= 0) return;
+  track('customize_start');
+  if (event === 'first_manual_plan' && (s.fills.length || s.foods.length)) return;
+  track(event);
+}
+
 export const useAppStore = create<AppState>()(
   persist(
     (set, get) => ({
@@ -542,17 +552,25 @@ export const useAppStore = create<AppState>()(
       // in-progress digits too — e.g. typing "50" over "90" passes through "5". That is safe
       // precisely because scaling composes: 90→5→50 lands exactly where 90→50 does.
       // A GPX can be longer than the 2000 km one can type: editing it must not cut it to 2000.
-      setDistance: (n) =>
+      setDistance: (n) => {
+        track('customize_start');
         set((s) =>
-          withRoute(s, {
-            ...s.route,
-            distance: clamp(n, 0, Math.max(2000, s.route.distance)),
-          }),
-        ),
-      setSpeed: (n) => set((s) => ({ route: { ...s.route, speed: clamp(n, 0, 100) } })),
-      setHours: (n) => set((s) => withRoute(s, { ...s.route, hours: clamp(n, 0, 999) })),
+          withRoute(s, { ...s.route, distance: clamp(n, 0, Math.max(2000, s.route.distance)) }),
+        );
+      },
+      setSpeed: (n) => {
+        track('customize_start');
+        set((s) => ({ route: { ...s.route, speed: clamp(n, 0, 100) } }));
+      },
+      setHours: (n) => {
+        track('customize_start');
+        set((s) => withRoute(s, { ...s.route, hours: clamp(n, 0, 999) }));
+      },
       // Deliberately unclamped — see normalizeHoursMinutes, applied on commit via reconcilePlan.
-      setMinutes: (n) => set((s) => withRoute(s, { ...s.route, minutes: n })),
+      setMinutes: (n) => {
+        track('customize_start');
+        set((s) => withRoute(s, { ...s.route, minutes: n }));
+      },
       reconcilePlan: () => set((s) => withRoute(s, normalizeHoursMinutes(s.route))),
       setWeight: (n) => set((s) => ({ route: { ...s.route, weight: clampWeightKg(n) } })),
       setPreMealCarbs: (n) =>
@@ -564,11 +582,12 @@ export const useAppStore = create<AppState>()(
       toggleGpx: () => set((s) => ({ route: { ...s.route, useGpx: !s.route.useGpx } })),
       loadGpxFromFile: async (file) => {
         try {
-          const { track, distanceKm, fileName } = await loadGpxFile(file);
+          const { track: gpx, distanceKm, fileName } = await loadGpxFile(file);
+          track('customize_start');
           set((s) =>
             withRoute(s, {
               ...s.route,
-              gpxTrack: track,
+              gpxTrack: gpx,
               gpxName: fileName,
               gpxError: null,
               useGpx: true,
@@ -813,6 +832,7 @@ export const useAppStore = create<AppState>()(
             distanceKm,
           );
           if (!span) return {};
+          recordPlan(s, 'first_manual_plan');
           const allowed: Fill['content'][] = vessel.allowed?.length ? vessel.allowed : ['izo'];
           const content: Fill['content'] = allowed.includes('izo') ? 'izo' : allowed[0];
           return {
@@ -835,6 +855,7 @@ export const useAppStore = create<AppState>()(
           const entry = s.foodLib.find((f) => f.key === key);
           if (!entry) return {};
           const distanceKm = dist(s.route);
+          recordPlan(s, 'first_manual_plan');
           const start = Math.round(distanceKm * 0.5);
           const to = entry.cont ? Math.min(distanceKm, start + (entry.span || 18)) : start;
           const name = entry[s.ui.lang] || entry.en;
@@ -1032,6 +1053,7 @@ export const useAppStore = create<AppState>()(
         removePreviousAutoStops = true,
       ) =>
         set((s) => {
+          if (result.fills.length || result.foods.length) recordPlan(s, 'first_autoplan');
           const survivingShops = removePreviousAutoStops
             ? s.shops.filter((sh) => !sh.autoCreated)
             : s.shops;

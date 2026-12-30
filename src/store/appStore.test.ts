@@ -1,3 +1,4 @@
+import * as conversions from '../conversions';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import {
   autoplanInput,
@@ -1551,5 +1552,39 @@ describe('damaged localStorage', () => {
       vi.unstubAllGlobals();
       vi.resetModules();
     }
+  });
+});
+
+describe('conversions from explicit planning actions', () => {
+  afterEach(() => vi.restoreAllMocks());
+  test('sample, restore, failed additions and empty results do not create an own plan', () => {
+    const track = vi.spyOn(conversions, 'track').mockImplementation(() => {});
+    const s = useAppStore.getState();
+    s.loadTourDemoData();
+    s.addFoodFromLibrary('gel');
+    s.restorePreTourPlan();
+    s.addFoodFromLibrary('gel');
+    s.clearPlan();
+    s.insertAutoplan({ fills: [], foods: [], newStops: [] });
+    expect(track).not.toHaveBeenCalled();
+    s.setDistance(100);
+    s.setSpeed(25);
+    s.addFillInGap('missing');
+    s.addFoodFromLibrary('missing');
+    expect(track).not.toHaveBeenCalledWith('first_manual_plan');
+    s.addFoodFromLibrary('gel');
+    expect(track).toHaveBeenCalledWith('first_manual_plan');
+    s.clearPlan();
+    track.mockClear();
+    s.addFillInGap('g1');
+    expect(track).toHaveBeenCalledWith('first_manual_plan');
+    track.mockClear();
+    s.insertAutoplan({
+      fills: [{ gid: 'g1', from: 0, to: 100, content: 'water' }],
+      foods: [],
+      newStops: [],
+    });
+    expect(track).toHaveBeenCalledWith('first_autoplan');
+    expect(track).not.toHaveBeenCalledWith('first_manual_plan');
   });
 });

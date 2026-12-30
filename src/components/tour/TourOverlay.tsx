@@ -1,3 +1,4 @@
+import { track } from '../../conversions';
 import {
   forwardRef,
   useEffect,
@@ -33,6 +34,15 @@ export function TourOverlay() {
   const strings = t(lang);
   const [rect, setRect] = useState<Rect | null>(null);
   const tooltipRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (tourStep === 0) track('tour_start');
+  }, [tourStep]);
+
+  function finishTour() {
+    track('tour_finish');
+    closeTour();
+  }
 
   const step: TourStep | null = tourStep !== null ? TOUR_STEPS[tourStep] : null;
 
@@ -256,13 +266,13 @@ export function TourOverlay() {
             place, and Skip or × above keep it too (the sample bar still offers the restore). */}
         {isLast && (
           <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'flex-end', gap: 8 }}>
-            <button onClick={closeTour} style={tourGhostBtn}>
+            <button onClick={finishTour} style={tourGhostBtn}>
               {strings.tourKeepSample}
             </button>
             <button
               onClick={() => {
                 restorePreTourPlan();
-                closeTour();
+                finishTour();
               }}
               style={tourPrimaryBtn}
             >
