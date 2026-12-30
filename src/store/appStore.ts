@@ -483,11 +483,25 @@ function finishSetup(ui: UiState): UiState {
   return { ...ui, setupOpen: false, onboardingVersion: ONBOARDING_VERSION, onboardingHint: 1 };
 }
 
+// A worker can replace a demo while Restore is still available. Count that result
+// only if the rider keeps it. IDs survive edits, but undoing to the original
+// demo or deleting every generated item leaves no matching ID.
+const demoResults = new WeakMap<PlanDoc, { fills: Set<number>; foods: Set<number> }>();
+
+function keepDemoResult(s: AppState, fills: Fill[]) {
+  const result = s.preTourDoc && demoResults.get(s.preTourDoc);
+  if (!result || totalHours(s.route) <= 0) return;
+  if (fills.some((f) => result.fills.has(f.fid)) || s.foods.some((f) => result.foods.has(f.id))) {
+    track('first_autoplan');
+  }
+}
+
 // Only explicit additions qualify. Loading, restoring, keeping or rescaling a
 // sample (and importing a shared plan) must never look like creating a plan.
 function recordPlan(s: AppState, event: 'first_manual_plan' | 'first_autoplan') {
-  if (s.preTourDoc || s.ui.tourStep !== null || totalHours(s.route) <= 0) return;
+  if (s.ui.tourStep !== null || totalHours(s.route) <= 0) return;
   track('customize_start');
+  if (s.preTourDoc) return;
   if (event === 'first_manual_plan' && (s.fills.length || s.foods.length)) return;
   track(event);
 }
@@ -770,7 +784,11 @@ export const useAppStore = create<AppState>()(
           };
           return doc ? { ...doc, preTourDoc: null, ui } : { ui };
         }),
-      dismissSample: () => set((s) => ({ preTourDoc: null, ui: { ...s.ui, tourDemoFid: null } })),
+      dismissSample: () =>
+        set((s) => {
+          keepDemoResult(s, s.fills);
+          return { preTourDoc: null, ui: { ...s.ui, tourDemoFid: null } };
+        }),
 
       openDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: true } })),
       closeDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: false } })),
@@ -793,6 +811,7 @@ export const useAppStore = create<AppState>()(
           const kept = new Set(gear.map((v) => v.gid));
           const fills = s.fills.filter((f) => kept.has(f.gid));
           const fids = new Set(fills.map((f) => f.fid));
+          keepDemoResult(s, fills);
           return {
             route: { ...s.route, weight: clampWeightKg(setup.weight) },
             gear,
@@ -1072,6 +1091,12 @@ export const useAppStore = create<AppState>()(
             return { ...f, id: foodId++, name };
           });
 
+          if (s.preTourDoc && s.ui.tourStep === null && (fills.length || foods.length)) {
+            demoResults.set(s.preTourDoc, {
+              fills: new Set(fills.map((f) => f.fid)),
+              foods: new Set(foods.map((f) => f.id)),
+            });
+          }
           let shopId = s.nextShopId;
           const defaultShopName = t(s.ui.lang).shopDefaultName;
           const newShops: ShopStop[] = result.newStops.map((sh) => ({

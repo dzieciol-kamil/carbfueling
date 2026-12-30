@@ -102,7 +102,7 @@
 
 	// Run function after DOM is loaded.
 	var on_load = function(f) {
-		if (document.body === null)
+		if (document.readyState === 'loading')
 			document.addEventListener('DOMContentLoaded', function() { f() }, false)
 		else
 			f()
