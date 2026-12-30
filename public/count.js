@@ -27,7 +27,8 @@
 			e: !!(vars.event || goatcounter.event),
 			s: window.screen.width,
 			b: is_bot(),
-			q: location.search,
+			// Carb Fueling: keep URL parameters off events and shared plans out of pageviews.
+			q: vars.event || new URLSearchParams(location.search).has('p') ? '' : location.search,
 		}
 
 		var rcb, pcb, tcb  // Save callbacks to apply later.
@@ -101,7 +102,7 @@
 
 	// Run function after DOM is loaded.
 	var on_load = function(f) {
-		if (document.body === null)
+		if (document.readyState === 'loading')
 			document.addEventListener('DOMContentLoaded', function() { f() }, false)
 		else
 			f()
@@ -177,8 +178,14 @@
 		if (!document.querySelectorAll)  // Just in case someone uses an ancient browser.
 			return
 
+		// All planner links on a static page represent the same conversion.
+		var sent = Object.create(null)
 		var send = function(elem) {
-			return function() {
+			return function(e) {
+				if (e.button > 1 || e.defaultPrevented) return
+				var key = elem.dataset.goatcounterClick
+				if (key && sent[key]) return
+				if (key) sent[key] = true
 				goatcounter.count({
 					event:      true,
 					path:       (elem.dataset.goatcounterClick || elem.name || elem.id || ''),

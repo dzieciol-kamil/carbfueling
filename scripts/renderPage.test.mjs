@@ -248,3 +248,59 @@ describe('renderLangStub', () => {
     expect(renderLangStub(args)).toContain("script-src 'self'");
   });
 });
+
+describe('conversion labels on static pages', () => {
+  const bodyHtml =
+    '<a href="__BASE__/en/planner/">Plan</a><a href="__BASE__/en/faq/">FAQ</a><a href="__BASE__/en/planner/100km/">100 km</a>';
+  test.each([
+    ['/en/', 'landing'],
+    ['/en/faq/', 'faq'],
+    ['/en/faq/bottle-vs-gel/', 'article'],
+  ])('tags only planner links from %s', (urlPath, kind) => {
+    const args = { ...basePageArgs, bodyHtml, urlPath };
+    const html = renderPage(args);
+    expect(html.match(/data-goatcounter-click=/g)).toHaveLength(2);
+    expect(html).toContain(`data-goatcounter-click="${kind}_planner_click${urlPath.slice(0, -1)}"`);
+    expect(renderPage({ ...args, base: '/preview' })).not.toContain('data-goatcounter-click');
+  });
+});
+
+test('async counter waits for late planner links and omits the page query from clicks', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { runInNewContext } = await import('node:vm');
+  const listeners = {};
+  const links = [];
+  const page = {
+    document: {
+      readyState: 'loading',
+      body: {},
+      querySelector: () => null,
+      querySelectorAll: () => links,
+      addEventListener: (type, fn) => (listeners[type] = fn),
+    },
+    location: { search: '?p=secret' },
+    navigator: {},
+    screen: { width: 390 },
+    URLSearchParams,
+  };
+  page.window = page;
+  runInNewContext(readFileSync(new URL('../public/count.js', import.meta.url), 'utf8'), page);
+  const hits = [];
+  page.goatcounter.count = (vars) => hits.push(page.goatcounter.get_data(vars));
+  links.push({
+    dataset: {
+      goatcounterClick: 'landing_planner_click/pl',
+      goatcounterTitle: 'landing_planner_click',
+    },
+    addEventListener: (type, fn) => (listeners[type] = fn),
+  });
+  // Supply an explicit path for the initial page view in the simulated document.
+  page.goatcounter.path = '/pl/';
+  listeners.DOMContentLoaded();
+  listeners.auxclick({ button: 2 });
+  expect(hits).toHaveLength(1);
+  listeners.click({ button: 0 });
+  listeners.click({ button: 0 });
+  expect(hits).toHaveLength(2);
+  expect(hits[1]).toMatchObject({ p: 'landing_planner_click/pl', e: true, q: '', r: '' });
+});
