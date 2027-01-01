@@ -17,6 +17,13 @@ export default function BottleRefillPlanningPl() {
         pomysłu, co wtedy wlejesz do którego bidonu.
       </p>
       <p style={articleTextStyle}>
+        Przykład na 100 km. Na starcie masz dwa bidony po 720 ml. W jednym jest woda, w drugim napój
+        węglowodanowy. Na 50. km napełniasz oba ponownie.{' '}
+        <a href={appHref('pl') + '100km/?example=ride'} style={articleLinkStyle}>
+          Zobacz napełnienia na trasie 100 km.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Zacznij od całkowitego zapotrzebowania na węglowodany i płyny na całej trasie. Carb Fueling
         liczy je na podstawie trasy i warunków. Porównaj je z tym, ile realnie pomieszczą Twoje
         pojemniki. Brakującą część musisz uzupełnić po drodze: w sklepie, na pit stopie albo przy

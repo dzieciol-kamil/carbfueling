@@ -19,11 +19,20 @@ export default function HydrationWaterPerHourPl() {
         tempie, mogą tracić zupełnie inne ilości płynów.
       </p>
       <p style={articleTextStyle}>
-        Klasyczny sposób na poznanie własnej liczby to prosty test z ważeniem. Zważ się tuż przed
-        godziną jazdy w stałym, umiarkowanym tempie i zaraz po niej, nie pijąc nic w tym czasie (a
-        jeśli jednak pijesz, odejmij wypitą ilość od wyniku). Ubytek masy ciała odpowiada mniej
-        więcej ilości potu straconej w tę godzinę, bo utrata 1 kg wagi to w przybliżeniu 1 litr
-        płynu. Zrób ten test w ciepły dzień i w chłodny, a zobaczysz, jak bardzo zmienia się wynik.
+        Zważ się tuż przed treningiem i zaraz po nim. Od masy przed treningiem odejmij masę po nim
+        (kg). Dodaj ilość wypitego płynu (l) i odejmij objętość oddanego moczu (l). Podziel wynik
+        przez czas treningu w godzinach. Tak oszacujesz tempo pocenia w l/h. Ilość płynu do wypicia
+        dobierz osobno. (
+        <a
+          href="https://www.nata.org/sites/default/files/2025-08/fluid_replacement_for_the_physically_active.pdf#page=7"
+          style={articleLinkStyle}
+        >
+          NATA, tabela 2
+        </a>
+        ){' '}
+        <a href={appHref('pl') + '100km/?example=ride'} style={articleLinkStyle}>
+          Zobacz, jak rozłożyć picie na 100 km.
+        </a>
       </p>
       <p style={articleTextStyle}>
         Temperatura i wilgotność podnoszą tempo pocenia niezależnie od siebie i robią to na różne

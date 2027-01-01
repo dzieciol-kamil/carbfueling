@@ -21,12 +21,20 @@ export default function HydrationWaterPerHourIt() {
         sullo stesso percorso, allo stesso ritmo, possono perdere quantità di liquidi molto diverse.
       </p>
       <p style={articleTextStyle}>
-        Il modo classico per trovare il tuo numero personale è un semplice test di pesata. Pesati
-        subito prima di un'ora a sforzo costante e di nuovo subito dopo, senza bere nulla durante
-        quell'ora (o, se bevi, sottrai dal risultato quanto hai bevuto). Il peso perso è più o meno
-        la tua perdita di sudore per quell'ora, dato che 1 kg di peso corporeo perso corrisponde a
-        circa 1 litro di liquido. Fai questo test in una giornata calda e in una fresca e vedrai
-        quanto si sposta il numero.
+        Pesati subito prima e dopo l’allenamento. Sottrai il peso finale da quello iniziale (kg).
+        Aggiungi i liquidi bevuti (l) e sottrai il volume di urina prodotto (l). Dividi il risultato
+        per la durata dell’allenamento in ore per stimare il tasso di sudorazione in l/h. Valuta
+        separatamente quanto bere. (
+        <a
+          href="https://www.nata.org/sites/default/files/2025-08/fluid_replacement_for_the_physically_active.pdf#page=7"
+          style={articleLinkStyle}
+        >
+          NATA, tabella 2
+        </a>
+        ){' '}
+        <a href={appHref('it') + '100km/?example=ride'} style={articleLinkStyle}>
+          Guarda il piano di idratazione per 100 km.
+        </a>
       </p>
       <p style={articleTextStyle}>
         Temperatura e umidità spingono il tasso di sudorazione verso l'alto indipendentemente l'una

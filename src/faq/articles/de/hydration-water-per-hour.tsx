@@ -20,12 +20,20 @@ export default function HydrationWaterPerHourDe() {
         verlieren.
       </p>
       <p style={articleTextStyle}>
-        Der klassische Weg, deine eigene Zahl zu finden, ist ein einfacher Wiegetest. Wiege dich
-        direkt vor einer Stunde im gleichmäßigen Tempo und direkt danach, ohne in dieser Zeit etwas
-        zu trinken (trinkst du doch, ziehe die getrunkene Menge vom Ergebnis ab). Der
-        Gewichtsverlust entspricht ungefähr deinem Schweißverlust in dieser Stunde, da 1 kg
-        verlorenes Körpergewicht in etwa 1 Liter Flüssigkeit ausmacht. Mach diesen Test an einem
-        warmen und an einem kühlen Tag, und du wirst sehen, wie stark sich die Zahl verschiebt.
+        Wiege dich direkt vor und nach dem Training. Ziehe das Endgewicht vom Startgewicht ab (kg).
+        Addiere die Trinkmenge (l) und ziehe die ausgeschiedene Urinmenge ab (l). Teile das Ergebnis
+        durch die Trainingsdauer in Stunden. So schätzt du deine Schweißrate in l/h. Wie viel du
+        trinken solltest, bestimmst du gesondert. (
+        <a
+          href="https://www.nata.org/sites/default/files/2025-08/fluid_replacement_for_the_physically_active.pdf#page=7"
+          style={articleLinkStyle}
+        >
+          NATA, Tabelle 2
+        </a>
+        ){' '}
+        <a href={appHref('de') + '100km/?example=ride'} style={articleLinkStyle}>
+          Sieh dir den Trinkplan für 100 km an.
+        </a>
       </p>
       <p style={articleTextStyle}>
         Temperatur und Luftfeuchtigkeit treiben deine Schweißrate unabhängig voneinander nach oben,

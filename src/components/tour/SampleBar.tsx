@@ -1,8 +1,9 @@
 import { useEffect, type CSSProperties } from 'react';
+import { carbsFill, preRideGut, totalHours } from '../../domain/fuel';
 import { track } from '../../conversions';
 import { shouldOpenSetup } from '../onboarding/onboardingFlow';
 import { t } from '../../i18n/strings';
-import { useAppStore } from '../../store/appStore';
+import { linkedRideStop, useAppStore } from '../../store/appStore';
 import { tourGhostBtn, tourPrimaryBtn } from './tourStyles';
 
 /**
@@ -10,6 +11,26 @@ import { tourGhostBtn, tourPrimaryBtn } from './tourStyles';
  * mistaken for theirs, and so "Restore my plan" is still there after Skip or "Keep exploring".
  */
 export function SampleBar({ style }: { style?: CSSProperties }) {
+  const startingFresh = useAppStore(
+    (s) =>
+      s.ui.directRide &&
+      s.preTourDoc &&
+      !s.preTourDoc.fills.length &&
+      !s.preTourDoc.foods.length &&
+      !s.preTourDoc.shops.length &&
+      !totalHours(s.preTourDoc.route),
+  );
+  const breakdown = useAppStore((s) => {
+    if (!s.ui.directRide || !s.preTourDoc) return null;
+    const packed =
+      s.fills.reduce((g, f) => g + carbsFill(f, s.gear, s.mix), 0) +
+      s.foods.reduce((g, f) => g + f.carbs, 0);
+    return t(s.ui.lang)
+      .rideCarbs.replace('{packed}', String(Math.round(packed)))
+      .replace('{meal}', String(Math.round(preRideGut(s.route))));
+  });
+  const stop = useAppStore(linkedRideStop);
+  const updateShop = useAppStore((s) => s.updateShop);
   const active = useAppStore((s) => s.preTourDoc !== null && s.ui.tourStep === null);
   const lang = useAppStore((s) => s.ui.lang);
   const restorePreTourPlan = useAppStore((s) => s.restorePreTourPlan);
@@ -23,7 +44,7 @@ export function SampleBar({ style }: { style?: CSSProperties }) {
       s.ui.tourStep === null &&
       !s.ui.distanceIntro &&
       !s.ui.setupOpen &&
-      !shouldOpenSetup(s.ui.onboardingVersion) &&
+      (s.ui.directRide || !shouldOpenSetup(s.ui.onboardingVersion)) &&
       !s.ui.panel &&
       !s.ui.routeSheet,
   );
@@ -62,13 +83,39 @@ export function SampleBar({ style }: { style?: CSSProperties }) {
         ...style,
       }}
     >
-      <span>{strings.sampleBarText}</span>
-      <span style={{ display: 'flex', gap: 8 }}>
+      <span>
+        {strings.sampleBarText}
+        {breakdown && (
+          <>
+            <br />
+            {breakdown}
+          </>
+        )}
+      </span>
+      {stop && (
+        <label style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 6 }}>
+          {strings.rideRefill}
+          <select
+            style={tourGhostBtn}
+            value={stop.at}
+            onChange={(e) => updateShop(stop.id, { at: Number(e.target.value) })}
+          >
+            {[...new Set([30, 40, 50, 60, 70, stop.at])]
+              .sort((a, b) => a - b)
+              .map((km) => (
+                <option key={km} value={km}>
+                  {km} km
+                </option>
+              ))}
+          </select>
+        </label>
+      )}
+      <span style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
         <button type="button" onClick={dismissSample} style={tourGhostBtn}>
           {strings.sampleBarKeep}
         </button>
         <button type="button" onClick={restorePreTourPlan} style={tourPrimaryBtn}>
-          {strings.tourRestore}
+          {startingFresh ? strings.rideStartOwn : strings.tourRestore}
         </button>
       </span>
     </div>

@@ -20,6 +20,7 @@ export function distanceCopy(
       speed: nf.format(p.demo.route.speed),
       carbs: nf.format(totals.carbsG).replace(/[\s  ]/g, ''),
       fluid: nf.format(totals.fluidL),
+      start: nf.format(totals.startL),
       bottles: String(totals.bottles),
       stops: String(totals.stops),
     }),

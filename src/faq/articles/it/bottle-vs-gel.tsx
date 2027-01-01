@@ -12,6 +12,14 @@ export default function BottleVsGelIt() {
         invece di un solo formato per tutta la gara.
       </p>
       <p style={articleTextStyle}>
+        In questo esempio la bevanda fornisce circa 121 g di carboidrati lungo tutto il percorso.
+        Per arrivare ai 165 g previsti ne mancano circa 44 g. Bastano due gel da 22 g di carboidrati
+        ciascuno, al km 33 e al km 67.{' '}
+        <a href={appHref('it') + '100km/?example=ride'} style={articleLinkStyle}>
+          Scopri quando prendere i gel nei 100 km.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Un mix in borraccia è il formato più facile da usare in continuo. Bevi al tuo ritmo, e ogni
         sorso fornisce carboidrati e liquidi insieme, il che è efficiente nelle uscite con il caldo,
         quando ti servono comunque entrambi. Il limite è che una borraccia contiene una sola

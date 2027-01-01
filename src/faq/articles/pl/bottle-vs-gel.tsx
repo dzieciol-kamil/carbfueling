@@ -12,6 +12,13 @@ export default function BottleVsGelPl() {
         dobierasz formę do momentu, w którym jej używasz.
       </p>
       <p style={articleTextStyle}>
+        W tym przykładzie napój dostarcza przez całą trasę ok. 121 g węglowodanów. Do zaplanowanych
+        165 g brakuje ok. 44 g. To dwa żele po 22 g węglowodanów, na 33. i 67. km.{' '}
+        <a href={appHref('pl') + '100km/?example=ride'} style={articleLinkStyle}>
+          Sprawdź, kiedy sięgnąć po żel na 100 km.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Bidon najłatwiej pije się na bieżąco. Popijasz w swoim tempie, a każdy łyk dostarcza od razu
         węglowodany i płyny, co jest bardzo wygodne w upale, kiedy i tak potrzebujesz jednego i
         drugiego. Problem w tym, że jeden bidon to jedno stężenie. Raz zmieszany, nie zmienisz go w

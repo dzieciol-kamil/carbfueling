@@ -12,6 +12,14 @@ export default function BottleVsGelDe() {
         wählen, sondern die Form an den jeweiligen Moment anzupassen.
       </p>
       <p style={articleTextStyle}>
+        In diesem Beispiel liefert das Getränk auf der ganzen Strecke rund 121 g Kohlenhydrate. Bis
+        zu den geplanten 165 g fehlen noch etwa 44 g. Bei Kilometer 33 und 67 ist jeweils ein Gel
+        mit 22 g Kohlenhydraten eingeplant.{' '}
+        <a href={appHref('de') + '100km/?example=ride'} style={articleLinkStyle}>
+          Sieh dir die Gel-Zeitpunkte für 100 km an.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Die Flasche lässt sich am einfachsten fortlaufend trinken. Du nippst in deinem eigenen
         Tempo, und jeder Schluck liefert gleichzeitig Kohlenhydrate und Flüssigkeit, was bei Hitze
         sehr praktisch ist, wenn du ohnehin beides brauchst. Das Problem: Eine Flasche hat nur eine

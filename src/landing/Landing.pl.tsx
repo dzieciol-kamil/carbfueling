@@ -2,6 +2,7 @@
 import type { CSSProperties } from 'react';
 import { appHref, faqHref, assetHref, landingHref } from '../urls';
 import { LANGS, t } from '../i18n/strings';
+import DistanceLinks from './DistanceLinks';
 import SiteFooter from './SiteFooter';
 import LangMenu from '../static/LangMenu';
 import ThemeToggle from '../static/ThemeToggle';
@@ -604,6 +605,7 @@ export default function LandingPl() {
             >
               Otwórz planer →
             </a>
+            <DistanceLinks lang="pl" />
             <a
               href={faqHref('pl')}
               style={{ fontSize: 13, fontWeight: 600, color: 'var(--muted-2)', marginTop: 4 }}

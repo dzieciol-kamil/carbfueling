@@ -1611,3 +1611,54 @@ describe('conversions from explicit planning actions', () => {
     expect(track).toHaveBeenCalledWith('first_autoplan');
   });
 });
+
+describe('FAQ ride example', () => {
+  afterEach(() => vi.restoreAllMocks());
+  const open = () => {
+    const p = presetForPath('/pl/planner/100km/')!;
+    useAppStore.getState().loadSamplePlan(p.demo, p.slug, true);
+    return useAppStore.getState();
+  };
+  test('moves both refill boundaries together and can restore the original plan', () => {
+    const track = vi.spyOn(conversions, 'track').mockImplementation(() => {});
+    useAppStore.getState().setDistance(145);
+    const s = open();
+    expect(s.ui.yMode).toBe('fluid');
+    expect(s.ui.setupOpen || s.ui.distanceIntro).toBe(false);
+    s.updateShop(s.shops[0].id, { at: 70 });
+    expect(useAppStore.getState().fills.map((f) => [f.from, f.to])).toEqual([
+      [0, 70],
+      [0, 70],
+      [70, 100],
+      [70, 100],
+    ]);
+    s.restorePreTourPlan();
+    expect(useAppStore.getState().route.distance).toBe(145);
+    expect(useAppStore.getState().ui.yMode).toBe('rate');
+    expect(track).toHaveBeenCalledWith('sample_open');
+    expect(track).not.toHaveBeenCalledWith('sample_kept_changed');
+  });
+  test('the sample keeps edits on reload but never changes a custom boundary', () => {
+    const s = open();
+    s.updateShop(s.shops[0].id, { at: 60 });
+    const again = open();
+    expect(again.shops[0].at).toBe(60);
+    again.updateFill(again.fills[0].fid, { to: 45 });
+    const manual = useAppStore.getState().fills;
+    again.updateShop(again.shops[0].id, { at: 70 });
+    expect(useAppStore.getState().fills).toEqual(manual);
+  });
+  test.each([50, 70])('keeping a stop at %i counts only a real change', (at) => {
+    const track = vi.spyOn(conversions, 'track').mockImplementation(() => {});
+    const s = open();
+    s.updateShop(s.shops[0].id, { at: 70 });
+    s.updateShop(s.shops[0].id, { at });
+    s.dismissSample();
+    expect(track.mock.calls.filter(([e]) => e === 'sample_kept_changed')).toHaveLength(
+      at === 70 ? 1 : 0,
+    );
+    const kept = useAppStore.getState();
+    kept.updateShop(kept.shops[0].id, { at: 30 });
+    expect(useAppStore.getState().fills).toEqual(kept.fills);
+  });
+});

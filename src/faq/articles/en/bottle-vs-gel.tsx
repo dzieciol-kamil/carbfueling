@@ -11,6 +11,14 @@ export default function BottleVsGelEn() {
         you pick the right one for the moment instead of one format for the whole race.
       </p>
       <p style={articleTextStyle}>
+        In this example, the drink provides about 121 g of carbs over the whole ride. That leaves
+        about 44 g to reach the planned 165 g. Two gels with 22 g of carbs each cover the difference
+        at 33 and 67 km.{' '}
+        <a href={appHref('en') + '100km/?example=ride'} style={articleLinkStyle}>
+          See when to take each gel on a 100 km ride.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         A bottle mix is the easiest format to fuel with continuously. You sip at your own pace, and
         each sip delivers carbs and fluid together, which is efficient on hot rides where you need
         both anyway. The catch is that one bottle holds one concentration. Once it's mixed, you

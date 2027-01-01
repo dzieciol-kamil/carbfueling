@@ -17,6 +17,13 @@ export default function BottleRefillPlanningDe() {
         Punkte, an denen du nachfüllst, und einen Plan, was du dann in welche Flasche füllst.
       </p>
       <p style={articleTextStyle}>
+        Beispiel für 100 km. Du startest mit zwei Flaschen à 720 ml, einer mit Wasser und einer mit
+        einem Kohlenhydratgetränk. Bei Kilometer 50 füllst du beide wieder auf.{' '}
+        <a href={appHref('de') + '100km/?example=ride'} style={articleLinkStyle}>
+          Sieh dir die Flaschenfüllungen auf 100 km an.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Starte mit deinem gesamten Kohlenhydrat- und Flüssigkeitsbedarf für die ganze Strecke — Carb
         Fueling berechnet beides aus deiner Route und den Bedingungen. Vergleiche das damit, was
         deine Flaschen und Behälter tatsächlich fassen. Die fehlende Menge musst du unterwegs

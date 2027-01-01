@@ -1,5 +1,7 @@
+import { createElement, type ComponentType } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, test } from 'vitest';
-import { distanceTotals, presetForPath } from '../domain/distancePresets';
+import { DISTANCE_PRESETS, distanceTotals, presetForPath } from '../domain/distancePresets';
 import { LANGS } from '../i18n/strings';
 import { distanceCopy } from './distanceCopy';
 
@@ -34,4 +36,35 @@ describe('distanceCopy', () => {
     expect(h1).toContain('100 mi');
     expect(h1).toContain('161 km');
   });
+});
+
+const landings = import.meta.glob<ComponentType>('./Landing.*.tsx', {
+  import: 'default',
+  eager: true,
+});
+
+describe('cycling examples on landing pages', () => {
+  for (const lang of LANGS) {
+    test(lang + ' lists every supported ride once with a base-aware URL', () => {
+      const html = renderToStaticMarkup(createElement(landings['./Landing.' + lang + '.tsx']));
+      const urls = Array.from(
+        html.matchAll(/href="([^"]+\/planner\/\d+(?:km|mi)\/)"/g),
+        (m) => m[1],
+      );
+      expect(urls).toEqual(
+        DISTANCE_PRESETS.filter((p) => p.langs.includes(lang)).map(
+          (p) => '__BASE__/' + lang + '/planner/' + p.slug + '/',
+        ),
+      );
+    });
+
+    test(lang + ' distinguishes starting bottles from the whole ride', () => {
+      const p = preset('100km');
+      const { summary } = distanceCopy(lang, p, distanceTotals(p));
+      const nf = new Intl.NumberFormat(lang);
+      expect(summary).toContain('165 g');
+      expect(summary).toContain(nf.format(1.44) + ' L');
+      expect(summary).toContain(nf.format(2.88) + ' L');
+    });
+  }
 });

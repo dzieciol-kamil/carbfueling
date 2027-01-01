@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { ChartCard } from './components/chart/ChartCard';
 import { ChartHelpModal } from './components/chart/ChartHelpModal';
 import { Footer } from './components/Footer';
@@ -21,12 +21,15 @@ import { SetMeUpDialog } from './components/onboarding/SetMeUpDialog';
 import { SampleBar } from './components/tour/SampleBar';
 import { TourOverlay } from './components/tour/TourOverlay';
 import { usePlanHistoryKeys } from './components/ui/UndoRedo';
+import { isRideExample } from './conversions';
 import { presetForPath } from './domain/distancePresets';
 import { DESKTOP_BREAKPOINT, isDesktopView, resolveTheme, useAppStore } from './store/appStore';
 import { nextLangPath } from './urls';
 import { LANGS, type Lang } from './i18n/strings';
 
 function App() {
+  // Keep the entry mode for this document, even across a language switch.
+  const [directRide] = useState(() => isRideExample(new URL(location.href)));
   const panel = useAppStore((s) => s.ui.panel);
   const onboardingVersion = useAppStore((s) => s.ui.onboardingVersion);
   const openSetup = useAppStore((s) => s.openSetup);
@@ -48,7 +51,11 @@ function App() {
   // First run opens "Set me up", not the tour (plan 2.1). Someone arriving on a share link is
   // asked about that plan instead; the setup waits for their next visit.
   useEffect(() => {
-    if (!shouldAutoOpenSetup({ seenVersion: onboardingVersion, distanceIntro, tourStep })) return;
+    if (
+      directRide ||
+      !shouldAutoOpenSetup({ seenVersion: onboardingVersion, distanceIntro, tourStep })
+    )
+      return;
     let cancelled = false;
     const id = setTimeout(async () => {
       if ((await hasPendingSharedPlan()) || cancelled) return;
@@ -61,7 +68,19 @@ function App() {
       cancelled = true;
       clearTimeout(id);
     };
-  }, [onboardingVersion, openSetup, distanceIntro, tourStep]);
+  }, [directRide, onboardingVersion, openSetup, distanceIntro, tourStep]);
+
+  // Once a rider keeps or restores a plan, refreshing must respect that choice.
+  useEffect(() => {
+    if (!directRide) return;
+    return useAppStore.subscribe((state, previous) => {
+      if (!previous.preTourDoc || state.preTourDoc) return;
+      const url = new URL(location.href);
+      if (url.searchParams.get('example') !== 'ride') return;
+      url.searchParams.delete('example');
+      history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+    });
+  }, [directRide]);
 
   // A distance page (/planner/100km/) opens on a sample plan for that ride and a welcome modal.
   // Someone arriving on a share link is asked about that plan instead.
@@ -71,13 +90,13 @@ function App() {
     let cancelled = false;
     void hasPendingSharedPlan().then((pending) => {
       if (pending || cancelled) return;
-      loadSamplePlan(preset.demo, preset.slug);
-      openDistanceIntro();
+      loadSamplePlan(preset.demo, preset.slug, directRide);
+      if (!directRide) openDistanceIntro();
     });
     return () => {
       cancelled = true;
     };
-  }, [loadSamplePlan, openDistanceIntro]);
+  }, [directRide, loadSamplePlan, openDistanceIntro]);
 
   useEffect(() => {
     document.documentElement.lang = lang;

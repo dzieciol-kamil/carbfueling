@@ -149,6 +149,9 @@ interface UiState {
    *  Stays after "Restore my plan" or "Keep", so a reload of that page does not load the sample
    *  over the plan the rider chose; only the tour's own sample or another page's clears it. */
   samplePreset: string | null;
+  /** FAQ entry mode is scoped to the current document. */
+  directRide: boolean;
+  beforeRideMode?: YMode;
   /** The distance page's welcome modal. Opened by App when the URL is a distance page. */
   distanceIntro: boolean;
   /** The newest first-run flow (see `ONBOARDING_VERSION`) this rider has been through. */
@@ -235,7 +238,7 @@ interface AppState {
   closeTour: () => void;
   setTourStep: (n: number) => void;
   loadTourDemoData: () => void;
-  loadSamplePlan: (demo: TourDemo, presetSlug: string | null) => void;
+  loadSamplePlan: (demo: TourDemo, presetSlug: string | null, directRide?: boolean) => void;
   restorePreTourPlan: () => void;
   dismissSample: () => void;
 
@@ -488,6 +491,41 @@ function finishSetup(ui: UiState): UiState {
 // demo or deleting every generated item leaves no matching ID.
 const demoResults = new WeakMap<PlanDoc, { fills: Set<number>; foods: Set<number> }>();
 
+// Do not persist or send the snapshot. Count only edits made since this opening.
+const rideBaselines = new WeakMap<PlanDoc, string>();
+function rideSignature({ route, fills, foods, gear, shops, mix }: PlanDoc) {
+  return JSON.stringify([route, fills, foods, gear, shops.map(({ at }) => at), mix]);
+}
+
+// The introductory two-bottle example has exactly one shared refill boundary.
+// Once the rider has split a leg, changed the itinerary or generated another
+// plan, a stop is just a marker again.
+export function linkedRideStop(s: AppState): ShopStop | undefined {
+  if (
+    !s.ui.directRide ||
+    !s.preTourDoc ||
+    demoResults.has(s.preTourDoc) ||
+    s.ui.samplePreset !== '100km' ||
+    s.route.mode !== 'route' ||
+    s.route.distance !== 100 ||
+    s.shops.length !== 1 ||
+    s.gear.length !== 2 ||
+    s.fills.length !== 4
+  )
+    return;
+  const stop = s.shops[0];
+  if (
+    stop.autoCreated ||
+    !s.gear.every(
+      ({ gid }) =>
+        s.fills.some((f) => f.gid === gid && f.from === 0 && f.to === stop.at && !f.pos) &&
+        s.fills.some((f) => f.gid === gid && f.from === stop.at && f.to === 100 && !f.pos),
+    )
+  )
+    return;
+  return stop;
+}
+
 function keepDemoResult(s: AppState, fills: Fill[]) {
   const result = s.preTourDoc && demoResults.get(s.preTourDoc);
   if (!result || totalHours(s.route) <= 0) return;
@@ -536,6 +574,7 @@ export const useAppStore = create<AppState>()(
         tourStep: null,
         tourDemoFid: null,
         samplePreset: null,
+        directRide: false,
         distanceIntro: false,
         onboardingVersion: 0,
         onboardingHint: null,
@@ -679,6 +718,7 @@ export const useAppStore = create<AppState>()(
               tourStep: null,
               tourDemoFid: null,
               samplePreset: null,
+              beforeRideMode: undefined,
             },
             preTourDoc: null,
           };
@@ -722,14 +762,28 @@ export const useAppStore = create<AppState>()(
       // sample replaces whatever sample is up (the first saved copy of the rider's plan survives)
       // but not itself, so a reload keeps their edits to it. The tour on a page's sample stays on
       // that plan and only points at its iso fill, instead of swapping it for the 90 km one.
-      loadSamplePlan: (demo, presetSlug) =>
+      loadSamplePlan: (demo, presetSlug, directRide = false) => {
+        if (directRide) track('sample_open');
         set((s) => {
           if (presetSlug === null && s.preTourDoc !== null && s.ui.samplePreset !== null) {
             const iso = s.fills.find((f) => f.content === 'izo');
             return { ui: { ...s.ui, tourDemoFid: iso?.fid ?? null } };
           }
-          if (presetSlug === null ? s.ui.tourDemoFid !== null : s.ui.samplePreset === presetSlug) {
-            return {};
+          if (
+            presetSlug === null
+              ? s.ui.tourDemoFid !== null
+              : s.ui.samplePreset === presetSlug && (!directRide || s.preTourDoc !== null)
+          ) {
+            return directRide
+              ? {
+                  ui: {
+                    ...s.ui,
+                    directRide: true,
+                    beforeRideMode: s.ui.beforeRideMode ?? s.ui.yMode,
+                    yMode: 'fluid',
+                  },
+                }
+              : {};
           }
           const gids = new Map(demo.gear.map((v, i) => [v.gid, 'g' + (s.nextGid + i)]));
           const gidOf = (gid: string) => gids.get(gid) ?? gid;
@@ -766,17 +820,28 @@ export const useAppStore = create<AppState>()(
               ...s.ui,
               tourDemoFid: fills[demo.targetFill].fid,
               samplePreset: presetSlug,
+              directRide,
+              beforeRideMode: directRide
+                ? (s.ui.beforeRideMode ?? s.ui.yMode)
+                : s.ui.beforeRideMode,
+              yMode: directRide ? 'fluid' : s.ui.yMode,
               selKey: null,
               hoverKey: null,
               dragKey: null,
             },
           };
-        }),
+        });
+        const state = get();
+        if (directRide && state.preTourDoc)
+          rideBaselines.set(state.preTourDoc, rideSignature(state));
+      },
       restorePreTourPlan: () =>
         set((s) => {
           const doc = s.preTourDoc;
           const ui = {
             ...s.ui,
+            yMode: s.ui.beforeRideMode ?? s.ui.yMode,
+            beforeRideMode: undefined,
             tourDemoFid: null,
             selKey: null,
             hoverKey: null,
@@ -786,8 +851,20 @@ export const useAppStore = create<AppState>()(
         }),
       dismissSample: () =>
         set((s) => {
+          const before = s.preTourDoc && rideBaselines.get(s.preTourDoc);
+          if (
+            s.ui.directRide &&
+            before &&
+            totalHours(s.route) > 0 &&
+            (s.fills.length || s.foods.length) &&
+            before !== rideSignature(s)
+          )
+            track('sample_kept_changed');
           keepDemoResult(s, s.fills);
-          return { preTourDoc: null, ui: { ...s.ui, tourDemoFid: null } };
+          return {
+            preTourDoc: null,
+            ui: { ...s.ui, beforeRideMode: undefined, tourDemoFid: null },
+          };
         }),
 
       openDistanceIntro: () => set((s) => ({ ui: { ...s.ui, distanceIntro: true } })),
@@ -821,7 +898,7 @@ export const useAppStore = create<AppState>()(
             nextGid,
             nextFoodKey,
             preTourDoc: null,
-            ui: finishSetup(s.ui),
+            ui: finishSetup({ ...s.ui, beforeRideMode: undefined }),
           };
         }),
       setOnboardingHint: (onboardingHint) => set((s) => ({ ui: { ...s.ui, onboardingHint } })),
@@ -910,9 +987,19 @@ export const useAppStore = create<AppState>()(
       // own note about the route — and the cleanup that clears a previous run's suggested stops
       // must not take it.
       updateShop: (id, patch) =>
-        set((s) => ({
-          shops: s.shops.map((x) => (x.id === id ? { ...x, ...patch, autoCreated: false } : x)),
-        })),
+        set((s) => {
+          const shops = s.shops.map((x) =>
+            x.id === id ? { ...x, ...patch, autoCreated: false } : x,
+          );
+          const { at } = patch;
+          const linked = linkedRideStop(s);
+          if (!linked || linked.id !== id || at === undefined || at === linked.at) return { shops };
+          if (!(at > 0 && at < 100)) return {};
+          return {
+            shops,
+            fills: s.fills.map((f) => (f.from === 0 ? { ...f, to: at } : { ...f, from: at })),
+          };
+        }),
       removeShop: (id) =>
         set((s) => ({
           shops: s.shops.filter((x) => x.id !== id),
@@ -1145,6 +1232,7 @@ export const useAppStore = create<AppState>()(
             dragKey: null,
             tourDemoFid: null,
             samplePreset: null,
+            beforeRideMode: undefined,
           },
         })),
     }),
@@ -1246,6 +1334,7 @@ export const useAppStore = create<AppState>()(
           ui: {
             ...currentState.ui,
             ...persisted?.ui,
+            beforeRideMode: persisted?.preTourDoc ? persisted.ui?.beforeRideMode : undefined,
             // autoView is derived from the viewport, not a preference — restoring it
             // makes the first paint depend on whichever device last used the app, so a
             // phone opens the desktop layout until the resize effect corrects it.
@@ -1271,6 +1360,7 @@ export const useAppStore = create<AppState>()(
             // long as it has not been finished.
             tourStep: currentState.ui.tourStep,
             tourDemoFid: currentState.ui.tourDemoFid,
+            directRide: false,
             distanceIntro: currentState.ui.distanceIntro,
             setupOpen: currentState.ui.setupOpen,
             mixSheet: currentState.ui.mixSheet,

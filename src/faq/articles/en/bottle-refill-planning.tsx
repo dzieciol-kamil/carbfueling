@@ -17,6 +17,13 @@ export default function BottleRefillPlanningEn() {
         each bottle when you get there.
       </p>
       <p style={articleTextStyle}>
+        A 100 km example. Start with two 720 ml bottles, one with water and one with a carb drink.
+        Refill both at 50 km.{' '}
+        <a href={appHref('en') + '100km/?example=ride'} style={articleLinkStyle}>
+          See the refills on the 100 km ride.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Start with your total carb and fluid demand for the full distance (Carb Fueling calculates
         both from your route and conditions). Compare that to what your containers can actually
         hold. Any shortfall has to come from somewhere along the way: a shop, a support stop, or a

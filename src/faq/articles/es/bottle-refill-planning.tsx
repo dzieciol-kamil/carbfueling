@@ -17,6 +17,13 @@ export default function BottleRefillPlanningEs() {
         de recarga y un plan de qué va en cada bidón cuando llegues a ellos.
       </p>
       <p style={articleTextStyle}>
+        Ejemplo para 100 km. Sales con dos bidones de 720 ml, uno con agua y otro con una bebida con
+        carbohidratos. Rellenas ambos en el km 50.{' '}
+        <a href={appHref('es') + '100km/?example=ride'} style={articleLinkStyle}>
+          Consulta las recargas en la ruta de 100 km.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Empieza por tu necesidad total de carbohidratos y de líquido para toda la distancia (Carb
         Fueling calcula ambas a partir de tu ruta y de las condiciones). Compárala con lo que cabe
         realmente en tus recipientes. Todo lo que falte tiene que salir de algún punto del camino:
