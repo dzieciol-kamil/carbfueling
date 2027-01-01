@@ -19,11 +19,20 @@ export default function HydrationWaterPerHourEn() {
         lose very different amounts of fluid.
       </p>
       <p style={articleTextStyle}>
-        The classic way to find your own number is a simple weigh-in test. Weigh yourself right
-        before a steady-effort hour and again right after, without drinking anything during that
-        hour (or, if you do drink, subtract what you drank from the result). The weight you lost is
-        roughly your sweat loss for that hour, since 1 kg of body weight lost is close to 1 liter of
-        fluid. Do this on a warm day and a cool day and you'll see how much the number moves.
+        Weigh yourself just before and after exercise. Subtract your finishing weight from your
+        starting weight (kg). Add the fluid you drank (L) and subtract any urine you passed (L).
+        Divide by the duration in hours to estimate your sweat rate in L/h. Work out how much to
+        drink separately. (
+        <a
+          href="https://www.nata.org/sites/default/files/2025-08/fluid_replacement_for_the_physically_active.pdf#page=7"
+          style={articleLinkStyle}
+        >
+          NATA, Table 2
+        </a>
+        ){' '}
+        <a href={appHref('en') + '100km/?example=ride'} style={articleLinkStyle}>
+          See how drinks are spaced out over 100 km.
+        </a>
       </p>
       <p style={articleTextStyle}>
         Temperature and humidity each push your sweat rate up independently, and they do it in

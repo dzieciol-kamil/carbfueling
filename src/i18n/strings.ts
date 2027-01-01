@@ -244,7 +244,11 @@ export interface StringTable {
   tourRestore: string;
   tourKeepSample: string;
   sampleBarText: string;
+  rideRefill: string;
+  rideCarbs: string;
+  rideStartOwn: string;
   distanceH1: string;
+  distanceExamples: string;
   distanceSummary: string;
   distanceBody1: string;
   distanceBody2: string;
@@ -707,9 +711,9 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Trasa i wynik',
     tourRouteBody:
-      'To przykładowa trasa 90 km. Podaj dystans albo wczytaj GPX, do tego tempo i warunki. Karty obok pokazują, czy plan pokrywa węgle i płyny.',
+      'To przykładowa trasa. Podaj dystans albo wczytaj GPX, do tego tempo i warunki. Karty obok pokazują, czy plan pokrywa węgle i płyny.',
     tourRouteBodyMobile:
-      'To przykładowa trasa 90 km. Stuknij tutaj, żeby zmienić dystans i tempo, wczytać GPX albo zmienić warunki.',
+      'To przykładowa trasa. Stuknij tutaj, żeby zmienić dystans i tempo, wczytać GPX albo zmienić warunki.',
     tourChartTitle: 'Wykres: podaż kontra potrzeby',
     tourChartBody:
       'Linia ciągła: ile węgli wchłaniasz na godzinę. Trzymaj ją blisko przerywanej (ile potrzebujesz) i pod kropkowanym limitem wchłaniania. Więcej pod „?”.',
@@ -743,9 +747,13 @@ export const STR: Record<Lang, StringTable> = {
     tourRestore: 'Przywróć mój plan',
     tourKeepSample: 'Zostaw przykład',
     sampleBarText: 'Oglądasz przykładowy plan.',
+    rideRefill: 'Postój i napełnienie obu bidonów',
+    rideCarbs: 'Na trasie {packed} g + {meal} g z posiłku',
+    rideStartOwn: 'Zacznij własny plan',
     distanceH1: 'Plan żywienia na {dist}',
+    distanceExamples: 'Przykładowe plany na rower',
     distanceSummary:
-      'Na ok. {hours} h jazdy ({speed} km/h) zabierz około {carbs} g węglowodanów i {fluid} L płynu. Bidony: {bottles}, postoje z uzupełnieniem: {stops}.',
+      'Przy {speed} km/h jazda trwa ok. {hours} h. Na całej trasie plan przewiduje {carbs} g węglowodanów i {fluid} L płynów. Na starcie {start} L w {bottles} bidonach. Liczba postojów na uzupełnienie: {stops}.',
     distanceBody1: 'Dokładne ilości zależą od Twojej trasy, tempa i pogody.',
     distanceBody2: 'Skoro tu jesteś, to pewnie pierwszy raz tak długi dystans — oto plan na start.',
     distanceBody3: 'Planer pokaże, jak rozłożyć to w czasie, i pozwoli dopasować plan do Ciebie.',
@@ -1274,9 +1282,9 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Route & result',
     tourRouteBody:
-      'This is a sample 90 km ride. Set distance or load a GPX file, plus pace and conditions. The cards show whether carbs and fluids are covered.',
+      'This is a sample ride. Set distance or load a GPX file, plus pace and conditions. The cards show whether carbs and fluids are covered.',
     tourRouteBodyMobile:
-      'This is a sample 90 km ride. Tap here to set distance and pace, load a GPX file or change the conditions.',
+      'This is a sample ride. Tap here to set distance and pace, load a GPX file or change the conditions.',
     tourChartTitle: 'The chart: supply vs. need',
     tourChartBody:
       'Solid line: carbs absorbed per hour; keep it near the dashed line (what you need) and under the dotted absorption limit. More under ‘?’.',
@@ -1310,9 +1318,13 @@ export const STR: Record<Lang, StringTable> = {
     tourRestore: 'Restore my plan',
     tourKeepSample: 'Keep exploring the sample',
     sampleBarText: 'You’re looking at a sample plan.',
+    rideRefill: 'Stop and refill both bottles',
+    rideCarbs: 'On the ride {packed} g + {meal} g from your meal',
+    rideStartOwn: 'Start my own plan',
     distanceH1: 'Fueling plan for {dist}',
+    distanceExamples: 'Sample cycling plans',
     distanceSummary:
-      'For about {hours} h in the saddle ({speed} km/h), carry around {carbs} g of carbs and {fluid} L of fluid. Bottles: {bottles}, refill stops: {stops}.',
+      'At {speed} km/h the ride takes about {hours} h. The full ride includes {carbs} g of carbs and {fluid} L of fluid. Start with {start} L in {bottles} bottles. Refill stops: {stops}.',
     distanceBody1: 'The exact amounts depend on your route, pace and weather.',
     distanceBody2:
       'If you are here, this is probably your first ride this long — so here is a plan to start from.',
@@ -1838,9 +1850,9 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · Open Source',
     tourRouteTitle: 'Strecke & Ergebnis',
     tourRouteBody:
-      'Das ist eine Beispielfahrt über 90 km. Gib die Distanz ein oder lade eine GPX-Datei, dazu Tempo und Bedingungen. Die Karten zeigen, ob Kohlenhydrate und Flüssigkeit gedeckt sind.',
+      'Das ist eine Beispielfahrt. Gib die Distanz ein oder lade eine GPX-Datei, dazu Tempo und Bedingungen. Die Karten zeigen, ob Kohlenhydrate und Flüssigkeit gedeckt sind.',
     tourRouteBodyMobile:
-      'Das ist eine Beispielfahrt über 90 km. Tippe hier, um Distanz und Tempo einzugeben, eine GPX-Datei zu laden oder die Bedingungen zu ändern.',
+      'Das ist eine Beispielfahrt. Tippe hier, um Distanz und Tempo einzugeben, eine GPX-Datei zu laden oder die Bedingungen zu ändern.',
     tourChartTitle: 'Das Diagramm: Zufuhr vs. Bedarf',
     tourChartBody:
       'Durchgezogene Linie: aufgenommene Kohlenhydrate pro Stunde. Halte sie nah am Bedarf (gestrichelt) und unter der gepunkteten Aufnahmeobergrenze. Mehr unter „?“.',
@@ -1874,9 +1886,13 @@ export const STR: Record<Lang, StringTable> = {
     tourRestore: 'Meinen Plan zurückholen',
     tourKeepSample: 'Beispiel weiter erkunden',
     sampleBarText: 'Du siehst einen Beispielplan.',
+    rideRefill: 'Stopp und beide Flaschen auffüllen',
+    rideCarbs: 'Unterwegs {packed} g + {meal} g aus der Mahlzeit',
+    rideStartOwn: 'Eigenen Plan starten',
     distanceH1: 'Verpflegungsplan für {dist}',
+    distanceExamples: 'Beispielpläne fürs Radfahren',
     distanceSummary:
-      'Für etwa {hours} h Fahrt ({speed} km/h) nimm rund {carbs} g Kohlenhydrate und {fluid} L Flüssigkeit mit. Flaschen: {bottles}, Auffüllstopps: {stops}.',
+      'Bei {speed} km/h dauert die Fahrt etwa {hours} h. Für die gesamte Strecke sind {carbs} g Kohlenhydrate und {fluid} L Flüssigkeit eingeplant. Am Start hast du {start} L in {bottles} Flaschen. Stopps zum Auffüllen: {stops}.',
     distanceBody1: 'Die genauen Mengen hängen von Strecke, Tempo und Wetter ab.',
     distanceBody2:
       'Wenn du hier bist, ist es wohl dein erstes Mal auf so einer Distanz — hier ein Plan zum Starten.',
@@ -2410,9 +2426,9 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · open source',
     tourRouteTitle: 'Percorso e risultato',
     tourRouteBody:
-      'Questa è un’uscita di esempio di 90 km. Imposta la distanza o carica un file GPX, poi ritmo e condizioni. Le schede mostrano se carboidrati e liquidi sono coperti.',
+      'Questa è un’uscita di esempio. Imposta la distanza o carica un file GPX, poi ritmo e condizioni. Le schede mostrano se carboidrati e liquidi sono coperti.',
     tourRouteBodyMobile:
-      'Questa è un’uscita di esempio di 90 km. Tocca qui per impostare distanza e ritmo, caricare un file GPX o cambiare le condizioni.',
+      'Questa è un’uscita di esempio. Tocca qui per impostare distanza e ritmo, caricare un file GPX o cambiare le condizioni.',
     tourChartTitle: 'Il grafico: apporto e fabbisogno',
     tourChartBody:
       'Linea continua: carboidrati assorbiti all’ora. Tienila vicino al fabbisogno (tratteggiata) e sotto il limite di assorbimento punteggiato. Altro sotto «?».',
@@ -2446,9 +2462,13 @@ export const STR: Record<Lang, StringTable> = {
     tourRestore: 'Ripristina il mio piano',
     tourKeepSample: 'Continua con l’esempio',
     sampleBarText: 'Stai guardando un piano di esempio.',
+    rideRefill: 'Sosta e ricarica di entrambe le borracce',
+    rideCarbs: 'In bici {packed} g + {meal} g dal pasto',
+    rideStartOwn: 'Crea il tuo piano',
     distanceH1: 'Piano di alimentazione per {dist}',
+    distanceExamples: 'Piani di esempio per la bici',
     distanceSummary:
-      'Per circa {hours} h di uscita ({speed} km/h) porta circa {carbs} g di carboidrati e {fluid} L di liquidi. Borracce: {bottles}, soste per rifornirsi: {stops}.',
+      'A {speed} km/h il giro dura circa {hours} h. Il piano prevede in totale {carbs} g di carboidrati e {fluid} L di liquidi. Parti con {start} L in {bottles} borracce. Soste per il rifornimento: {stops}.',
     distanceBody1: 'Le quantità esatte dipendono da percorso, ritmo e meteo.',
     distanceBody2:
       'Se sei qui, probabilmente è la prima volta che affronti una distanza così lunga: ecco un piano da cui partire.',
@@ -2982,9 +3002,9 @@ export const STR: Record<Lang, StringTable> = {
     ftCopyright: '© 2026 Carb Fueling · código abierto',
     tourRouteTitle: 'Ruta y resultado',
     tourRouteBody:
-      'Esta es una salida de ejemplo de 90 km. Define la distancia o carga un GPX, y luego ritmo y condiciones. Las tarjetas muestran si cubres carbohidratos y líquidos.',
+      'Esta es una salida de ejemplo. Define la distancia o carga un GPX, y luego ritmo y condiciones. Las tarjetas muestran si cubres carbohidratos y líquidos.',
     tourRouteBodyMobile:
-      'Esta es una salida de ejemplo de 90 km. Toca aquí para definir la distancia y el ritmo, cargar un GPX o cambiar las condiciones.',
+      'Esta es una salida de ejemplo. Toca aquí para definir la distancia y el ritmo, cargar un GPX o cambiar las condiciones.',
     tourChartTitle: 'El gráfico: aporte frente a necesidad',
     tourChartBody:
       'Línea continua: carbohidratos absorbidos por hora. Discontinua: necesidad. Mantén la continua cerca de la discontinua y bajo el límite de absorción punteado. Más en «?».',
@@ -3018,9 +3038,13 @@ export const STR: Record<Lang, StringTable> = {
     tourRestore: 'Recuperar mi plan',
     tourKeepSample: 'Seguir explorando el ejemplo',
     sampleBarText: 'Estás viendo un plan de ejemplo.',
+    rideRefill: 'Parada y recarga de ambos bidones',
+    rideCarbs: 'En ruta {packed} g + {meal} g de la comida',
+    rideStartOwn: 'Crear mi plan',
     distanceH1: 'Plan de alimentación para {dist}',
+    distanceExamples: 'Ejemplos de planes de ciclismo',
     distanceSummary:
-      'Para unas {hours} h de ruta ({speed} km/h) lleva unos {carbs} g de carbohidratos y {fluid} L de líquido. Bidones: {bottles}, paradas para rellenar: {stops}.',
+      'A {speed} km/h la ruta dura unas {hours} h. El plan incluye en total {carbs} g de carbohidratos y {fluid} L de líquido. Sales con {start} L en {bottles} bidones. Paradas para rellenarlos: {stops}.',
     distanceBody1: 'Las cantidades exactas dependen de tu ruta, tu ritmo y el tiempo.',
     distanceBody2:
       'Si estás aquí, seguramente es la primera vez que haces una distancia así: este es un plan para empezar.',

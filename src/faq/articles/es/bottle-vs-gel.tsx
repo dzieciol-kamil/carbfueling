@@ -12,6 +12,14 @@ export default function BottleVsGelEs() {
         solo para toda la carrera.
       </p>
       <p style={articleTextStyle}>
+        En este ejemplo, la bebida aporta unos 121 g de carbohidratos en toda la ruta. Faltan unos
+        44 g para llegar a los 165 g previstos. Los cubres con dos geles de 22 g de carbohidratos
+        cada uno, en los km 33 y 67.{' '}
+        <a href={appHref('es') + '100km/?example=ride'} style={articleLinkStyle}>
+          Consulta cuándo tomar cada gel en 100 km.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         La mezcla en el bidón es el formato más fácil para alimentarse de forma continua. Bebes a
         sorbos a tu ritmo, y cada sorbo aporta carbohidratos y líquido a la vez, algo muy eficiente
         en salidas con calor, en las que necesitas ambas cosas de todos modos. El inconveniente es

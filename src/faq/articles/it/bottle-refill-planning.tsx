@@ -17,6 +17,13 @@ export default function BottleRefillPlanningIt() {
         piano su cosa mettere in ogni borraccia quando ci arrivi.
       </p>
       <p style={articleTextStyle}>
+        Esempio per 100 km. Parti con due borracce da 720 ml, una con acqua e una con una bevanda a
+        base di carboidrati. Al km 50 le riempi entrambe.{' '}
+        <a href={appHref('it') + '100km/?example=ride'} style={articleLinkStyle}>
+          Vedi i rifornimenti sul percorso di 100 km.
+        </a>
+      </p>
+      <p style={articleTextStyle}>
         Parti dal tuo fabbisogno totale di carboidrati e liquidi per l'intera distanza (Carb Fueling
         calcola entrambi dal percorso e dalle condizioni). Confrontalo con quanto possono contenere
         davvero i tuoi contenitori. Quello che manca deve arrivare da qualche parte lungo la strada:

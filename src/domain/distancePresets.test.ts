@@ -68,7 +68,15 @@ describe('DISTANCE_PRESETS', () => {
         }
       });
 
-      test('totals are whole, positive numbers', () => {
+      test('quotes only on-route carbs, and fills both bottles at the start and each stop', () => {
+        const totals = distanceTotals(p);
+        expect(totals.carbsG).toBe(Math.round(s.izoCarbs + s.gelCarbs + s.foodCarbs));
+        expect(totals.carbsG).toBeLessThan(s.totalCarbs);
+        expect(totals.startL).toBe(1.44);
+        expect(totals.fluidL).toBeCloseTo(totals.startL * (1 + STOPS[p.slug]));
+      });
+
+      test('totals are positive, with whole grams of carbs', () => {
         const t = distanceTotals(p);
         expect(t.carbsG).toBeGreaterThan(0);
         expect(t.fluidL).toBeGreaterThan(0);

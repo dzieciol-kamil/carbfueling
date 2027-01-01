@@ -120,7 +120,7 @@ moved, trust the filesystem over this file and update it.
   one overlay per content language; overlay glossary blocks match `glossary.ts`); unit tests in
   `extract.test.ts`, `policy.test.ts`, `checks.test.ts`.
 - `faq/` — FAQ pages (`FaqIndex.en/pl/de/es/it.tsx`, `FaqLayout.tsx`, `registry.ts`, `articles/`).
-- `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `SiteFooter.tsx`) and
+- `landing/` — marketing landing pages (`Landing.en/pl/de/es/it.tsx`, `DistanceLinks.tsx`, `SiteFooter.tsx`) and
   `distanceCopy.ts` (headline + totals sentence of a distance page, shared by its modal and its HTML).
 - `utils/` — `fileSave.ts`, `fileSystemAccess.d.ts`.
 - `static/` — components shared by the prerendered static pages (`LangMenu.tsx`, `ThemeToggle.tsx`).

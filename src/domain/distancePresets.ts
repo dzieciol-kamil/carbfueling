@@ -82,6 +82,7 @@ export function distanceTotals(p: DistancePreset): {
   hours: number;
   carbsG: number;
   fluidL: number;
+  startL: number;
   bottles: number;
   stops: number;
 } {
@@ -89,8 +90,10 @@ export function distanceTotals(p: DistancePreset): {
   const s = planSummary({ route, mix, gear, fills, foods, foodLib: [] });
   return {
     hours: Math.round(totalHours(route) * 10) / 10,
-    carbsG: Math.round(s.totalCarbs),
-    fluidL: Math.round(s.fluidPlanned / 100) / 10,
+    // totalCarbs also credits the meal still digesting at the start.
+    carbsG: Math.round(s.izoCarbs + s.gelCarbs + s.foodCarbs),
+    fluidL: s.fluidPlanned / 1000,
+    startL: gear.reduce((ml, v) => ml + v.vol, 0) / 1000,
     bottles: gear.length,
     stops: p.demo.shops.length,
   };

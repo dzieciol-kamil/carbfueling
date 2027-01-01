@@ -250,6 +250,19 @@ describe('renderLangStub', () => {
 });
 
 describe('conversion labels on static pages', () => {
+  test('only the contextual CTA gets the fixed 100 km example suffix', () => {
+    const urlPath = '/pl/faq/bottle-vs-gel/';
+    const bodyHtml =
+      '<a href="__BASE__/pl/planner/">Plan</a><a class="cta" href="__BASE__/pl/planner/100km/?example=ride">100 km</a>';
+    const args = { ...basePageArgs, bodyHtml, urlPath };
+    const labels = [...renderPage(args).matchAll(/data-goatcounter-click="([^"]+)"/g)];
+    expect(labels.map((m) => m[1])).toEqual([
+      'article_planner_click/pl/faq/bottle-vs-gel',
+      'article_planner_click/pl/faq/bottle-vs-gel/example/100km',
+    ]);
+    expect(renderPage({ ...args, base: '/preview' })).not.toContain('data-goatcounter-click');
+  });
+
   const bodyHtml =
     '<a href="__BASE__/en/planner/">Plan</a><a href="__BASE__/en/faq/">FAQ</a><a href="__BASE__/en/planner/100km/">100 km</a>';
   test.each([

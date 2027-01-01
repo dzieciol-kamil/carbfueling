@@ -238,8 +238,11 @@ export function renderPage({
     const event = kind + '_planner_click';
     const source = escapeHtml(urlPath.slice(0, -1));
     bodyHtml = bodyHtml.replace(
-      /<a\b(?=[^>]*\bhref="__BASE__\/[a-z]+\/planner\/)/g,
-      `<a data-goatcounter-click="${event}${source}" data-goatcounter-title="${event}" data-goatcounter-referrer=""`,
+      /<a\b(?=[^>]*\bhref="__BASE__\/[a-z]+\/planner\/([^"]*)")/g,
+      (_, target) => {
+        const suffix = target === '100km/?example=ride' ? '/example/100km' : '';
+        return `<a data-goatcounter-click="${event}${source}${suffix}" data-goatcounter-title="${event}" data-goatcounter-referrer=""`;
+      },
     );
   }
   const canonical = canonicalOverride ?? `${SITE}${urlPath}`;

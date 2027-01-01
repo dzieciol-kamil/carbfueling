@@ -20,11 +20,20 @@ export default function HydrationWaterPerHourEs() {
         distintas.
       </p>
       <p style={articleTextStyle}>
-        La forma clásica de encontrar tu propia cifra es una sencilla prueba de pesaje. Pésate justo
-        antes de una hora de esfuerzo constante y otra vez justo después, sin beber nada durante esa
-        hora (o, si bebes, resta lo que hayas bebido del resultado). El peso que has perdido es más
-        o menos tu pérdida por sudor en esa hora, ya que 1 kg de peso corporal perdido equivale casi
-        a 1 litro de líquido. Hazlo un día de calor y un día fresco y verás cuánto cambia la cifra.
+        Pésate justo antes y después de entrenar. Resta el peso final del inicial (kg). Suma el
+        líquido que has bebido (l) y resta el volumen de orina (l). Divide el resultado entre las
+        horas de entrenamiento para estimar tu tasa de sudoración en l/h. Calcula por separado
+        cuánto beber. (
+        <a
+          href="https://www.nata.org/sites/default/files/2025-08/fluid_replacement_for_the_physically_active.pdf#page=7"
+          style={articleLinkStyle}
+        >
+          NATA, tabla 2
+        </a>
+        ){' '}
+        <a href={appHref('es') + '100km/?example=ride'} style={articleLinkStyle}>
+          Consulta el plan de hidratación para 100 km.
+        </a>
       </p>
       <p style={articleTextStyle}>
         La temperatura y la humedad hacen subir la tasa de sudoración de forma independiente, y cada
